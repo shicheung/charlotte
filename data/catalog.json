@@ -1,0 +1,1206 @@
+{
+  "meta": {
+    "title": {
+      "en": "Charlotte's Treehouse",
+      "zh": "Charlotte 的小樹屋"
+    },
+    "updated": "2026-12-17"
+  },
+  "pillars": [
+    {
+      "id": "science",
+      "color": "#1F8A70",
+      "tint": "#EAF6F2",
+      "name": { "en": "Science & Nature", "zh": "科學與自然" },
+      "short": { "en": "Science", "zh": "科學" },
+      "tagline": {
+        "en": "Curious questions, space, animals, and how our world works.",
+        "zh": "探索自然奧秘、宇宙行星、可愛動物與有趣科學實驗。"
+      }
+    },
+    {
+      "id": "arts",
+      "color": "#D95D48",
+      "tint": "#FDF0EC",
+      "name": { "en": "Art & Music", "zh": "藝術與音樂" },
+      "short": { "en": "Art & Music", "zh": "藝術音樂" },
+      "tagline": {
+        "en": "Step-by-step drawing, painting, melodies, and great composers.",
+        "zh": "一步步學畫畫、創意手作、認識樂器與古典音樂家故事。"
+      }
+    },
+    {
+      "id": "stories",
+      "color": "#3858C6",
+      "tint": "#EDF1FC",
+      "name": { "en": "Stories & World", "zh": "閱讀與世界" },
+      "short": { "en": "Stories", "zh": "故事世界" },
+      "tagline": {
+        "en": "Award-winning read-alouds, Chinese idioms, and world geography.",
+        "zh": "精選中英文有聲繪本、廣東話成語故事與世界地理探索。"
+      }
+    },
+    {
+      "id": "character",
+      "color": "#C97A22",
+      "tint": "#FDF4E6",
+      "name": { "en": "Heart & Character", "zh": "品格與心靈" },
+      "short": { "en": "Character", "zh": "品格心靈" },
+      "tagline": {
+        "en": "Growth mindset, kindness, empathy, emotions, and calm breathing.",
+        "zh": "培養成長心態、同理心、自信勇敢，學會認識情緒與靜觀呼吸。"
+      }
+    },
+    {
+      "id": "wellness",
+      "color": "#3A8759",
+      "tint": "#ECF6EF",
+      "name": { "en": "Move & Wellness", "zh": "運動與健康" },
+      "short": { "en": "Move", "zh": "運動健康" },
+      "tagline": {
+        "en": "Story yoga adventures, joyful stretching, and active breaks.",
+        "zh": "有趣的故事瑜伽、動物伸展操與家居活力小運動。"
+      }
+    },
+    {
+      "id": "thinking",
+      "color": "#6453C7",
+      "tint": "#F1EFFC",
+      "name": { "en": "Think & Make", "zh": "思考與創作" },
+      "short": { "en": "Think & Make", "zh": "思考創作" },
+      "tagline": {
+        "en": "Clever riddles, hands-on origami, and beginner chess.",
+        "zh": "動動腦筋解謎題、巧手摺紙與國際象棋趣味入門。"
+      }
+    }
+  ],
+  "channels": [
+    {
+      "id": "scishow-kids",
+      "name": "SciShow Kids",
+      "lang": "en",
+      "pillar": "science",
+      "url": "https://www.youtube.com/@SciShowKids",
+      "description": {
+        "en": "Friendly, accurate science answers to kids' biggest curiosity questions.",
+        "zh": "生動準確的英文兒童科普，解答小朋友對世界的所有「為什麼」。"
+      }
+    },
+    {
+      "id": "crash-course-kids",
+      "name": "Crash Course Kids",
+      "lang": "en",
+      "pillar": "science",
+      "url": "https://www.youtube.com/@crashcoursekids",
+      "description": {
+        "en": "Primary-school science covering space, Earth systems, and engineering.",
+        "zh": "專為小學生設計的英文科學短片，涵蓋太空、生態與工程思維。"
+      }
+    },
+    {
+      "id": "hk-science-museum",
+      "name": "香港科學館 HK Science Museum",
+      "lang": "yue",
+      "pillar": "science",
+      "url": "https://www.youtube.com/@hksciencemuseum",
+      "description": {
+        "en": "Live Cantonese science demonstrations from Hong Kong's own museum.",
+        "zh": "香港科學館精彩粵語科學示範，視覺震撼又充滿科學趣味。"
+      }
+    },
+    {
+      "id": "grape-brother",
+      "name": "提子哥哥 Grape Brother",
+      "lang": "yue",
+      "pillar": "science",
+      "url": "https://www.youtube.com/@grapebrother123",
+      "description": {
+        "en": "Cantonese general-studies adventures exploring Hong Kong museums and space.",
+        "zh": "以廣東話帶領小朋友暢遊香港太空館與認識常識知識。"
+      }
+    },
+    {
+      "id": "hk-wetland-park",
+      "name": "香港濕地公園 HK Wetland Park",
+      "lang": "yue",
+      "pillar": "science",
+      "url": "https://www.youtube.com/@HKWetlandPark",
+      "description": {
+        "en": "Local Hong Kong nature, birds, and wetland conservation.",
+        "zh": "認識香港本地濕地生態、候鳥與大自然保育。"
+      }
+    },
+    {
+      "id": "lis-science",
+      "name": "LIS 情境科學教材",
+      "lang": "cmn",
+      "pillar": "science",
+      "url": "https://www.youtube.com/@LISscience",
+      "description": {
+        "en": "Story-driven Mandarin science mysteries that teach how scientists think.",
+        "zh": "用故事與科學史啟發孩子像科學家一樣觀察和推理。"
+      }
+    },
+    {
+      "id": "art-for-kids-hub",
+      "name": "Art for Kids Hub",
+      "lang": "en",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/@artforkidshub",
+      "description": {
+        "en": "A dad and his kids teaching joyful step-by-step drawing for everyone.",
+        "zh": "溫馨父子檔一步一步教畫畫，鼓勵孩子發揮自己的獨特風格。"
+      }
+    },
+    {
+      "id": "tate-kids",
+      "name": "Tate Kids",
+      "lang": "en",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/@TateKids",
+      "description": {
+        "en": "Creative art-making ideas and museum inspiration from Tate galleries.",
+        "zh": "來自英國泰特美術館的兒童藝術靈感與創意手作。"
+      }
+    },
+    {
+      "id": "prodigies-music",
+      "name": "Prodigies Music",
+      "lang": "en",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/@ProdigiesMusic",
+      "description": {
+        "en": "Colorful pitch, rhythm, and solfege music lessons made playful.",
+        "zh": "透過色彩與手號輕鬆學習音準、節奏與基礎樂理。"
+      }
+    },
+    {
+      "id": "good-beautiful-kids",
+      "name": "The Good and the Beautiful Kids",
+      "lang": "en",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/@TheGoodandtheBeautifulKids",
+      "description": {
+        "en": "Peaceful classical music curated for reading, drawing, and quiet focus.",
+        "zh": "溫柔動聽的古典音樂合集，最適合畫畫、閱讀與靜心時聆聽。"
+      }
+    },
+    {
+      "id": "listen-stories-music",
+      "name": "一起聽故事",
+      "lang": "cmn",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/channel/UCbzFVngMfWlY4H2nvD54Tdw",
+      "description": {
+        "en": "Animated biographies introducing great classical composers to children.",
+        "zh": "生動的動畫故事，帶小朋友認識貝多芬、蕭邦等古典音樂大師。"
+      }
+    },
+    {
+      "id": "shans-classroom",
+      "name": "山山教室 Shan's Classroom",
+      "lang": "yue",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/channel/UCQG-C5eGt2utEH3lcL1M6Yg",
+      "description": {
+        "en": "Simple Cantonese drawing tutorials paired with Chinese vocabulary.",
+        "zh": "一邊用廣東話學畫可愛小動物，一邊輕鬆學中文詞彙。"
+      }
+    },
+    {
+      "id": "cantonese-kiosk",
+      "name": "中文小賣部 Cantonese Learning Kiosk",
+      "lang": "yue",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/channel/UCWtGx-JEwj_JCABwY7i7C4g",
+      "description": {
+        "en": "Fun Cantonese lessons exploring musical instruments and everyday words.",
+        "zh": "輕鬆有趣的廣東話教學，認識各種中西樂器與生活詞彙。"
+      }
+    },
+    {
+      "id": "storyline-online",
+      "name": "Storyline Online",
+      "lang": "en",
+      "pillar": "stories",
+      "url": "https://www.youtube.com/@StorylineOnline",
+      "description": {
+        "en": "Award-winning children's books read aloud by celebrated actors with rich illustrations.",
+        "zh": "由知名演員深情朗讀得獎英文繪本，搭配精緻動態插畫。"
+      }
+    },
+    {
+      "id": "homeschool-pop",
+      "name": "Homeschool Pop",
+      "lang": "en",
+      "pillar": "stories",
+      "url": "https://www.youtube.com/@HomeschoolPop",
+      "description": {
+        "en": "Upbeat primary lessons on world geography, continents, and history.",
+        "zh": "節奏明快的英文小學堂，輕鬆認識世界七大洲與各地風光。"
+      }
+    },
+    {
+      "id": "story-corner",
+      "name": "故事角落 Story Corner",
+      "lang": "yue",
+      "pillar": "stories",
+      "url": "https://www.youtube.com/channel/UCxjSb3LznPd-5GGSN4SLSwg",
+      "description": {
+        "en": "Warm Cantonese picture-book read-alouds about sharing, teamwork, and emotions.",
+        "zh": "溫柔動聽的廣東話繪本故事，陪伴孩子學習分享、合作與表達情緒。"
+      }
+    },
+    {
+      "id": "lillians-story-kingdom",
+      "name": "采姐姐的故事王國",
+      "lang": "yue",
+      "pillar": "stories",
+      "url": "https://www.youtube.com/channel/UCF6M5AH_OALkimFGKdlWfCw",
+      "description": {
+        "en": "Expressive Cantonese storytelling covering Chinese idioms and inspiring historical figures.",
+        "zh": "生動有溫度的廣東話說故事頻道，涵蓋經典成語與偉人傳記。"
+      }
+    },
+    {
+      "id": "story-house",
+      "name": "故事屋 Story House",
+      "lang": "yue",
+      "pillar": "stories",
+      "url": "https://www.youtube.com/channel/UCMQttuS98FijRPKYfOd3gYw",
+      "description": {
+        "en": "Clear, engaging Cantonese Chinese idiom stories for primary kids.",
+        "zh": "清晰易懂的廣東話成語故事，幫助小朋友理解中華文化智慧。"
+      }
+    },
+    {
+      "id": "classdojo",
+      "name": "ClassDojo",
+      "lang": "en",
+      "pillar": "character",
+      "url": "https://www.youtube.com/@ClassDojo",
+      "description": {
+        "en": "Short animated Big Ideas episodes on growth mindset, empathy, and perseverance.",
+        "zh": "風靡全球小學的成長心態與品格動畫短片，溫馨又有啟發性。"
+      }
+    },
+    {
+      "id": "jc-panda",
+      "name": "賽馬會「樂天心澄」JC PandA",
+      "lang": "yue",
+      "pillar": "character",
+      "url": "https://www.youtube.com/channel/UCY0OoRdr--wZiAfYWj1Gh5A",
+      "description": {
+        "en": "Hong Kong school mindfulness program with gentle Cantonese breathing exercises.",
+        "zh": "香港靜觀校園文化行動，帶領親子體驗平靜放鬆的靜觀呼吸。"
+      }
+    },
+    {
+      "id": "little-mindful",
+      "name": "小小靜觀 Little Mindful",
+      "lang": "yue",
+      "pillar": "character",
+      "url": "https://www.youtube.com/channel/UClHpvfzttQwdXJUQzW20nXA",
+      "description": {
+        "en": "Cantonese bedtime calm and body-scan mindfulness crafted for Hong Kong kids.",
+        "zh": "專為香港小朋友而設的廣東話靜心頻道，幫助睡前安神放鬆。"
+      }
+    },
+    {
+      "id": "fantuan-mami",
+      "name": "飯團 Mami",
+      "lang": "yue",
+      "pillar": "character",
+      "url": "https://www.youtube.com/channel/UCSDFs-EsaFvhvNh7EFJhY4g",
+      "description": {
+        "en": "Cantonese picture books nurturing confidence, kindness, and social skills.",
+        "zh": "廣東話品格與社交繪本朗讀，陪伴孩子建立自信與友善待人。"
+      }
+    },
+    {
+      "id": "cosmic-kids-yoga",
+      "name": "Cosmic Kids Yoga",
+      "lang": "en",
+      "pillar": "wellness",
+      "url": "https://www.youtube.com/@CosmicKidsYoga",
+      "description": {
+        "en": "Imaginative story-based yoga adventures and Zen Den mindfulness.",
+        "zh": "把瑜伽融入奇幻冒險故事，讓孩子邊聽故事邊伸展與放鬆。"
+      }
+    },
+    {
+      "id": "gonoodle",
+      "name": "GoNoodle",
+      "lang": "en",
+      "pillar": "wellness",
+      "url": "https://www.youtube.com/@GoNoodle",
+      "description": {
+        "en": "Cheerful 4-minute movement breaks loved in primary classrooms.",
+        "zh": "充滿活力的短時間健康運動與伸展，最棒的學習小息活動。"
+      }
+    },
+    {
+      "id": "kala-ee",
+      "name": "Kala EE 香港兒童教學頻道",
+      "lang": "yue",
+      "pillar": "wellness",
+      "url": "https://www.youtube.com/@kalaee",
+      "description": {
+        "en": "Fun Hong Kong Cantonese kids' home workouts and real-world learning.",
+        "zh": "香港廣東話兒童頻道，透過生活化場景與親子運動快樂學習。"
+      }
+    },
+    {
+      "id": "peipei-yoga",
+      "name": "沛沛老師兒童瑜伽",
+      "lang": "cmn",
+      "pillar": "wellness",
+      "url": "https://www.youtube.com/channel/UCtdqi6MCBAsVeBlbLP6CobA",
+      "description": {
+        "en": "Playful Mandarin animal-themed yoga stretches for focus and calm.",
+        "zh": "超可愛的動物主題親子瑜伽，幫助小朋友放鬆伸展、提升專注力。"
+      }
+    },
+    {
+      "id": "manman-study",
+      "name": "慢慢學習所",
+      "lang": "cmn",
+      "pillar": "wellness",
+      "url": "https://www.youtube.com/channel/UCwk-044nqgzdt0NF62YhtvA",
+      "description": {
+        "en": "5-minute guided kids stretching challenges with clear countdowns.",
+        "zh": "5 分鐘趣味動物瑜伽伸展操，節奏清楚，在家輕鬆動起來。"
+      }
+    },
+    {
+      "id": "ted-ed",
+      "name": "TED-Ed",
+      "lang": "en",
+      "pillar": "thinking",
+      "url": "https://www.youtube.com/@TEDEd",
+      "description": {
+        "en": "Clever animated logic riddles that spark creative problem-solving.",
+        "zh": "精美的邏輯謎題動畫，激發孩子的推理與創意解難能力。"
+      }
+    },
+    {
+      "id": "jo-nakashima",
+      "name": "Origami with Jo Nakashima",
+      "lang": "en",
+      "pillar": "thinking",
+      "url": "https://www.youtube.com/@jonakashima",
+      "description": {
+        "en": "Crystal-clear origami tutorials with clean folding diagrams.",
+        "zh": "步驟極清晰的手工摺紙教學，輕鬆摺出會跳的青蛙與美麗蝴蝶。"
+      }
+    },
+    {
+      "id": "chesskid",
+      "name": "ChessKid",
+      "lang": "en",
+      "pillar": "thinking",
+      "url": "https://www.youtube.com/@ChessKidOfficial",
+      "description": {
+        "en": "Friendly, colorful chess lessons built especially for young learners.",
+        "zh": "專為兒童設計的國際象棋教學，用有趣方式學會思考每一步。"
+      }
+    },
+    {
+      "id": "beginneros",
+      "name": "Beginneros 網上學習平台",
+      "lang": "yue",
+      "pillar": "thinking",
+      "url": "https://www.youtube.com/channel/UCxtXeFNKwTorEUE-vzRqj6w",
+      "description": {
+        "en": "Hands-on Hong Kong Cantonese craft and origami tutorials.",
+        "zh": "香港廣東話手作與摺紙教學，簡單易學又有成就感。"
+      }
+    },
+    {
+      "id": "jessie-diy",
+      "name": "Jessie 摺紙 DIY",
+      "lang": "cmn",
+      "pillar": "thinking",
+      "url": "https://www.youtube.com/channel/UC_amtzaLQQspqvS26RSK0EA",
+      "description": {
+        "en": "Classic traditional origami step-by-step for children.",
+        "zh": "細心示範經典兒童摺紙，鍛鍊手指靈活度與空間想像力。"
+      }
+    }
+  ],
+  "videos": [
+    {
+      "id": "Cm9ZkYTnCNE",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "3:17",
+      "minutes": 3,
+      "title": {
+        "en": "How to Make a Rainbow",
+        "zh": "如何親手製造一道彩虹？"
+      },
+      "summary": {
+        "en": "Discover how sunlight and water bend to paint a rainbow—and try making one at home!",
+        "zh": "探索陽光和水滴如何變出七色彩虹，還可以在家親手試試看！"
+      }
+    },
+    {
+      "id": "V5RSpMQQOpw",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "4:20",
+      "minutes": 4,
+      "title": {
+        "en": "How Does a Caterpillar Become a Butterfly?",
+        "zh": "毛毛蟲如何變成美麗的蝴蝶？"
+      },
+      "summary": {
+        "en": "Follow the amazing metamorphosis from tiny egg to chrysalis to fluttering wings.",
+        "zh": "一起見證毛毛蟲化蛹成蝶的神奇生命蛻變過程。"
+      }
+    },
+    {
+      "id": "0jKoOUZ1GBM",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "5:10",
+      "minutes": 5,
+      "title": {
+        "en": "Every Kind of Volcano",
+        "zh": "認識地球上各種奇妙的火山"
+      },
+      "summary": {
+        "en": "Learn why volcanoes come in different shapes and what happens deep underground.",
+        "zh": "為什麼火山有不同的形狀？一起探索地底深處的奧秘。"
+      }
+    },
+    {
+      "id": "6FB0rDsR_rc",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "3:04",
+      "minutes": 3,
+      "title": {
+        "en": "Here Comes the Sun",
+        "zh": "太陽與地球的秘密關係"
+      },
+      "summary": {
+        "en": "Why does the Sun look so bright, and how does Earth's tilt create our seasons?",
+        "zh": "認識太陽的能量，以及地球如何繞著太陽公轉帶來四季變化。"
+      }
+    },
+    {
+      "id": "fchUJn4qQcg",
+      "pillar": "science",
+      "channelId": "grape-brother",
+      "lang": "yue",
+      "duration": "9:30",
+      "minutes": 10,
+      "title": {
+        "en": "Eight Planets & Astronaut Life at HK Space Museum",
+        "zh": "太陽系八大行星與太空人生活（香港太空館）"
+      },
+      "summary": {
+        "en": "Explore the eight planets and see what astronauts eat and do in space (Cantonese).",
+        "zh": "跟著提子哥哥逛香港太空館，認識八大行星與太空人的奇妙生活！"
+      }
+    },
+    {
+      "id": "WwlyCJ0ZDy8",
+      "pillar": "science",
+      "channelId": "hk-wetland-park",
+      "lang": "yue",
+      "duration": "6:00",
+      "minutes": 6,
+      "title": {
+        "en": "A Tour of Nature at Hong Kong Wetland Park",
+        "zh": "香港濕地公園自然生態之旅"
+      },
+      "summary": {
+        "en": "Meet mudskippers, fiddler crabs, and migratory birds right here in Hong Kong.",
+        "zh": "走進香港濕地公園，認識彈塗魚、招潮蟹與遠道而來的候鳥。"
+      }
+    },
+    {
+      "id": "fo8OnaecUac",
+      "pillar": "science",
+      "channelId": "lis-science",
+      "lang": "cmn",
+      "duration": "8:30",
+      "minutes": 9,
+      "title": {
+        "en": "What If You Cut a Water Drop 10,000 Times?",
+        "zh": "如果把一滴水對切一萬次會怎樣？（原子說）"
+      },
+      "summary": {
+        "en": "A playful science-history story introducing atoms—the tiny building blocks of everything.",
+        "zh": "透過趣味科學史故事，認識構成萬物的微小積木——原子！"
+      }
+    },
+    {
+      "id": "fMmDnY3jIIM",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "73:17",
+      "minutes": 73,
+      "title": {
+        "en": "Scientists Symphony Live Science Show (HK Science Museum)",
+        "zh": "香港科學館「科學家二重奏」精彩科學示範"
+      },
+      "summary": {
+        "en": "A weekend family show with rainbow flames, liquid nitrogen, and glowing experiments!",
+        "zh": "火博士與湯博士聯手帶來彩虹火焰、液態氮與發光實驗，適合週末親子同看！"
+      }
+    },
+
+    {
+      "id": "Vs9YUUhBQGg",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "8:20",
+      "minutes": 8,
+      "title": {
+        "en": "How To Draw a Cute Panda",
+        "zh": "一步步畫出可愛小熊貓"
+      },
+      "summary": {
+        "en": "Grab paper and markers to draw a cheerful panda step by step!",
+        "zh": "準備好畫紙和彩筆，跟著簡單步驟畫出圓滾滾的可愛熊貓。"
+      }
+    },
+    {
+      "id": "r6cJl89axqY",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "10:12",
+      "minutes": 10,
+      "title": {
+        "en": "How To Draw a Magical Unicorn",
+        "zh": "一起畫出夢幻獨角獸"
+      },
+      "summary": {
+        "en": "Practice curved lines, rainbow coloring, and your own creative details.",
+        "zh": "練習流暢的線條與繽紛配色，畫出屬於你的夢幻獨角獸！"
+      }
+    },
+    {
+      "id": "J9G_ueaYkQI",
+      "pillar": "arts",
+      "channelId": "tate-kids",
+      "lang": "en",
+      "duration": "4:00",
+      "minutes": 4,
+      "title": {
+        "en": "How to Make a Winter Branch Painting",
+        "zh": "創意樹枝刮畫：用自然素材作畫"
+      },
+      "summary": {
+        "en": "Try a playful museum art technique using paint and twigs to create textures.",
+        "zh": "跟著泰特美術館學習用樹枝在顏料上創作獨特紋理，發掘畫畫新玩法。"
+      }
+    },
+    {
+      "id": "N7Cjgdde5pk",
+      "pillar": "arts",
+      "channelId": "prodigies-music",
+      "lang": "en",
+      "duration": "4:30",
+      "minutes": 5,
+      "title": {
+        "en": "C Major Sing-a-Long: Do Re Mi Pitch Play",
+        "zh": "Do Re Mi 音準唱遊互動課"
+      },
+      "summary": {
+        "en": "Sing along with colors and solfege hand signs to train your musical ear!",
+        "zh": "配合色彩與手號一起唱 Do Re Mi，輕鬆訓練好耳力與音準。"
+      }
+    },
+    {
+      "id": "Ex_aWeTDwNA",
+      "pillar": "arts",
+      "channelId": "good-beautiful-kids",
+      "lang": "en",
+      "duration": "30:00",
+      "minutes": 30,
+      "title": {
+        "en": "Calming Classical Music for Drawing & Reading",
+        "zh": "寧靜古典音樂：畫畫與閱讀的最佳伴奏"
+      },
+      "summary": {
+        "en": "Peaceful orchestral melodies to play softly while painting, reading, or building.",
+        "zh": "精選溫柔優美的古典樂曲，適合畫畫、看書或專心做手工時播放。"
+      }
+    },
+    {
+      "id": "KhiDnSxb7Ic",
+      "pillar": "arts",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "8:00",
+      "minutes": 8,
+      "title": {
+        "en": "The Inspiring Story of Beethoven (Cantonese)",
+        "zh": "人物故事：貝多芬——不向命運低頭的音樂大師"
+      },
+      "summary": {
+        "en": "Hear how Beethoven kept composing magnificent symphonies even after losing his hearing.",
+        "zh": "以廣東話細說樂聖貝多芬如何克服失聰困難，創作出不朽名曲。"
+      }
+    },
+    {
+      "id": "WCcjLpHuPPQ",
+      "pillar": "arts",
+      "channelId": "listen-stories-music",
+      "lang": "cmn",
+      "duration": "7:30",
+      "minutes": 8,
+      "title": {
+        "en": "Chopin: The Poet of the Piano",
+        "zh": "動畫故事：鋼琴詩人蕭邦"
+      },
+      "summary": {
+        "en": "Meet Frédéric Chopin and discover why his gentle piano melodies touch hearts worldwide.",
+        "zh": "走進鋼琴詩人蕭邦的音樂世界，感受他用琴鍵訴說的溫柔故事。"
+      }
+    },
+    {
+      "id": "1gGz2dfEw4k",
+      "pillar": "arts",
+      "channelId": "shans-classroom",
+      "lang": "yue",
+      "duration": "19:22",
+      "minutes": 19,
+      "title": {
+        "en": "Draw Cute Animals in Cantonese (Puppy, Kitty, Bunny)",
+        "zh": "廣東話學畫可愛小動物：小狗、小貓、小兔"
+      },
+      "summary": {
+        "en": "Follow along in Cantonese to sketch five adorable animals step by step.",
+        "zh": "用簡單的幾何圖形，一步步畫出五隻萌萌的小動物！"
+      }
+    },
+    {
+      "id": "uy6JOP-uLwc",
+      "pillar": "arts",
+      "channelId": "cantonese-kiosk",
+      "lang": "yue",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Meet the Musical Instruments (Cantonese)",
+        "zh": "認識各種樂器與音樂動作（廣東話）"
+      },
+      "summary": {
+        "en": "Learn the names and sounds of musical instruments in lively Hong Kong Cantonese.",
+        "zh": "輕鬆認識不同樂器的名稱和演奏動詞，豐富音樂小知識！"
+      }
+    },
+
+    {
+      "id": "uezGdrm9XI8",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "8:00",
+      "minutes": 8,
+      "title": {
+        "en": "'The Three Questions' read by Meryl Streep",
+        "zh": "繪本朗讀《三個問題》（梅麗史翠普朗讀）"
+      },
+      "summary": {
+        "en": "A gentle, wise picture book asking what the right time, person, and kindness are.",
+        "zh": "改編自托爾斯泰寓言的溫暖繪本：什麼是最重要的時刻、最重要的人與最重要的事？"
+      }
+    },
+    {
+      "id": "NHJAVkwPKIo",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "10:00",
+      "minutes": 10,
+      "title": {
+        "en": "'Velma Gratch and the Way Cool Butterfly'",
+        "zh": "繪本朗讀《威瑪與超酷蝴蝶》"
+      },
+      "summary": {
+        "en": "Velma discovers her own special spark when a monarch butterfly lands on her finger!",
+        "zh": "害羞的小女孩在科學課與蝴蝶相遇後，發現了自己獨一無二的光芒。"
+      }
+    },
+    {
+      "id": "iqhBuvcQ1A8",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "7:30",
+      "minutes": 8,
+      "title": {
+        "en": "'Ricky, the Rock That Couldn't Roll'",
+        "zh": "繪本朗讀《滾不動的小石頭瑞奇》"
+      },
+      "summary": {
+        "en": "A heartwarming story about friendship, teamwork, and never leaving a friend behind.",
+        "zh": "關於友誼與互助的可愛故事：朋友們齊心協力，幫助方方的小石頭一起滾動！"
+      }
+    },
+    {
+      "id": "YrT5jcnu8NA",
+      "pillar": "stories",
+      "channelId": "homeschool-pop",
+      "lang": "en",
+      "duration": "8:45",
+      "minutes": 9,
+      "title": {
+        "en": "Continents of the World for Kids",
+        "zh": "環遊世界：認識地球七大洲"
+      },
+      "summary": {
+        "en": "Fly across all seven continents and discover their wildlife, landmarks, and fun facts.",
+        "zh": "乘著想像的飛機飛越七大洲，認識世界各地的地理奇觀與特色！"
+      }
+    },
+    {
+      "id": "FU2bCAcYjAw",
+      "pillar": "stories",
+      "channelId": "story-corner",
+      "lang": "yue",
+      "duration": "6:00",
+      "minutes": 6,
+      "title": {
+        "en": "Mother Fox Shares Radishes (Cantonese Picture Book)",
+        "zh": "廣東話繪本《狐狸媽媽送蘿蔔》：樂於分享"
+      },
+      "summary": {
+        "en": "A cozy Cantonese story celebrating generosity and the joy of sharing with neighbors.",
+        "zh": "溫暖的廣東話有聲繪本，感受把快樂分享給身邊朋友的美好。"
+      }
+    },
+    {
+      "id": "0Q_5RgroLEg",
+      "pillar": "stories",
+      "channelId": "story-corner",
+      "lang": "yue",
+      "duration": "7:07",
+      "minutes": 7,
+      "title": {
+        "en": "The Fire Dragon's Cafe: Teamwork (Cantonese)",
+        "zh": "廣東話繪本《噴火龍小食堂》：合作的力量"
+      },
+      "summary": {
+        "en": "Everyone has a unique talent—see what happens when friends cook together!",
+        "zh": "每個人都有自己的長處，看看小噴火龍和朋友如何齊心合作經營小食堂！"
+      }
+    },
+    {
+      "id": "L9zYQH6_1zo",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "6:45",
+      "minutes": 7,
+      "title": {
+        "en": "Chinese Idiom Story: Moving Mountains (Cantonese)",
+        "zh": "廣東話成語故事：愚公移山"
+      },
+      "summary": {
+        "en": "Learn the classic Chinese idiom about patience, determination, and steady effort.",
+        "zh": "聽經典成語故事，體會只要有恆心、不輕言放棄，再大的困難也能克服。"
+      }
+    },
+    {
+      "id": "l-sSEnqq_mc",
+      "pillar": "stories",
+      "channelId": "story-house",
+      "lang": "yue",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Chinese Idiom Story: Frog in a Well (Cantonese)",
+        "zh": "廣東話成語故事：井底之蛙"
+      },
+      "summary": {
+        "en": "Why should we stay curious and keep exploring the big wide world?",
+        "zh": "跳出小小水井看看寬廣的世界——鼓勵自己永遠保持謙虛與好奇心！"
+      }
+    },
+
+    {
+      "id": "2zrtHt3bBmQ",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "2:36",
+      "minutes": 3,
+      "title": {
+        "en": "Growth Mindset: Your Brain Is Like a Muscle",
+        "zh": "成長心態：大腦就像肌肉，越練習越強壯！"
+      },
+      "summary": {
+        "en": "Join Mojo to discover how making mistakes actually helps your brain grow stronger!",
+        "zh": "原來犯錯和遇到挑戰時，我們的大腦正在努力長大變強呢！"
+      }
+    },
+    {
+      "id": "ENIB2H3S_oQ",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "3:00",
+      "minutes": 3,
+      "title": {
+        "en": "The Power of Empathy",
+        "zh": "同理心的力量：設身處地感受別人"
+      },
+      "summary": {
+        "en": "Mojo learns to pause, listen, and step into a friend's shoes.",
+        "zh": "學會停下來傾聽並站在朋友的角度思考，讓友誼更溫暖。"
+      }
+    },
+    {
+      "id": "IOaFwwLyTRo",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "2:50",
+      "minutes": 3,
+      "title": {
+        "en": "Perseverance: Keeping Going When It's Tricky",
+        "zh": "堅持不懈：遇到難關不放棄"
+      },
+      "summary": {
+        "en": "What do you do when you fall into 'The Dip'? Learn how to climb out with grit.",
+        "zh": "當事情變得有點難的時候怎麼辦？一起學習用微笑和毅力跨過小低谷。"
+      }
+    },
+    {
+      "id": "K7FUbTac_ds",
+      "pillar": "character",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "5:30",
+      "minutes": 6,
+      "title": {
+        "en": "Mini the Puppy: Mindfulness for Kids",
+        "zh": "兒童靜觀 Zen Den：認識我們的小腦袋"
+      },
+      "summary": {
+        "en": "A gentle metaphor showing how to calm a busy, bouncy mind with kindness.",
+        "zh": "用可愛小狗的比喻，溫柔地學會安撫忙碌跳躍的思緒。"
+      }
+    },
+    {
+      "id": "Pi4YHD-DEsA",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "3:17",
+      "minutes": 3,
+      "title": {
+        "en": "Mindful Breathing Together (RTHK Cantonese)",
+        "zh": "親子靜觀呼吸練習（香港電台）"
+      },
+      "summary": {
+        "en": "Hold a favorite plush toy on your tummy and watch it rise and fall as you breathe.",
+        "zh": "抱起心愛的小公仔放在肚子上，一起做個平靜又溫馨的靜觀呼吸。"
+      }
+    },
+    {
+      "id": "tMltoOq0M9Y",
+      "pillar": "character",
+      "channelId": "little-mindful",
+      "lang": "yue",
+      "duration": "7:00",
+      "minutes": 7,
+      "title": {
+        "en": "7-Minute Cantonese Bedtime Body Scan",
+        "zh": "7分鐘廣東話睡前身體掃描（小小靜觀）"
+      },
+      "summary": {
+        "en": "A soothing Hong Kong Cantonese relaxation guide to unwind before sleep.",
+        "zh": "溫柔的廣東話睡前引導，從頭到腳放鬆身體，帶著安心入睡。"
+      }
+    },
+    {
+      "id": "HD7Kr63bH7o",
+      "pillar": "character",
+      "channelId": "fantuan-mami",
+      "lang": "yue",
+      "duration": "9:12",
+      "minutes": 9,
+      "title": {
+        "en": "'The Cool Bean': Confidence & Kindness (Cantonese)",
+        "zh": "廣東話繪本《酷豆子》：善良才是最酷的超能力"
+      },
+      "summary": {
+        "en": "What really makes someone 'cool'? A sweet Cantonese story about kindness and self-belief.",
+        "zh": "到底怎樣才算真正的「酷」？一個關於自信、體貼與善良的暖心故事。"
+      }
+    },
+    {
+      "id": "ROw6PTzcLDI",
+      "pillar": "character",
+      "channelId": "story-corner",
+      "lang": "yue",
+      "duration": "6:30",
+      "minutes": 7,
+      "title": {
+        "en": "When I Feel Angry: Calm Down Strategies (Cantonese)",
+        "zh": "廣東話情緒繪本《我很生氣》：學會安撫小脾氣"
+      },
+      "summary": {
+        "en": "Feeling angry is okay—learn healthy, kind ways to cool down and express yourself.",
+        "zh": "生氣是很正常的情緒，一起學習用不傷害自己和別人的方式慢慢冷靜下來。"
+      }
+    },
+
+    {
+      "id": "ALrdpsWYoJs",
+      "pillar": "wellness",
+      "channelId": "gonoodle",
+      "lang": "en",
+      "duration": "4:00",
+      "minutes": 4,
+      "title": {
+        "en": "Wake Up! Gentle Stretch & Move",
+        "zh": "早安喚醒伸展操：舒展全身活力"
+      },
+      "summary": {
+        "en": "A cheerful, easy stretch routine to refresh your body between reading or homework.",
+        "zh": "溫和又開心的四分鐘伸展，最適合看書或做功課之間活動筋骨。"
+      }
+    },
+    {
+      "id": "etYhiq9hM8A",
+      "pillar": "wellness",
+      "channelId": "gonoodle",
+      "lang": "en",
+      "duration": "4:30",
+      "minutes": 5,
+      "title": {
+        "en": "Pump It Up! Fun Fitness Break",
+        "zh": "活力滿滿健身小息！"
+      },
+      "summary": {
+        "en": "Jump, reach, and smile through an upbeat 5-minute energy boost.",
+        "zh": "跟著輕快節奏跳一跳、動一動，讓身體和大腦都重新充滿電力！"
+      }
+    },
+    {
+      "id": "LhYtcadR9nw",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "15:00",
+      "minutes": 15,
+      "title": {
+        "en": "Squish the Fish: Underwater Yoga Adventure",
+        "zh": "小魚海底瑜伽大冒險"
+      },
+      "summary": {
+        "en": "Dive under the sea with fun balance poses, gentle stretches, and story magic.",
+        "zh": "潛入奇妙海底世界，跟著故事練習平衡力與柔軟度。"
+      }
+    },
+    {
+      "id": "j_3weVPH0-U",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "18:00",
+      "minutes": 18,
+      "title": {
+        "en": "The Wizard of Oz: Yoga Adventure",
+        "zh": "綠野仙蹤奇幻瑜伽旅程"
+      },
+      "summary": {
+        "en": "Follow the Yellow Brick Road through playful yoga poses for focus and strength.",
+        "zh": "踏上綠野仙蹤的奇幻冒險，用身體擺出各種有趣又舒展的瑜伽姿勢。"
+      }
+    },
+    {
+      "id": "4lnRPMVjn1o",
+      "pillar": "wellness",
+      "channelId": "kala-ee",
+      "lang": "yue",
+      "duration": "8:00",
+      "minutes": 8,
+      "title": {
+        "en": "10 Fun Kids Home Exercises (Cantonese)",
+        "zh": "十個兒童家居大肌肉運動練習（廣東話）"
+      },
+      "summary": {
+        "en": "Jumping, balancing, and playful coordination games you can do right in the living room!",
+        "zh": "在客廳就能輕鬆做的十個有趣跳躍與平衡小運動，鍛鍊協調與體能。"
+      }
+    },
+    {
+      "id": "iAAyoz9U4cw",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "5-Min Capybara Relaxing Kids Yoga",
+        "zh": "5分鐘超萌水豚親子瑜伽伸展"
+      },
+      "summary": {
+        "en": "Calm, cozy stretches inspired by everyone's favorite chill animal—the capybara!",
+        "zh": "像可愛水豚一樣輕鬆舒展身心，五分鐘找回平靜與好姿勢。"
+      }
+    },
+    {
+      "id": "EwkDKfA_XH0",
+      "pillar": "wellness",
+      "channelId": "manman-study",
+      "lang": "cmn",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "5-Min Animal Yoga Stretch Challenge",
+        "zh": "5分鐘動物瑜伽伸展小挑戰"
+      },
+      "summary": {
+        "en": "Clear 15-second countdowns for each fun animal pose—easy to follow on iPad!",
+        "zh": "每個動物動作都有貼心倒數，跟著畫面模仿，輕鬆伸展超有趣！"
+      }
+    },
+
+    {
+      "id": "7yDmGnA8Hw0",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "3:50",
+      "minutes": 4,
+      "title": {
+        "en": "Can You Solve the Bridge Riddle?",
+        "zh": "邏輯大挑戰：你能解開吊橋謎題嗎？"
+      },
+      "summary": {
+        "en": "Pause the video and test your clever planning before the solution is revealed!",
+        "zh": "先暫停影片動動腦筋，看看你能不能想出最快安全過橋的聰明辦法！"
+      }
+    },
+    {
+      "id": "z-ZEfxAL9SI",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "3:35",
+      "minutes": 4,
+      "title": {
+        "en": "Can You Solve the Cuddly Duddly Riddle?",
+        "zh": "趣味推理謎題：幫毛茸茸小怪獸找規律！"
+      },
+      "summary": {
+        "en": "A playful pattern-and-logic brainteaser that rewards creative thinking.",
+        "zh": "充滿想像力的圖形與規律謎題，一起享受解謎的「啊哈！」時刻。"
+      }
+    },
+    {
+      "id": "Vlb2udqPx-M",
+      "pillar": "thinking",
+      "channelId": "jo-nakashima",
+      "lang": "en",
+      "duration": "4:20",
+      "minutes": 4,
+      "title": {
+        "en": "Easy Origami Jumping Frog",
+        "zh": "手工摺紙：真的會跳的紙青蛙！"
+      },
+      "summary": {
+        "en": "Fold a classic paper frog that really leaps when you press its back!",
+        "zh": "只要一張正方形紙，摺出輕輕一按就會跳遠的經典彈跳青蛙。"
+      }
+    },
+    {
+      "id": "MyIdJxLbC4g",
+      "pillar": "thinking",
+      "channelId": "jo-nakashima",
+      "lang": "en",
+      "duration": "11:03",
+      "minutes": 11,
+      "title": {
+        "en": "Origami Butterfly Tutorial",
+        "zh": "巧手摺紙：優雅的立體紙蝴蝶"
+      },
+      "summary": {
+        "en": "Take your time with crisp folds to create a beautiful paper butterfly for your desk.",
+        "zh": "練習細心對齊每一條摺線，完成一隻可以裝飾書桌的立體蝴蝶。"
+      }
+    },
+    {
+      "id": "hofFhokyOM4",
+      "pillar": "thinking",
+      "channelId": "chesskid",
+      "lang": "en",
+      "duration": "3:30",
+      "minutes": 4,
+      "title": {
+        "en": "Best 3-Minute Chess Lesson for Beginners",
+        "zh": "國際象棋 3 分鐘趣味入門小遊戲"
+      },
+      "summary": {
+        "en": "Learn how chess pieces think through a super fun beginner mini-game!",
+        "zh": "透過好玩的小遊戲輕鬆認識國際象棋，開啟策略思考的第一步。"
+      }
+    },
+    {
+      "id": "NTHnI3YoLbU",
+      "pillar": "thinking",
+      "channelId": "chesskid",
+      "lang": "en",
+      "duration": "4:41",
+      "minutes": 5,
+      "title": {
+        "en": "How To Play Chess Like a Champion",
+        "zh": "像小棋王一樣思考國際象棋"
+      },
+      "summary": {
+        "en": "Smart habits every young chess explorer can use to spot great moves.",
+        "zh": "學習三個簡單又聰明的下棋好習慣，培養專注與遠見。"
+      }
+    },
+    {
+      "id": "LbERSK1H9gI",
+      "pillar": "thinking",
+      "channelId": "beginneros",
+      "lang": "yue",
+      "duration": "3:46",
+      "minutes": 4,
+      "title": {
+        "en": "Easy Jumping Frog Origami (Cantonese)",
+        "zh": "廣東話摺紙教學：擺得又玩得的彈跳青蛙"
+      },
+      "summary": {
+        "en": "Friendly Hong Kong Cantonese origami guide—fold a frog and race it with family!",
+        "zh": "簡單易明的廣東話摺紙教學，摺好後還可以和爸爸媽媽比賽誰跳得遠！"
+      }
+    },
+    {
+      "id": "hIUQ5j8g6Ag",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "5:47",
+      "minutes": 6,
+      "title": {
+        "en": "Classic Paper Crane Origami for Kids",
+        "zh": "經典兒童摺紙教學：祝福紙鶴"
+      },
+      "summary": {
+        "en": "Step-by-step guide to folding the timeless paper crane of peace and good wishes.",
+        "zh": "一步步學會摺出象徵祝福與和平的經典紙鶴，送給最愛的人。"
+      }
+    }
+  ]
+}

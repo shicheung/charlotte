@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Charlotte's Treehouse · Whole-Person Learning Videos</title>
+  <meta name="description" content="A distraction-free bilingual YouTube learning hub curated for Charlotte—spanning science, art, music, stories, character, movement, and creative thinking.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Charlotte">
+  <meta name="theme-color" content="#FAF6EE">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="brand" id="brandHomeBtn" aria-label="Go to Explore home">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="42" height="42">
+        <span>
+          <span class="brand-title" data-i18n="brandTitle">Charlotte's Treehouse</span>
+          <span class="brand-sub" data-i18n="brandSub">Curious Mind · Kind Heart</span>
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <button type="button" class="nav-btn is-active" data-view="explore" id="navExplore">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          <span data-i18n="navExplore">Explore</span>
+        </button>
+        <button type="button" class="nav-btn" data-view="channels" id="navChannels">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg>
+          <span data-i18n="navChannels">Channels</span>
+        </button>
+        <button type="button" class="nav-btn" data-view="passport" id="navPassport">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+          <span data-i18n="navPassport">Passport</span>
+          <span class="nav-badge" id="navStampCount">0/6</span>
+        </button>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="timer-pill" id="timerPill" title="Gentle eye-rest reminder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5"/><path d="M9 2h6"/></svg>
+          <span id="timerLabel">20:00</span>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Interface language">
+          <button type="button" class="lang-opt is-active" data-ui-lang="en" id="langEnBtn">EN</button>
+          <button type="button" class="lang-opt" data-ui-lang="zh" id="langZhBtn">繁中</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- ======================================================
+         VIEW 1: EXPLORE VIDEOS
+         ====================================================== -->
+    <section id="viewExplore" class="view-panel" aria-label="Explore videos">
+      <div class="hero-card">
+        <div class="hero-text">
+          <p class="hero-eyebrow" id="heroGreeting">Hello, Charlotte!</p>
+          <h1 class="hero-title" data-i18n="heroTitle">What shall we discover today?</h1>
+          <p class="hero-copy" data-i18n="heroCopy">
+            Hand-picked English &amp; Chinese videos for curious minds, creative hands, happy hearts, and active bodies—free from distractions.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn-primary" id="surpriseBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+              <span data-i18n="surpriseBtn">Surprise Me!</span>
+            </button>
+            <button type="button" class="btn-secondary" id="heroPassportBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <span data-i18n="heroPassportBtn">My Explorer Passport</span>
+            </button>
+          </div>
+          <div class="hero-balance" id="heroBalance">
+            <span class="balance-label" data-i18n="todayBalance">Today's balance:</span>
+            <div class="balance-dots" id="heroBalanceDots"></div>
+            <span class="balance-count" id="heroBalanceText">0 / 6</span>
+          </div>
+        </div>
+        <div class="hero-art-frame">
+          <img src="assets/hero-treehouse.jpg" alt="A sunlit treehouse studio with a telescope, storybook, origami crane, and watercolor easel" width="1344" height="756">
+        </div>
+      </div>
+
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="pillarsHeading">Six Whole-Person Worlds</h2>
+        <p class="section-note" data-i18n="pillarsNote">Try mixing different worlds each day to light up your Passport!</p>
+      </div>
+
+      <div class="pillar-grid" id="pillarGrid" role="tablist" aria-label="Learning pillars"></div>
+
+      <div class="pillar-banner" id="pillarBanner" hidden>
+        <div>
+          <h3 class="pillar-banner-title" id="pillarBannerTitle"></h3>
+          <p class="pillar-banner-desc" id="pillarBannerDesc"></p>
+        </div>
+      </div>
+
+      <div class="filter-bar" aria-label="Filter videos">
+        <div class="filter-groups">
+          <div class="pill-group" id="langFilterGroup" role="group" aria-label="Video spoken language">
+            <button type="button" class="filter-pill is-active" data-vlang="all" data-i18n="langAll">All Languages</button>
+            <button type="button" class="filter-pill" data-vlang="en">English</button>
+            <button type="button" class="filter-pill" data-vlang="yue" data-i18n="langYue">Cantonese 粵語</button>
+            <button type="button" class="filter-pill" data-vlang="cmn" data-i18n="langCmn">Mandarin 國語</button>
+          </div>
+
+          <div class="pill-group" id="lenFilterGroup" role="group" aria-label="Video length">
+            <button type="button" class="filter-pill is-active" data-vlen="all" data-i18n="lenAll">Any Length</button>
+            <button type="button" class="filter-pill" data-vlen="short" data-i18n="lenShort">&lt; 6 min</button>
+            <button type="button" class="filter-pill" data-vlen="medium" data-i18n="lenMed">6–12 min</button>
+            <button type="button" class="filter-pill" data-vlen="long" data-i18n="lenLong">12+ min</button>
+          </div>
+
+          <button type="button" class="fav-toggle" id="favOnlyBtn" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+            <span data-i18n="favoritesOnly">Favorites</span>
+          </button>
+        </div>
+
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Search videos or channels..." autocomplete="off">
+          <button type="button" class="search-clear" id="searchClearBtn" hidden aria-label="Clear search">&times;</button>
+        </div>
+      </div>
+
+      <div id="activeChannelWrap" hidden>
+        <div class="active-channel-chip">
+          <span id="activeChannelLabel"></span>
+          <button type="button" id="clearChannelBtn" aria-label="Clear channel filter">&times;</button>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="resultsCount"></span>
+      </div>
+
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 2: TRUSTED CHANNELS
+         ====================================================== -->
+    <section id="viewChannels" class="view-panel" hidden aria-label="Trusted YouTube channels">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="channelsHeading">Trusted Learning Channels</h2>
+        <p class="section-note" data-i18n="channelsNote">Every channel here is chosen for warmth, accuracy, and joyful learning.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="pill-group" id="channelLangGroup" role="group" aria-label="Filter channels by language">
+          <button type="button" class="filter-pill is-active" data-clang="all" data-i18n="langAll">All Languages</button>
+          <button type="button" class="filter-pill" data-clang="en">English</button>
+          <button type="button" class="filter-pill" data-clang="yue" data-i18n="langYue">Cantonese 粵語</button>
+          <button type="button" class="filter-pill" data-clang="cmn" data-i18n="langCmn">Mandarin 國語</button>
+        </div>
+      </div>
+
+      <div class="channels-grid" id="channelsGrid"></div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 3: CHARLOTTE'S EXPLORER PASSPORT
+         ====================================================== -->
+    <section id="viewPassport" class="view-panel" hidden aria-label="Charlotte's Explorer Passport">
+      <div class="passport-hero">
+        <div class="passport-top">
+          <div>
+            <h2 class="section-title" data-i18n="passportHeading">Charlotte's Explorer Passport</h2>
+            <p class="section-note" data-i18n="passportNote">Watch videos from different worlds to collect today's whole-person stamps!</p>
+          </div>
+          <div class="passport-stats">
+            <div class="stat-chip">
+              <span class="stat-val" id="statTodayStamps">0/6</span>
+              <span class="stat-lbl" data-i18n="statToday">Today's Stamps</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-val" id="statWatchedTotal">0</span>
+              <span class="stat-lbl" data-i18n="statWatched">Videos Explored</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-val" id="statFavTotal">0</span>
+              <span class="stat-lbl" data-i18n="statStarred">Starred Favorites</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stamp-grid" id="stampGrid"></div>
+
+        <div class="balanced-banner" id="balancedBanner">
+          <div>
+            <h3 id="balancedTitle">Balanced Explorer Challenge</h3>
+            <p id="balancedDesc">Explore 3 different worlds today to earn your Balanced Explorer ribbon!</p>
+          </div>
+          <button type="button" class="btn-primary" id="passportSurpriseBtn" data-i18n="exploreNextWorld">Explore a New World</button>
+        </div>
+      </div>
+
+      <div class="passport-section">
+        <div class="section-head">
+          <h3 class="section-title" data-i18n="favShelfHeading">Charlotte's Starred Favorites</h3>
+        </div>
+        <div class="video-grid" id="favShelfGrid"></div>
+      </div>
+
+      <div class="passport-section">
+        <div class="section-head">
+          <h3 class="section-title" data-i18n="recentShelfHeading">Recently Explored</h3>
+        </div>
+        <div class="video-grid" id="recentShelfGrid"></div>
+      </div>
+
+      <div class="parent-panel">
+        <div class="section-head" style="margin-bottom: 6px;">
+          <h3 class="section-title" data-i18n="parentHeading">Parent Corner</h3>
+          <p class="section-note" data-i18n="parentNote">Saved locally on this iPad—no sign-in or tracking.</p>
+        </div>
+
+        <div class="parent-row">
+          <div>
+            <h4 data-i18n="restTimerTitle">Gentle Eye-Rest Reminder</h4>
+            <p data-i18n="restTimerDesc">Counts active watching time and shows a friendly 20-second eye-rest &amp; stretch break.</p>
+          </div>
+          <div class="pill-group" id="restIntervalGroup" role="group" aria-label="Eye-rest timer interval">
+            <button type="button" class="filter-pill" data-mins="15">15 min</button>
+            <button type="button" class="filter-pill is-active" data-mins="20">20 min</button>
+            <button type="button" class="filter-pill" data-mins="30">30 min</button>
+            <button type="button" class="filter-pill" data-mins="0" data-i18n="timerOff">Off</button>
+          </div>
+        </div>
+
+        <div class="parent-row">
+          <div>
+            <h4 data-i18n="tryBreakTitle">Try the Eye-Rest Stretch Break</h4>
+            <p data-i18n="tryBreakDesc">Preview or trigger a 20-second 20-20-20 eye rest anytime.</p>
+          </div>
+          <button type="button" class="btn-soft" id="triggerRestBtn" data-i18n="startRestNow">Take a 20s Eye Break</button>
+        </div>
+
+        <div class="parent-row">
+          <div>
+            <h4 data-i18n="resetTitle">Reset Explorer Progress</h4>
+            <p data-i18n="resetDesc">Clears today's stamps, watched history, and favorites on this device.</p>
+          </div>
+          <button type="button" class="btn-soft" id="resetProgressBtn" data-i18n="resetBtn">Reset Progress</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footerLeft">Made with love for Charlotte · Safe, distraction-free learning</span>
+    <span data-i18n="footerRight">Curated via data/catalog.json</span>
+  </footer>
+
+  <!-- ======================================================
+       THEATER VIDEO MODAL
+       ====================================================== -->
+  <div class="modal-backdrop" id="theaterModal" hidden role="dialog" aria-modal="true" aria-labelledby="theaterTitle">
+    <div class="theater-dialog">
+      <div class="theater-topbar">
+        <div class="theater-meta-pills" id="theaterPills"></div>
+        <button type="button" class="modal-close" id="theaterCloseBtn" aria-label="Close video">&times;</button>
+      </div>
+      <div class="player-stage" id="playerStage"></div>
+      <div class="theater-body">
+        <div class="theater-title-row">
+          <div>
+            <h2 class="theater-title" id="theaterTitle"></h2>
+            <p class="theater-channel" id="theaterChannel"></p>
+          </div>
+        </div>
+        <p class="theater-summary" id="theaterSummary"></p>
+        <div class="theater-actions">
+          <button type="button" class="btn-watched" id="theaterWatchedBtn"></button>
+          <button type="button" class="btn-secondary" id="theaterFavBtn"></button>
+          <button type="button" class="btn-soft" id="theaterSurpriseBtn" data-i18n="nextSurprise">Another Surprise</button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="theater-fallback" id="theaterYoutubeLink" data-i18n="openYoutube">Having trouble? Open on YouTube ↗</a>
+        </div>
+        <h3 class="related-head" data-i18n="moreInWorld">More to explore in this world</h3>
+        <div class="related-row" id="theaterRelated"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       20-MINUTE GENTLE EYE-REST MODAL
+       ====================================================== -->
+  <div class="modal-backdrop" id="restModal" hidden role="dialog" aria-modal="true" aria-labelledby="restModalTitle">
+    <div class="rest-dialog">
+      <div class="rest-ring-wrap">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="rest-ring-bg" cx="60" cy="60" r="52"/>
+          <circle class="rest-ring-fg" id="restRingFg" cx="60" cy="60" r="52" stroke-dasharray="326.73" stroke-dashoffset="0"/>
+        </svg>
+        <div class="rest-seconds" id="restSeconds">20s</div>
+      </div>
+      <h2 id="restModalTitle" data-i18n="restTitle">Time for an Eye-Rest Adventure!</h2>
+      <p id="restModalDesc" data-i18n="restDesc">
+        You've been exploring for a little while. Look out the window at something far away for 20 seconds, blink slowly, and reach for the sky!
+      </p>
+      <div class="rest-tips">
+        <div class="rest-tip" data-i18n="restTip1">Look far away (20s)</div>
+        <div class="rest-tip" data-i18n="restTip2">Big sky stretch</div>
+        <div class="rest-tip" data-i18n="restTip3">Sip some water</div>
+      </div>
+      <div class="rest-actions">
+        <button type="button" class="btn-primary" id="startCountdownBtn" data-i18n="startCountdown">Start 20-Second Eye Rest</button>
+        <button type="button" class="btn-soft" id="finishRestBtn" data-i18n="finishRest">All Refreshed — Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
