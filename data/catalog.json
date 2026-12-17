@@ -4,15 +4,21 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   },
   "pillars": [
     {
       "id": "science",
       "color": "#1F8A70",
       "tint": "#EAF6F2",
-      "name": { "en": "Science & Nature", "zh": "科學與自然" },
-      "short": { "en": "Science", "zh": "科學" },
+      "name": {
+        "en": "Science & Nature",
+        "zh": "科學與自然"
+      },
+      "short": {
+        "en": "Science",
+        "zh": "科學"
+      },
       "tagline": {
         "en": "Curious questions, space, animals, and how our world works.",
         "zh": "探索自然奧秘、宇宙行星、可愛動物與有趣科學實驗。"
@@ -22,8 +28,14 @@
       "id": "arts",
       "color": "#D95D48",
       "tint": "#FDF0EC",
-      "name": { "en": "Art & Music", "zh": "藝術與音樂" },
-      "short": { "en": "Art & Music", "zh": "藝術音樂" },
+      "name": {
+        "en": "Art & Music",
+        "zh": "藝術與音樂"
+      },
+      "short": {
+        "en": "Art & Music",
+        "zh": "藝術音樂"
+      },
       "tagline": {
         "en": "Step-by-step drawing, painting, melodies, and great composers.",
         "zh": "一步步學畫畫、創意手作、認識樂器與古典音樂家故事。"
@@ -33,8 +45,14 @@
       "id": "stories",
       "color": "#3858C6",
       "tint": "#EDF1FC",
-      "name": { "en": "Stories & World", "zh": "閱讀與世界" },
-      "short": { "en": "Stories", "zh": "故事世界" },
+      "name": {
+        "en": "Stories & World",
+        "zh": "閱讀與世界"
+      },
+      "short": {
+        "en": "Stories",
+        "zh": "故事世界"
+      },
       "tagline": {
         "en": "Award-winning read-alouds, Chinese idioms, and world geography.",
         "zh": "精選中英文有聲繪本、廣東話成語故事與世界地理探索。"
@@ -44,8 +62,14 @@
       "id": "character",
       "color": "#C97A22",
       "tint": "#FDF4E6",
-      "name": { "en": "Heart & Character", "zh": "品格與心靈" },
-      "short": { "en": "Character", "zh": "品格心靈" },
+      "name": {
+        "en": "Heart & Character",
+        "zh": "品格與心靈"
+      },
+      "short": {
+        "en": "Character",
+        "zh": "品格心靈"
+      },
       "tagline": {
         "en": "Growth mindset, kindness, empathy, emotions, and calm breathing.",
         "zh": "培養成長心態、同理心、自信勇敢，學會認識情緒與靜觀呼吸。"
@@ -55,8 +79,14 @@
       "id": "wellness",
       "color": "#3A8759",
       "tint": "#ECF6EF",
-      "name": { "en": "Move & Wellness", "zh": "運動與健康" },
-      "short": { "en": "Move", "zh": "運動健康" },
+      "name": {
+        "en": "Move & Wellness",
+        "zh": "運動與健康"
+      },
+      "short": {
+        "en": "Move",
+        "zh": "運動健康"
+      },
       "tagline": {
         "en": "Story yoga adventures, joyful stretching, and active breaks.",
         "zh": "有趣的故事瑜伽、動物伸展操與家居活力小運動。"
@@ -66,8 +96,14 @@
       "id": "thinking",
       "color": "#6453C7",
       "tint": "#F1EFFC",
-      "name": { "en": "Think & Make", "zh": "思考與創作" },
-      "short": { "en": "Think & Make", "zh": "思考創作" },
+      "name": {
+        "en": "Think & Make",
+        "zh": "思考與創作"
+      },
+      "short": {
+        "en": "Think & Make",
+        "zh": "思考創作"
+      },
       "tagline": {
         "en": "Clever riddles, hands-on origami, and beginner chess.",
         "zh": "動動腦筋解謎題、巧手摺紙與國際象棋趣味入門。"
@@ -557,7 +593,6 @@
         "zh": "火博士與湯博士聯手帶來彩虹火焰、液態氮與發光實驗，適合週末親子同看！"
       }
     },
-
     {
       "id": "Vs9YUUhBQGg",
       "pillar": "arts",
@@ -702,7 +737,6 @@
         "zh": "輕鬆認識不同樂器的名稱和演奏動詞，豐富音樂小知識！"
       }
     },
-
     {
       "id": "uezGdrm9XI8",
       "pillar": "stories",
@@ -831,7 +865,6 @@
         "zh": "跳出小小水井看看寬廣的世界——鼓勵自己永遠保持謙虛與好奇心！"
       }
     },
-
     {
       "id": "2zrtHt3bBmQ",
       "pillar": "character",
@@ -960,7 +993,6 @@
         "zh": "生氣是很正常的情緒，一起學習用不傷害自己和別人的方式慢慢冷靜下來。"
       }
     },
-
     {
       "id": "ALrdpsWYoJs",
       "pillar": "wellness",
@@ -1073,7 +1105,6 @@
         "zh": "每個動物動作都有貼心倒數，跟著畫面模仿，輕鬆伸展超有趣！"
       }
     },
-
     {
       "id": "7yDmGnA8Hw0",
       "pillar": "thinking",
@@ -1200,6 +1231,102 @@
       "summary": {
         "en": "Step-by-step guide to folding the timeless paper crane of peace and good wishes.",
         "zh": "一步步學會摺出象徵祝福與和平的經典紙鶴，送給最愛的人。"
+      }
+    },
+    {
+      "id": "1vg6ef-Udes",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "4:34",
+      "minutes": 5,
+      "title": {
+        "en": "Why Do We Put Salt on Icy Sidewalks?",
+        "zh": "為什麼要在結冰的路面上撒鹽？"
+      },
+      "summary": {
+        "en": "Join Mister Brown and Squeaks to discover the cool science of freezing points and how salt melts winter ice!",
+        "zh": "跟著布朗先生與機器鼠 Squeaks，一起探索凝固點的科學奧秘，看看鹽巴如何融化冰雪！"
+      }
+    },
+    {
+      "id": "Gxsym0KmwJQ",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "7:53",
+      "minutes": 8,
+      "title": {
+        "en": "How To Draw Cartoon Hot Chocolate",
+        "zh": "一步步畫出暖笠笠棉花糖熱朱古力"
+      },
+      "summary": {
+        "en": "Grab your markers and learn how to draw a cozy mug of hot chocolate with smiling marshmallow buddies!",
+        "zh": "拿起彩色筆，跟著 Rob 爸爸一起畫出一杯熱騰騰、漂著可愛棉花糖笑臉的美味熱朱古力！"
+      }
+    },
+    {
+      "id": "5ISKUMy1980",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "7:51",
+      "minutes": 8,
+      "title": {
+        "en": "'Too Much Glue' read by Nicole Byer",
+        "zh": "繪本朗讀《膠水太多啦！》（Nicole Byer 朗讀）"
+      },
+      "summary": {
+        "en": "When Matty turns himself into a glue-covered art project, his classmates must use teamwork and creativity to unstick him!",
+        "zh": "當調皮的麥蒂不小心把自己黏成一件超大型藝術品，全班同學發揮想像力與團隊合作合力幫他脫困！"
+      }
+    },
+    {
+      "id": "ZBwNth71lHs",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "4:29",
+      "minutes": 4,
+      "title": {
+        "en": "DIY Mindful Glitter Jar (RTHK Cantonese)",
+        "zh": "自製靜觀瓶：讓心情沉澱的小法寶（香港電台）"
+      },
+      "summary": {
+        "en": "Learn how watching swirling glitter settle in a calming jar helps soothe big feelings and brings peaceful thoughts.",
+        "zh": "跟隨香港電台節目學習動手自製靜觀瓶，注視緩緩下沉的閃粉，幫助小朋友在心緒不寧時平靜情緒、安頓心靈。"
+      }
+    },
+    {
+      "id": "pqURGY-PaMY",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "5:45",
+      "minutes": 6,
+      "title": {
+        "en": "5-Min Bedtime Yoga: Leo the Little Lion",
+        "zh": "5分鐘兒童睡前瑜伽：小獅子Leo的放鬆魔法"
+      },
+      "summary": {
+        "en": "Join Leo the little lion in gentle stretches and calming breaths to relax your body and drift peacefully into sweet dreams.",
+        "zh": "跟著小獅子 Leo 一起做星星伸展、彎彎月亮與深呼吸，放鬆緊繃的肌肉，在溫柔的故事中安靜入睡。"
+      }
+    },
+    {
+      "id": "_QS1LdMb8HM",
+      "pillar": "thinking",
+      "channelId": "beginneros",
+      "lang": "yue",
+      "duration": "2:24",
+      "minutes": 2,
+      "title": {
+        "en": "Easy Fortune Teller Origami (Cantonese)",
+        "zh": "廣東話摺紙教學：童年經典東南西北遊戲紙"
+      },
+      "summary": {
+        "en": "Step-by-step Cantonese tutorial on how to fold the classic paper fortune teller and create fun games with friends!",
+        "zh": "一步步廣東話教學，教你輕鬆摺出童年經典「東南西北」，寫入不同趣味小任務，和朋友家人一起開心玩！"
       }
     }
   ]
