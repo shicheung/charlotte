@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "pillars": [
     {
@@ -252,6 +252,17 @@
       "description": {
         "en": "Fun Cantonese lessons exploring musical instruments and everyday words.",
         "zh": "輕鬆有趣的廣東話教學，認識各種中西樂器與生活詞彙。"
+      }
+    },
+    {
+      "id": "felice-studio",
+      "name": "Felice Studio 音樂教室",
+      "lang": "yue",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/@felice.studio",
+      "description": {
+        "en": "Cantonese classical music and instrument tutorials for children.",
+        "zh": "以廣東話介紹古典音樂、西洋樂器與音樂基礎常識的兒童頻道。"
       }
     },
     {
@@ -1327,6 +1338,198 @@
       "summary": {
         "en": "Step-by-step Cantonese tutorial on how to fold the classic paper fortune teller and create fun games with friends!",
         "zh": "一步步廣東話教學，教你輕鬆摺出童年經典「東南西北」，寫入不同趣味小任務，和朋友家人一起開心玩！"
+      }
+    },
+    {
+      "id": "VLpSxHwfU04",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "4:59",
+      "minutes": 5,
+      "title": {
+        "en": "How Airplanes Fly! | Airplane Science",
+        "zh": "飛機是怎麼飛上天的？飛機背後的科學原理"
+      },
+      "summary": {
+        "en": "Join Jessi and Squeaks as they explore wing shape, engine thrust, and the aerodynamic forces that lift huge planes into the sky.",
+        "zh": "和 Jessi 與機器人小松鼠 Squeaks 一起探索機翼形狀、引擎推力以及空氣動力學如何讓龐大的飛機升空翺翔。"
+      }
+    },
+    {
+      "id": "xiHpbIq4pjI",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "2:47",
+      "minutes": 3,
+      "title": {
+        "en": "Energy Machine: Kinetic & Potential Energy in Motion",
+        "zh": "香港科學館「能量穿梭機」：能量轉化精彩示範"
+      },
+      "summary": {
+        "en": "Watch the Hong Kong Science Museum's iconic 22-metre-tall Energy Machine send rolling balls through multi-story tracks, showcasing kinetic and potential energy.",
+        "zh": "欣賞香港科學館中央高達22公尺的鎮館展品「能量穿梭機」，透過滾球穿梭兩座高塔，生動展示重力勢能與動能的轉化。"
+      }
+    },
+    {
+      "id": "HyusEfLCbyc",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "13:37",
+      "minutes": 14,
+      "title": {
+        "en": "How To Draw A Baby Reindeer Learning To Fly",
+        "zh": "如何畫一隻學飛的小馴鹿：可愛節日簡筆畫"
+      },
+      "summary": {
+        "en": "Follow step-by-step drawing instructions with Rob to sketch and color an adorable baby reindeer wearing a pilot hat and learning to fly.",
+        "zh": "跟著 Rob 爸爸的步驟，一步步畫出頭戴小飛行帽、在空中展翅學飛的超可愛小馴鹿，並塗上豐富色彩。"
+      }
+    },
+    {
+      "id": "DZ7PBI0XGhs",
+      "pillar": "arts",
+      "channelId": "felice-studio",
+      "lang": "yue",
+      "duration": "3:30",
+      "minutes": 4,
+      "title": {
+        "en": "Classical Music Instruments in Cantonese",
+        "zh": "西洋古典樂器的粵語名稱與發音介紹"
+      },
+      "summary": {
+        "en": "Learn the Cantonese names and authentic pronunciations of popular classical orchestral instruments including the piano, flute, clarinet, and saxophone.",
+        "zh": "以道地廣東話認識管弦樂團常見的西洋樂器，包括鋼琴、長笛、單簧管及薩克斯風，輕鬆豐富音樂知識。"
+      }
+    },
+    {
+      "id": "kMpJuwsQ4D0",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "10:15",
+      "minutes": 10,
+      "title": {
+        "en": "'The Magician's Hat' read by Alison Brie",
+        "zh": "《魔術師的帽子》：跟著閱讀展開想像奇幻旅程"
+      },
+      "summary": {
+        "en": "Actress Alison Brie reads Malcolm Mitchell's uplifting story about a magical book that teaches children that reading can help them achieve any dream.",
+        "zh": "演員 Alison Brie 朗讀溫馨繪本《魔術師的帽子》，帶領孩子明白書本就像神奇魔術帽一樣，能啟發無限想像與夢想。"
+      }
+    },
+    {
+      "id": "ZlA-oYwnHwE",
+      "pillar": "stories",
+      "channelId": "story-corner",
+      "lang": "yue",
+      "duration": "6:30",
+      "minutes": 7,
+      "title": {
+        "en": "Rabbit Borrows Land: Hard Work & Sharing (Cantonese Read-Aloud)",
+        "zh": "《兔子借地》：勤勞耕耘與樂於分享的溫馨繪本"
+      },
+      "summary": {
+        "en": "A heartwarming Cantonese bedtime story about a clever rabbit who cultivates the land diligently and learns the joy of helping others in need.",
+        "zh": "溫馨的廣東話繪本故事《兔子借地》，講述勤勞的兔子如何用心耕耘土地，並在收成後熱心分享、幫助周圍朋友。"
+      }
+    },
+    {
+      "id": "rg_MeWhJW7I",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "4:49",
+      "minutes": 5,
+      "title": {
+        "en": "Growth Mindset: The Magic of Mistakes",
+        "zh": "成長型思維：從錯誤中學習的奇妙力量"
+      },
+      "summary": {
+        "en": "Mojo learns that making mistakes isn't failure—it is actually the secret to challenging your brain and growing smarter every single day.",
+        "zh": "怪獸 Mojo 發現犯錯並不可怕，反而能讓大腦不斷接受挑戰、鍛鍊得更聰明強大，培養積極面對挫折的成長心態。"
+      }
+    },
+    {
+      "id": "KcNtqgScyeQ",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "2:23",
+      "minutes": 2,
+      "title": {
+        "en": "Mindful Walking: Cultivating Focus Step by Step",
+        "zh": "靜觀步行：一步一步感受專注與身心平靜"
+      },
+      "summary": {
+        "en": "Guided in gentle Cantonese, children practice mindful walking, paying mindful attention to every step and learning how to calm busy thoughts.",
+        "zh": "跟著溫和親切的廣東話指引練習「靜觀步行」，把注意力帶到每一步與身體重心移動，學習讓浮躁的心情安靜沉澱。"
+      }
+    },
+    {
+      "id": "wUcqBo4Tbks",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "15:06",
+      "minutes": 15,
+      "title": {
+        "en": "Magic Museum | Kids Yoga Adventure",
+        "zh": "奇幻博物館：兒童瑜伽冒險故事"
+      },
+      "summary": {
+        "en": "Jaime leads an exciting imaginative yoga adventure through a magical museum where dinosaur skeletons, statues, and ancient artifacts come alive.",
+        "zh": "跟著 Jaime 老師走進奇幻博物館，透過生動活潑的瑜伽體式模仿恐龍骨架、古代雕像與展品，鍛鍊身體平衡與柔軟度。"
+      }
+    },
+    {
+      "id": "x0PK8FOSagk",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "9:05",
+      "minutes": 9,
+      "title": {
+        "en": "17 Fun Kids Yoga Poses: Active Movement & Focus at Home",
+        "zh": "孩子坐不住？17個兒童瑜伽動作在家放電練專注"
+      },
+      "summary": {
+        "en": "PeiPei teacher demonstrates 17 fun, easy animal-inspired yoga poses designed to help energetic kids stretch, release energy, and build balance at home.",
+        "zh": "沛沛老師示範17個好玩又簡單的仿生瑜伽體式，幫助活力充沛的孩子在家伸展肢體、消耗精力並培養核心穩定與平衡感。"
+      }
+    },
+    {
+      "id": "hYo64qPEGw8",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:18",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Trickster God Riddle?",
+        "zh": "你能解開惡作劇之神的邏輯謎題嗎？"
+      },
+      "summary": {
+        "en": "Test your deductive logic as the trickster god Loki challenges you to a strategy game, challenging you to spot the hidden mathematical winning pattern.",
+        "zh": "北歐神話中的惡作劇之神洛基向你提出劃線策略挑戰，運用巧妙的逆向思維與數學模式突破陷阱贏得勝利。"
+      }
+    },
+    {
+      "id": "X2hpGgbZtZ8",
+      "pillar": "thinking",
+      "channelId": "beginneros",
+      "lang": "yue",
+      "duration": "2:32",
+      "minutes": 3,
+      "title": {
+        "en": "Super Easy Boat Origami (Cantonese Step-by-Step)",
+        "zh": "【摺紙教學】超簡單摺紙：船（廣東話親切講解）"
+      },
+      "summary": {
+        "en": "Learn how to fold a classic paper boat step-by-step with clear Cantonese instructions, training fine motor skills, spatial reasoning, and patience.",
+        "zh": "跟著 Beginneros 的道地廣東話教學，用一張正方形紙一步步折出經典紙小船，鍛鍊手指精細動作與空間幾何思維。"
       }
     }
   ]
