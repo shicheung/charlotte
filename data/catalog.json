@@ -108,6 +108,23 @@
         "en": "Clever riddles, hands-on origami, and beginner chess.",
         "zh": "動動腦筋解謎題、巧手摺紙與國際象棋趣味入門。"
       }
+    },
+    {
+      "id": "hymns",
+      "color": "#B5487B",
+      "tint": "#FBF0F5",
+      "name": {
+        "en": "Christian Hymns",
+        "zh": "基督教詩歌"
+      },
+      "short": {
+        "en": "Hymns",
+        "zh": "詩歌"
+      },
+      "tagline": {
+        "en": "Uplifting praise songs, gentle blessings, and joyful worship for children.",
+        "zh": "溫暖動聽的兒童讚美詩歌與祝福旋律，以歌聲感受平安與喜樂。"
+      }
     }
   ],
   "channels": [
@@ -269,7 +286,7 @@
       "id": "agwmm",
       "name": "基恩敬拜 Amazing Grace Worship",
       "lang": "yue",
-      "pillar": "arts",
+      "pillar": "hymns",
       "url": "https://www.youtube.com/@AmazingGraceWorship",
       "description": {
         "en": "Warm Hong Kong Cantonese Christian hymns and worship music sharing peace, love, and hope.",
@@ -1611,7 +1628,7 @@
     },
     {
       "id": "bqp4OB6ZxsA",
-      "pillar": "arts",
+      "pillar": "hymns",
       "channelId": "agwmm",
       "lang": "yue",
       "duration": "3:21",
