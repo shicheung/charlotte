@@ -16,10 +16,23 @@
       greetingEvening: 'Good evening, Charlotte!',
       heroTitle: 'What shall we discover today?',
       heroCopy: 'Hand-picked English & Chinese videos for curious minds, creative hands, happy hearts, and active bodies—free from distractions.',
+      heroTodayBtn: (n) => (n ? `Today's New (${n})` : "Today's New Videos"),
       surpriseBtn: 'Surprise Me!',
-      heroPassportBtn: 'My Explorer Passport',
+      heroPassportBtn: 'Passport',
       todayBalance: "Today's balance:",
-      pillarsHeading: 'Six Whole-Person Worlds',
+      todayNewHeading: "Today's New Videos",
+      latestNewHeading: 'Latest New Videos',
+      todayDateChip: (dateStr, n) => `${dateStr} · ${n} new`,
+      todayNewSub: 'Fresh bilingual picks added across all 6 worlds for Charlotte to explore.',
+      todayExpand: (n) => `Show all ${n} new videos ↓`,
+      todayCollapse: 'Show fewer ↑',
+      todayEmptyLang: 'No new videos in this language today—try "All" or explore the full library below!',
+      newBadge: 'NEW',
+      newOnly: 'New',
+      langAllShort: 'All',
+      langYueShort: '粵語',
+      langCmnShort: '國語',
+      pillarsHeading: 'Explore All Six Worlds',
       pillarsNote: 'Try mixing different worlds each day to light up your Passport!',
       allWorlds: 'All Worlds',
       videosCount: (n) => `${n} ${n === 1 ? 'video' : 'videos'}`,
@@ -107,10 +120,23 @@
       greetingEvening: '晚上好，Charlotte！',
       heroTitle: '今天想一起探索什麼新世界？',
       heroCopy: '精選中英文高質素教育影片，涵蓋科學、藝術、故事、品格、運動與思考，無廣告雜訊，安心探索。',
+      heroTodayBtn: (n) => (n ? `今日新片 (${n})` : '今日最新精選'),
       surpriseBtn: '給我一個驚喜！',
-      heroPassportBtn: '我的探索護照',
+      heroPassportBtn: '探索護照',
       todayBalance: '今日全人平衡：',
-      pillarsHeading: '六大全人成長世界',
+      todayNewHeading: '今日最新精選',
+      latestNewHeading: '最新精選新片',
+      todayDateChip: (dateStr, n) => `${dateStr} · ${n} 條新片`,
+      todayNewSub: '每天為 Charlotte 精選橫跨六大世界的中英文優質新片。',
+      todayExpand: (n) => `展開全部 ${n} 條新片 ↓`,
+      todayCollapse: '收起部分新片 ↑',
+      todayEmptyLang: '今天暫時沒有這個語言的新片，試試看「全部」或瀏覽下方完整影片庫！',
+      newBadge: '新片',
+      newOnly: '最新',
+      langAllShort: '全部',
+      langYueShort: '粵語',
+      langCmnShort: '國語',
+      pillarsHeading: '探索六大全人成長世界',
       pillarsNote: '每天探索不同領域，點亮你的專屬探索護照印章！',
       allWorlds: '全部世界',
       videosCount: (n) => `${n} 條影片`,
@@ -213,9 +239,14 @@
     selectedPillar: 'all',
     selectedLang: 'all',
     selectedLen: 'all',
+    newOnly: false,
     favOnly: false,
     selectedChannel: null,
     channelLangFilter: 'all',
+    todayLang: 'all',
+    todayExpanded: false,
+    latestDate: null,
+    newVideoIds: new Set(),
     search: '',
     currentVideoId: null,
     // Persisted user data
@@ -426,12 +457,132 @@
     }
   }
 
+  function computeLatestBatch() {
+    const videos = state.catalog.videos;
+    let maxDate = '';
+    videos.forEach((v) => {
+      if (v.addedDate && v.addedDate > maxDate) maxDate = v.addedDate;
+    });
+
+    if (maxDate) {
+      state.latestDate = maxDate;
+      const ids = new Set();
+      videos.forEach((v) => {
+        if (v.addedDate === maxDate) ids.add(v.id);
+      });
+      // Also include any trailing videos appended manually without addedDate
+      for (let i = videos.length - 1; i >= 0; i -= 1) {
+        if (!videos[i].addedDate) ids.add(videos[i].id);
+        else break;
+      }
+      state.newVideoIds = ids;
+    } else {
+      state.latestDate = state.catalog.meta?.updated || todayKey();
+      state.newVideoIds = new Set(videos.slice(-12).map((v) => v.id));
+    }
+  }
+
+  function formatBatchDate(isoDate) {
+    if (!isoDate) return '';
+    const parts = isoDate.split('-').map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return isoDate;
+    const [, m, d] = parts;
+    if (state.uiLang === 'zh') return `${m}月${d}日`;
+    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    return `${months[m - 1] || m} ${d}`;
+  }
+
+  function interleaveByPillar(list) {
+    const buckets = state.catalog.pillars.map((p, idx) => {
+      const items = list.filter((v) => v.pillar === p.id);
+      const preferEn = (idx % 2 === 0);
+      const firstLang = items.filter((v) => (preferEn ? v.lang === 'en' : v.lang !== 'en'));
+      const otherLang = items.filter((v) => (preferEn ? v.lang !== 'en' : v.lang === 'en'));
+      const interleaved = [];
+      const maxLen = Math.max(firstLang.length, otherLang.length);
+      for (let j = 0; j < maxLen; j += 1) {
+        if (j < firstLang.length) interleaved.push(firstLang[j]);
+        if (j < otherLang.length) interleaved.push(otherLang[j]);
+      }
+      return interleaved;
+    });
+    const mixed = [];
+    let more = true;
+    for (let i = 0; more; i += 1) {
+      more = false;
+      for (const bucket of buckets) {
+        if (i < bucket.length) {
+          mixed.push(bucket[i]);
+          more = true;
+        }
+      }
+    }
+    return mixed;
+  }
+
+  function renderTodayNew() {
+    const section = document.getElementById('todayNewSection');
+    const allNew = [...state.catalog.videos]
+      .reverse()
+      .filter((v) => state.newVideoIds.has(v.id));
+
+    if (allNew.length === 0) {
+      section.hidden = true;
+      return;
+    }
+    section.hidden = false;
+
+    const isToday = state.latestDate === todayKey();
+    document.getElementById('todayNewHeading').textContent = isToday
+      ? t('todayNewHeading')
+      : t('latestNewHeading');
+
+    const dateLabel = formatBatchDate(state.latestDate);
+    document.getElementById('todayDateChip').textContent = t('todayDateChip', dateLabel, allNew.length);
+    document.getElementById('todayNewSub').textContent = t('todayNewSub');
+    document.getElementById('heroTodayBtnText').textContent = t('heroTodayBtn', allNew.length);
+
+    const langFiltered = state.todayLang === 'all'
+      ? allNew
+      : allNew.filter((v) => v.lang === state.todayLang);
+    const ordered = interleaveByPillar(langFiltered);
+
+    const grid = document.getElementById('todayNewGrid');
+    const footer = document.getElementById('todayFooter');
+    const expandBtn = document.getElementById('todayExpandBtn');
+
+    if (ordered.length === 0) {
+      grid.innerHTML = `
+        <div class="empty-state" style="grid-column:1/-1;padding:28px;">
+          <p style="margin:0;">${escapeHtml(t('todayEmptyLang'))}</p>
+        </div>`;
+      footer.hidden = true;
+      return;
+    }
+
+    const previewCount = 6;
+    const visible = state.todayExpanded ? ordered : ordered.slice(0, previewCount);
+    grid.innerHTML = visible.map((v) => createVideoCardHtml(v)).join('');
+
+    if (ordered.length > previewCount) {
+      footer.hidden = false;
+      expandBtn.textContent = state.todayExpanded
+        ? t('todayCollapse')
+        : t('todayExpand', ordered.length);
+    } else {
+      footer.hidden = true;
+    }
+  }
+
   function getFilteredVideos() {
     const q = state.search.trim().toLowerCase();
-    const filtered = state.catalog.videos.filter((v) => {
+    // Show newest curated videos first in every category
+    const newestFirst = [...state.catalog.videos].reverse();
+    const filtered = newestFirst.filter((v) => {
       if (state.selectedPillar !== 'all' && v.pillar !== state.selectedPillar) return false;
       if (state.selectedLang !== 'all' && v.lang !== state.selectedLang) return false;
       if (state.selectedChannel && v.channelId !== state.selectedChannel) return false;
+      if (state.newOnly && !state.newVideoIds.has(v.id)) return false;
       if (state.favOnly && !state.favorites.includes(v.id)) return false;
 
       if (state.selectedLen === 'short' && v.minutes >= 6) return false;
@@ -453,19 +604,7 @@
     });
 
     if (state.selectedPillar === 'all' && !state.selectedChannel && !q) {
-      const buckets = state.catalog.pillars.map((p) => filtered.filter((v) => v.pillar === p.id));
-      const mixed = [];
-      let more = true;
-      for (let i = 0; more; i += 1) {
-        more = false;
-        for (const bucket of buckets) {
-          if (i < bucket.length) {
-            mixed.push(bucket[i]);
-            more = true;
-          }
-        }
-      }
-      return mixed;
+      return interleaveByPillar(filtered);
     }
 
     return filtered;
@@ -476,6 +615,7 @@
     const ch = state.channelMap.get(v.channelId);
     const isStarred = state.favorites.includes(v.id);
     const isWatched = state.watched.includes(v.id);
+    const isNew = state.newVideoIds.has(v.id);
     const langText = UI_STRINGS[state.uiLang].langShort[v.lang] || v.lang;
     const thumb = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
 
@@ -494,6 +634,7 @@
         <div class="card-body">
           <div class="card-pillar-row">
             <span class="card-pillar-pill" style="--p-color:${p.color};--p-tint:${p.tint}">${escapeHtml(loc(p.short))}</span>
+            ${isNew ? `<span class="new-pill">${escapeHtml(t('newBadge'))}</span>` : ''}
           </div>
           <button type="button" class="card-title-btn" data-play="${v.id}">${escapeHtml(loc(v.title))}</button>
           <p class="card-summary">${escapeHtml(loc(v.summary))}</p>
@@ -624,6 +765,7 @@
   function renderAll() {
     updateStaticTranslations();
     renderBalanceBar();
+    renderTodayNew();
     renderPillars();
     renderVideos();
     renderChannels();
@@ -652,6 +794,7 @@
     state.selectedPillar = 'all';
     state.selectedLang = 'all';
     state.selectedLen = 'all';
+    state.newOnly = false;
     state.favOnly = false;
     state.selectedChannel = null;
     state.search = '';
@@ -660,6 +803,11 @@
     document.getElementById('searchClearBtn').hidden = true;
     document.querySelectorAll('#langFilterGroup .filter-pill').forEach((b) => b.classList.toggle('is-active', b.dataset.vlang === 'all'));
     document.querySelectorAll('#lenFilterGroup .filter-pill').forEach((b) => b.classList.toggle('is-active', b.dataset.vlen === 'all'));
+    const newBtn = document.getElementById('newOnlyBtn');
+    if (newBtn) {
+      newBtn.classList.remove('is-active');
+      newBtn.setAttribute('aria-pressed', 'false');
+    }
     const favBtn = document.getElementById('favOnlyBtn');
     favBtn.classList.remove('is-active');
     favBtn.setAttribute('aria-pressed', 'false');
@@ -681,6 +829,7 @@
       showToast(t('toastFavRemoved'));
     }
     saveProgress();
+    renderTodayNew();
     renderVideos();
     renderPassport();
     if (state.currentVideoId === videoId) renderTheaterMeta();
@@ -705,6 +854,7 @@
 
     saveProgress();
     renderBalanceBar();
+    renderTodayNew();
     renderPillars();
     renderVideos();
     renderPassport();
@@ -902,9 +1052,28 @@
       });
     });
 
+    document.getElementById('heroTodayBtn').addEventListener('click', () => {
+      document.getElementById('todayNewSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
     document.getElementById('surpriseBtn').addEventListener('click', () => pickSurpriseVideo(true));
-    document.getElementById('heroPassportBtn').addEventListener('click', () => setView('passport'));
+    const heroPassportBtn = document.getElementById('heroPassportBtn');
+    if (heroPassportBtn) heroPassportBtn.addEventListener('click', () => setView('passport'));
+    document.getElementById('heroBalance').addEventListener('click', () => setView('passport'));
+    document.getElementById('heroBalance').style.cursor = 'pointer';
     document.getElementById('passportSurpriseBtn').addEventListener('click', () => pickSurpriseVideo(true));
+
+    document.getElementById('todayLangGroup').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-tlang]');
+      if (!btn) return;
+      state.todayLang = btn.dataset.tlang;
+      document.querySelectorAll('#todayLangGroup .filter-pill').forEach((b) => b.classList.toggle('is-active', b === btn));
+      renderTodayNew();
+    });
+
+    document.getElementById('todayExpandBtn').addEventListener('click', () => {
+      state.todayExpanded = !state.todayExpanded;
+      renderTodayNew();
+    });
 
     document.getElementById('timerPill').addEventListener('click', () => {
       if (state.restMinutes <= 0) {
@@ -937,6 +1106,14 @@
       if (!btn) return;
       state.selectedLen = btn.dataset.vlen;
       document.querySelectorAll('#lenFilterGroup .filter-pill').forEach((b) => b.classList.toggle('is-active', b === btn));
+      renderVideos();
+    });
+
+    document.getElementById('newOnlyBtn').addEventListener('click', () => {
+      state.newOnly = !state.newOnly;
+      const btn = document.getElementById('newOnlyBtn');
+      btn.classList.toggle('is-active', state.newOnly);
+      btn.setAttribute('aria-pressed', String(state.newOnly));
       renderVideos();
     });
 
@@ -1072,6 +1249,7 @@
       data.pillars.forEach((p) => state.pillarMap.set(p.id, p));
       data.channels.forEach((c) => state.channelMap.set(c.id, c));
       data.videos.forEach((v) => state.videoMap.set(v.id, v));
+      computeLatestBatch();
 
       renderAll();
       startSessionTicker();

@@ -75,13 +75,13 @@
             Hand-picked English &amp; Chinese videos for curious minds, creative hands, happy hearts, and active bodies—free from distractions.
           </p>
           <div class="hero-actions">
-            <button type="button" class="btn-primary" id="surpriseBtn">
+            <button type="button" class="btn-primary" id="heroTodayBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+              <span id="heroTodayBtnText" data-i18n="heroTodayBtn">Today's New Videos</span>
+            </button>
+            <button type="button" class="btn-secondary" id="surpriseBtn">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
               <span data-i18n="surpriseBtn">Surprise Me!</span>
-            </button>
-            <button type="button" class="btn-secondary" id="heroPassportBtn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-              <span data-i18n="heroPassportBtn">My Explorer Passport</span>
             </button>
           </div>
           <div class="hero-balance" id="heroBalance">
@@ -95,8 +95,41 @@
         </div>
       </div>
 
+      <!-- ====================================================
+           TODAY'S NEW VIDEOS SPOTLIGHT
+           ==================================================== -->
+      <section class="today-spotlight" id="todayNewSection" aria-labelledby="todayNewHeading">
+        <div class="today-head">
+          <div class="today-title-group">
+            <span class="today-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            </span>
+            <div>
+              <div class="today-title-line">
+                <h2 class="today-heading" id="todayNewHeading" data-i18n="todayNewHeading">Today's New Videos</h2>
+                <span class="today-date-chip" id="todayDateChip"></span>
+              </div>
+              <p class="today-sub" id="todayNewSub"></p>
+            </div>
+          </div>
+
+          <div class="pill-group today-lang-group" id="todayLangGroup" role="group" aria-label="Filter today's new videos by language">
+            <button type="button" class="filter-pill is-active" data-tlang="all" data-i18n="langAllShort">All</button>
+            <button type="button" class="filter-pill" data-tlang="en">EN</button>
+            <button type="button" class="filter-pill" data-tlang="yue" data-i18n="langYueShort">粵語</button>
+            <button type="button" class="filter-pill" data-tlang="cmn" data-i18n="langCmnShort">國語</button>
+          </div>
+        </div>
+
+        <div class="video-grid" id="todayNewGrid"></div>
+
+        <div class="today-footer" id="todayFooter" hidden>
+          <button type="button" class="btn-secondary today-expand-btn" id="todayExpandBtn"></button>
+        </div>
+      </section>
+
       <div class="section-head">
-        <h2 class="section-title" data-i18n="pillarsHeading">Six Whole-Person Worlds</h2>
+        <h2 class="section-title" data-i18n="pillarsHeading">Explore All Six Worlds</h2>
         <p class="section-note" data-i18n="pillarsNote">Try mixing different worlds each day to light up your Passport!</p>
       </div>
 
@@ -124,6 +157,11 @@
             <button type="button" class="filter-pill" data-vlen="medium" data-i18n="lenMed">6–12 min</button>
             <button type="button" class="filter-pill" data-vlen="long" data-i18n="lenLong">12+ min</button>
           </div>
+
+          <button type="button" class="fav-toggle" id="newOnlyBtn" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+            <span data-i18n="newOnly">New</span>
+          </button>
 
           <button type="button" class="fav-toggle" id="favOnlyBtn" aria-pressed="false">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
