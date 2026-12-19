@@ -23,7 +23,7 @@
       todayNewHeading: "Today's New Videos",
       latestNewHeading: 'Latest New Videos',
       todayDateChip: (dateStr, n) => `${dateStr} · ${n} new`,
-      todayNewSub: 'Fresh bilingual picks added across all 6 worlds for Charlotte to explore.',
+      todayNewSub: 'Fresh bilingual picks added across all 7 worlds for Charlotte to explore.',
       todayExpand: (n) => `Show all ${n} new videos ↓`,
       todayCollapse: 'Show fewer ↑',
       todayEmptyLang: 'No new videos in this language today—try "All" or explore the full library below!',
@@ -32,7 +32,7 @@
       langAllShort: 'All',
       langYueShort: '粵語',
       langCmnShort: '國語',
-      pillarsHeading: 'Explore All Six Worlds',
+      pillarsHeading: 'Explore All Seven Worlds',
       pillarsNote: 'Try mixing different worlds each day to light up your Passport!',
       allWorlds: 'All Worlds',
       videosCount: (n) => `${n} ${n === 1 ? 'video' : 'videos'}`,
@@ -127,7 +127,7 @@
       todayNewHeading: '今日最新精選',
       latestNewHeading: '最新精選新片',
       todayDateChip: (dateStr, n) => `${dateStr} · ${n} 條新片`,
-      todayNewSub: '每天為 Charlotte 精選橫跨六大世界的中英文優質新片。',
+      todayNewSub: '每天為 Charlotte 精選橫跨七大世界的中英文優質新片。',
       todayExpand: (n) => `展開全部 ${n} 條新片 ↓`,
       todayCollapse: '收起部分新片 ↑',
       todayEmptyLang: '今天暫時沒有這個語言的新片，試試看「全部」或瀏覽下方完整影片庫！',
@@ -136,7 +136,7 @@
       langAllShort: '全部',
       langYueShort: '粵語',
       langCmnShort: '國語',
-      pillarsHeading: '探索六大全人成長世界',
+      pillarsHeading: '探索七大全人成長世界',
       pillarsNote: '每天探索不同領域，點亮你的專屬探索護照印章！',
       allWorlds: '全部世界',
       videosCount: (n) => `${n} 條影片`,
@@ -167,7 +167,7 @@
       channelsNote: '每個頻道都經過細心挑選，溫暖、有趣又富有啟發性。',
       viewChannelVideos: (n) => `觀看 ${n} 條精選影片`,
       passportHeading: 'Charlotte 的探索護照',
-      passportNote: '探索不同領域的影片，收集今日的六大全人成長印章！',
+      passportNote: '探索不同領域的影片，收集今日的七大全人成長印章！',
       statToday: '今日印章',
       statWatched: '已探索影片',
       statStarred: '收藏最愛',
@@ -222,6 +222,7 @@
     character: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.6L12 20l-7.5-7.4a5 5 0 0 1 7.1-7.1l.4.4.4-.4a5 5 0 0 1 7.1 7.1z"/></svg>',
     wellness: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M5 10l7 2 7-2"/><path d="M12 12v5"/><path d="M8 21l4-4 4 4"/></svg>',
     thinking: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg>',
+    hymns: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
   };
 
   const STAR_FILLED_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>';
@@ -397,8 +398,9 @@
 
   function renderBalanceBar() {
     const stamps = getTodayStamps();
-    document.getElementById('navStampCount').textContent = `${stamps.length}/6`;
-    document.getElementById('heroBalanceText').textContent = `${stamps.length} / 6`;
+    const totalPillars = state.catalog.pillars.length;
+    document.getElementById('navStampCount').textContent = `${stamps.length}/${totalPillars}`;
+    document.getElementById('heroBalanceText').textContent = `${stamps.length} / ${totalPillars}`;
 
     const dotsWrap = document.getElementById('heroBalanceDots');
     dotsWrap.innerHTML = state.catalog.pillars.map((p) => {
@@ -712,7 +714,8 @@
 
   function renderPassport() {
     const stamps = getTodayStamps();
-    document.getElementById('statTodayStamps').textContent = `${stamps.length}/6`;
+    const totalPillars = state.catalog.pillars.length;
+    document.getElementById('statTodayStamps').textContent = `${stamps.length}/${totalPillars}`;
     document.getElementById('statWatchedTotal').textContent = String(state.watched.length);
     document.getElementById('statFavTotal').textContent = String(state.favorites.length);
 
