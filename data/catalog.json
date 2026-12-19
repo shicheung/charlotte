@@ -266,6 +266,17 @@
       }
     },
     {
+      "id": "agwmm",
+      "name": "基恩敬拜 Amazing Grace Worship",
+      "lang": "yue",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/@AmazingGraceWorship",
+      "description": {
+        "en": "Warm Hong Kong Cantonese Christian hymns and worship music sharing peace, love, and hope.",
+        "zh": "香港粵語基督教敬拜詩歌音樂事工，用溫暖動人的歌聲傳遞平安、愛與祝福。"
+      }
+    },
+    {
       "id": "storyline-online",
       "name": "Storyline Online",
       "lang": "en",
@@ -1530,6 +1541,22 @@
       "summary": {
         "en": "Learn how to fold a classic paper boat step-by-step with clear Cantonese instructions, training fine motor skills, spatial reasoning, and patience.",
         "zh": "跟著 Beginneros 的道地廣東話教學，用一張正方形紙一步步折出經典紙小船，鍛鍊手指精細動作與空間幾何思維。"
+      }
+    },
+    {
+      "id": "bqp4OB6ZxsA",
+      "pillar": "arts",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:21",
+      "minutes": 3,
+      "title": {
+        "en": "May Peace Be With You (Christmas Arrangement Hymn)",
+        "zh": "《願您平安》聖誕節全新編曲詩歌（基恩敬拜）"
+      },
+      "summary": {
+        "en": "A gentle Cantonese blessing hymn in a warm Christmas arrangement, wishing peace, love, and protection for everyone.",
+        "zh": "溫馨動人的廣東話祝福詩歌《願您平安》聖誕節全新編曲版，以悠揚歌聲送上平安、喜樂與滿滿祝福。"
       }
     }
   ]
