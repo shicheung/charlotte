@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
   },
   "pillars": [
     {
@@ -500,6 +500,17 @@
       "description": {
         "en": "Classic traditional origami step-by-step for children.",
         "zh": "細心示範經典兒童摺紙，鍛鍊手指靈活度與空間想像力。"
+      }
+    },
+    {
+      "id": "seeds-family-worship",
+      "name": "Seeds Family Worship",
+      "lang": "en",
+      "pillar": "hymns",
+      "url": "https://www.youtube.com/@seedskidsworship",
+      "description": {
+        "en": "Uplifting scripture-based songs and family worship music that help kids sing God's word.",
+        "zh": "以聖經經文為基礎的兒童與家庭敬拜詩歌，在優美旋律中把上帝的話語唱進心裡。"
       }
     }
   ],
@@ -1642,6 +1653,244 @@
         "zh": "溫馨動人的廣東話祝福詩歌《願您平安》聖誕節全新編曲版，以悠揚歌聲送上平安、喜樂與滿滿祝福。"
       },
       "addedDate": "2026-12-19"
+    },
+    {
+      "id": "f-FsMRCutlI",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "5:34",
+      "minutes": 6,
+      "title": {
+        "en": "Water Made the Grand Canyon!",
+        "zh": "水流雕刻出的奇蹟：大峽谷是怎麼形成的？"
+      },
+      "summary": {
+        "en": "Jessie and Squeaks explore how flowing water carved the colossal Grand Canyon over millions of years through the power of erosion.",
+        "zh": "跟著 Jessie 和吱吱一起探索科羅拉多河如何花費數百萬年，用水流侵蝕的力量雕刻出雄偉壯麗的大峽谷！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "gsXyeUTJJjM",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "9:20",
+      "minutes": 9,
+      "title": {
+        "en": "Active Metals Science Demo (Hong Kong Science Museum)",
+        "zh": "「元素的真性情」科學示範：活躍的金屬元素（香港科學館）"
+      },
+      "summary": {
+        "en": "Hong Kong Science Museum educators demonstrate how active alkali metals react with air and water through exciting, real chemistry experiments.",
+        "zh": "香港科學館導賞員親身示範活潑的鹼金屬遇上水與空氣時的奇妙化學反應，帶領小朋友近距離感受化學元素的奇異特性！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "263_-l4E4bs",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "8:34",
+      "minutes": 9,
+      "title": {
+        "en": "How To Draw A Gingerbread Man Taking A Hot Chocolate Bath",
+        "zh": "如何畫一隻泡熱可可浴的可愛薑餅人"
+      },
+      "summary": {
+        "en": "Join Rob and Hadley to draw an adorable gingerbread man relaxing inside a warm mug of hot chocolate topped with fluffy marshmallows!",
+        "zh": "拿起畫筆跟著 Rob 爸爸一起畫出一隻躺在熱可可馬克杯裡、頭頂棉花糖的超萌薑餅人，充滿溫馨的冬日節慶氣氛！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "HP9D0Xlzh2U",
+      "pillar": "arts",
+      "channelId": "shans-classroom",
+      "lang": "yue",
+      "duration": "6:30",
+      "minutes": 7,
+      "title": {
+        "en": "Draw Nature & Learn Chinese (Mountain, Water, Fire, Tree)",
+        "zh": "畫畫學中文：大自然篇（山、水、火、木、草、土）"
+      },
+      "summary": {
+        "en": "Learn to draw elements of nature using simple, adorable shapes while learning Chinese characters in lively Cantonese.",
+        "zh": "跟隨山山老師用親切的廣東話，透過可愛生動的簡筆畫一步步描繪山、水、火、木、草、土，輕鬆認讀中文字詞。"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "WLZWyasxaI8",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "12:54",
+      "minutes": 13,
+      "title": {
+        "en": "'How I Met My Monster' read by Nancy Cartwright",
+        "zh": "《我是如何遇到我的怪獸》：經典床邊趣味故事"
+      },
+      "summary": {
+        "en": "Emmy Award-winning voice actress Nancy Cartwright brings this hilarious and heartwarming bedtime tale of friendly under-bed monsters to life.",
+        "zh": "知名配音演員 Nancy Cartwright 用生動活潑的聲音演繹這個溫暖幽默的床邊故事，讓小朋友不再害怕床底下的奇妙小怪物！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "AMQprZ1uPAU",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "6:02",
+      "minutes": 6,
+      "title": {
+        "en": "The Frog Prince: The Value of Keeping Promises (Cantonese)",
+        "zh": "【偽動畫故事】青蛙王子：信守對別人的承諾"
+      },
+      "summary": {
+        "en": "A beautifully voiced Cantonese retelling of The Frog Prince that teaches children the importance of keeping their promises and honoring their words.",
+        "zh": "莉蓮姐姐用生動溫柔的廣東話重新演繹經典格林童話《青蛙王子》，啟發小朋友懂得言而有信、尊重承諾的珍貴品格。"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "aYGdMjgYJIo",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "4:20",
+      "minutes": 4,
+      "title": {
+        "en": "Big Challenges: The High Dive (Growth Mindset Series)",
+        "zh": "大挑戰：高台跳水（ClassDojo 成長心態系列）"
+      },
+      "summary": {
+        "en": "Mojo faces a daunting high dive board and learns that butterflies in your tummy just mean your brain is preparing for an exciting challenge.",
+        "zh": "小怪獸 Mojo 站在高高的跳水台上心驚膽跳，透過導師引導明白緊張害怕其實是大腦在準備迎接挑戰，學會勇敢面對未知！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "3jQ6npAMcbY",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "3:30",
+      "minutes": 4,
+      "title": {
+        "en": "Mindful Stretching: Move Body & Calm Mind (RTHK Cantonese)",
+        "zh": "靜觀伸展練習：動動身體找回平靜（香港電台）"
+      },
+      "summary": {
+        "en": "Follow along with this gentle stretching practice guided in Cantonese to release tension, notice how your body feels, and restore calm.",
+        "zh": "跟隨香港電台與樂天心澄導師做溫和的靜觀伸展，在舒展肢體間覺察身體感受，釋放課業與生活壓力並重拾輕鬆專注。"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "Sjq2OPw3AMQ",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "16:46",
+      "minutes": 17,
+      "title": {
+        "en": "Dinosaur Yoga for Kids! Dinosaur Park Adventure",
+        "zh": "恐龍公園歷險記：兒童瑜伽大冒險"
+      },
+      "summary": {
+        "en": "Join Jaime on a Jurassic quest to discover friendly dinosaurs through energizing yoga poses, balance challenges, and mindful breathing.",
+        "zh": "跟隨 Jaime 老師走進史前恐龍世界，用生動有趣的恐龍體式伸展筋骨、練習平衡感，在歡笑聲中保持充沛活力！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "_r3xPzvqepk",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "6:00",
+      "minutes": 6,
+      "title": {
+        "en": "Morning Energy Yoga: The Little Sun Wake-Up Story",
+        "zh": "孩子早上沒精神？沒力氣的小太陽：6分鐘兒童瑜伽故事"
+      },
+      "summary": {
+        "en": "A delightful 6-minute gentle morning yoga routine and story that gently awakens kids' bodies and minds, filling the day with sunshine and positive energy.",
+        "zh": "專為孩子早晨起床設計的6分鐘伸展小故事，化身溫暖發光的小太陽，舒展筋骨喚醒沉睡的身心，迎接元氣滿滿的一天！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "nSbvlktToSY",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:26",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Temple Riddle? - Dennis E. Shasha",
+        "zh": "你能解開古老神廟的邏輯謎題嗎？（TED-Ed 思考謎題）"
+      },
+      "summary": {
+        "en": "Test your deductive reasoning and logical problem-solving skills to escape a cursed temple by configuring the golden statues correctly.",
+        "zh": "你被困在搖搖欲墜的古代神廟中！運用演繹推理與邏輯思考排列守護神雕像，解開重重機關考驗你的益智極限！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "nvby_NYr-iI",
+      "pillar": "thinking",
+      "channelId": "beginneros",
+      "lang": "yue",
+      "duration": "4:12",
+      "minutes": 4,
+      "title": {
+        "en": "Classic Origami Crane (Cantonese Step-by-Step)",
+        "zh": "【摺紙教學】必學的摺紙：經典紙鶴（廣東話親切講解）"
+      },
+      "summary": {
+        "en": "Learn how to fold the world's most famous origami crane step by step in friendly Cantonese, cultivating spatial thinking and patience.",
+        "zh": "跟著 Beginneros 道地親切的廣東話指引，一步步摺出最具代表性的美麗紙鶴，鍛鍊空間幾何想像力與專注耐心。"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "yDMHpOWw07M",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "2:45",
+      "minutes": 3,
+      "title": {
+        "en": "Shout (Psalm 100:1-3) - Seeds Family Worship",
+        "zh": "《向耶和華歡呼》(詩篇 100:1-3) 兒童敬拜詩歌"
+      },
+      "summary": {
+        "en": "A joyful, energetic worship song directly from Psalm 100, encouraging kids and families to shout for joy to the Lord with gladness.",
+        "zh": "以詩篇第100篇經文為詞的活潑歡快兒童詩歌，帶領孩子和全家人帶著喜樂的心向主歌唱讚美！"
+      },
+      "addedDate": "2026-12-20"
+    },
+    {
+      "id": "ZN0rbVFd31w",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "2:23",
+      "minutes": 2,
+      "title": {
+        "en": "Lift Up Praise: Prayer Boy Praise Series (Cantonese)",
+        "zh": "《高聲頌揚》- 祈禱仔兒童敬拜系列（基恩敬拜廣東話詩歌）"
+      },
+      "summary": {
+        "en": "An uplifting Cantonese children's worship song from Amazing Grace Worship Music Ministry (AGWMM), praising God with joyful voices and pure hearts.",
+        "zh": "基恩敬拜音樂事工（AGWMM）出品的溫馨廣東話兒童敬拜詩歌，跟隨祈禱仔一起高聲歌頌神的美善與看顧。"
+      },
+      "addedDate": "2026-12-20"
     }
   ]
 }
