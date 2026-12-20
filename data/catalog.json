@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "pillars": [
     {
@@ -511,6 +511,17 @@
       "description": {
         "en": "Uplifting scripture-based songs and family worship music that help kids sing God's word.",
         "zh": "以聖經經文為基礎的兒童與家庭敬拜詩歌，在優美旋律中把上帝的話語唱進心裡。"
+      }
+    },
+    {
+      "id": "lele-tv",
+      "name": "小行星樂樂TV",
+      "lang": "cmn",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/@XIAOXINGXING-樂樂TV",
+      "description": {
+        "en": "Educational and creative video channel from CommonWealth Parenting's Little Star Magazine, featuring drawing, stories, and science.",
+        "zh": "親子天下《小行星幼兒誌》旗下影音頻道，陪伴孩子動手畫畫、探索世界、啟發創意。"
       }
     }
   ],
@@ -1891,6 +1902,244 @@
         "zh": "基恩敬拜音樂事工（AGWMM）出品的溫馨廣東話兒童敬拜詩歌，跟隨祈禱仔一起高聲歌頌神的美善與看顧。"
       },
       "addedDate": "2026-12-20"
+    },
+    {
+      "id": "l64YwNl1wr0",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "4:01",
+      "minutes": 4,
+      "title": {
+        "en": "Earth's Rotation & Revolution: Crash Course Kids 8.1",
+        "zh": "地球的自轉與公轉：晝夜與四季是怎麼形成的？"
+      },
+      "summary": {
+        "en": "Explore how the Earth moves through space, rotating on its axis to create day and night, and revolving around the Sun to bring the changing seasons.",
+        "zh": "跟著 Crash Course Kids 一起探索地球在太空中自轉與公轉的奧秘，明白白天黑夜的交替以及一年四季的美妙變化。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "yXKe5u56k0E",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "21:21",
+      "minutes": 21,
+      "title": {
+        "en": "Transition Metals Science Demo: Colors & Chemistry (HK Science Museum)",
+        "zh": "「元素的真性情」科學示範：繽紛的過渡金屬（香港科學館）"
+      },
+      "summary": {
+        "en": "Hong Kong Science Museum demonstrates the vivid colors and chemical transformations of transition metals through exciting hands-on experiments in Cantonese.",
+        "zh": "香港科學館導賞員以生動有趣的廣東話進行化學實驗示範，展示過渡金屬在不同反應中產生的奇妙化學變化與繽紛色彩。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "0ulNTBP-56U",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "13:37",
+      "minutes": 14,
+      "title": {
+        "en": "How To Draw A Puppy Stealing A Snowman's Arm",
+        "zh": "如何畫一隻偷拿雪人手臂樹枝的頑皮小狗"
+      },
+      "summary": {
+        "en": "Rob and his kids show step-by-step how to draw an adorable, playful winter puppy running off with a snowman's twig arm in this fun holiday art lesson.",
+        "zh": "跟著 Art for Kids Hub 拿出一張紙和畫筆，一步步畫出在冬日雪地裡咬走雪人樹枝手臂的超萌頑皮小狗！"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "p84lp5UZo_E",
+      "pillar": "arts",
+      "channelId": "lele-tv",
+      "lang": "cmn",
+      "duration": "4:34",
+      "minutes": 5,
+      "title": {
+        "en": "How to Draw A-Gu-Li the Dragon with Picture Book Master Lai Ma (LeLe TV)",
+        "zh": "【一起來畫畫】賴馬老師教你畫出噴火龍「阿古力」超easy（小行星樂樂TV）"
+      },
+      "summary": {
+        "en": "Renowned picture book author and illustrator Lai Ma teaches kids step-by-step how to draw A-Gu-Li the fire-breathing dragon from his beloved classic story!",
+        "zh": "台灣知名繪本大師賴馬親自示範！帶著小朋友一步一步畫出經典繪本《我變成一隻噴火龍了！》裡可愛的噴火龍阿古力，激發繪畫創意。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "M-aceEquCtY",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "12:42",
+      "minutes": 13,
+      "title": {
+        "en": "Carla's Sandwich (Storyline Online)",
+        "zh": "《卡拉的三明治》：勇敢做自己與學會欣賞不同（Storyline Online 名人讀繪本）"
+      },
+      "summary": {
+        "en": "Academy Award winner Allison Janney reads the delightful story of Carla, a girl who brings unique sandwiches to school and teaches her friends about acceptance.",
+        "zh": "金獎演員 Allison Janney 親切朗讀繪本，看小女孩卡拉如何用自己獨一無二的三明治，教同學們學會接納包容與做獨特的自己。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "fw-fLd8K_w8",
+      "pillar": "stories",
+      "channelId": "story-corner",
+      "lang": "yue",
+      "duration": "9:36",
+      "minutes": 10,
+      "title": {
+        "en": "The Golden Windows: Cantonese Audio Picture Book",
+        "zh": "《金色的窗戶》：學會愛家與珍惜身邊的美好（粵語有聲繪本）"
+      },
+      "summary": {
+        "en": "A poetic Cantonese picture book about a boy searching for a distant golden window, discovering the true warmth and treasure of home and family.",
+        "zh": "故事角落帶來的溫暖粵語繪本，講述小男孩尋找遠方閃閃發光的金色窗戶，最終發現身邊的家和家人才是最珍貴的寶藏。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "E_IcinAftuk",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "4:20",
+      "minutes": 4,
+      "title": {
+        "en": "Respect: The Very Important Monster (ClassDojo Big Ideas)",
+        "zh": "學會尊重：非常重要的小怪獸（ClassDojo 正向品格動畫）"
+      },
+      "summary": {
+        "en": "Mojo and Katie discover how listening to others, taking turns, and showing mutual respect help build wonderful friendships at school and at home.",
+        "zh": "跟著可愛的 Mojo 和 Katie 一起探索「尊重」的真正意義，學會聆聽別人的意見、體諒他人，成為受大家喜愛的好朋友。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "BURxQo62nk4",
+      "pillar": "character",
+      "channelId": "little-mindful",
+      "lang": "yue",
+      "duration": "8:00",
+      "minutes": 8,
+      "title": {
+        "en": "8-Minute Magic Body Scan: Day Mindfulness & Calm for Kids (Little Mindful)",
+        "zh": "小朋友坐唔定、心定唔落？8分鐘廣東話魔法身體掃描（小小靜觀）"
+      },
+      "summary": {
+        "en": "Join Little Mindful with gentle Cantonese guidance as children use an imaginary magic flashlight to relax from head to toe, cultivating inner calm and body awareness.",
+        "zh": "小小媽媽用溫柔親切的廣東話，帶領小朋友用想像中的魔法手電筒由腳趾照到頭頂，在輕鬆有趣的練習中學會放鬆身體、安定心靈。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "BQ9q4U2P3ig",
+      "pillar": "wellness",
+      "channelId": "gonoodle",
+      "lang": "en",
+      "duration": "3:19",
+      "minutes": 3,
+      "title": {
+        "en": "Banana Banana Meatball (GoNoodle Dance Along)",
+        "zh": "《香蕉香蕉肉丸》動動舞：邊跳舞邊認識規律與節奏（GoNoodle 律動操）"
+      },
+      "summary": {
+        "en": "Get up and dance with Blazer Fresh in this high-energy GoNoodle favorite that teaches pattern recognition through catchy beats and funky moves!",
+        "zh": "跟著 GoNoodle 的熱門動動操一起手舞足蹈！在動感的音樂和活潑舞步中，邊跳邊認識有趣好玩的規律與律動節奏。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "GSogcUoLSEY",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "10:09",
+      "minutes": 10,
+      "title": {
+        "en": "10-Minute Christmas Kids Yoga Follow-Along: 20 Fun Holiday Poses (PeiPei Yoga)",
+        "zh": "聖誕節親子活動：10分鐘兒童瑜伽跟練（沛沛老師兒童瑜伽）"
+      },
+      "summary": {
+        "en": "Help Santa train for Christmas Eve with PeiPei Yoga in this festive 10-minute follow-along featuring 20 gentle, fun yoga poses perfect for kids and families.",
+        "zh": "聖誕節前夕和沛沛老師一起幫聖誕老公公進行秘密特訓！包含20個充滿聖誕氛圍的溫和瑜伽動作，在家跟著做就能放鬆身心又活力滿滿。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "ADR7dUoVh_c",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "4:38",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the River Crossing Riddle? - Lisa Winer",
+        "zh": "你能解開過河謎題嗎？經典邏輯推理挑戰（TED-Ed 思考謎題）"
+      },
+      "summary": {
+        "en": "Can you help a traveler safely transport a wolf, a goat, and a cabbage across a river? Put your problem-solving and sequential thinking skills to the test!",
+        "zh": "經典的狼、羊與高麗菜過河謎題！跟著 TED-Ed 動動腦筋，學習步驟化思考與邏輯推理，解開有趣好玩的智力大考驗。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "ZWnVLSjk6KQ",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "9:04",
+      "minutes": 9,
+      "title": {
+        "en": "Origami Ribbon Bow Tutorial (Easy Version)",
+        "zh": "蝴蝶結摺紙教學：立體可愛禮物裝飾蝴蝶結（簡單版）"
+      },
+      "summary": {
+        "en": "Follow Jessie's clear, step-by-step origami guide to fold an adorable 3D ribbon bow with paper, practicing spatial awareness and fine motor precision.",
+        "zh": "一步步跟著詳細清楚的手作教學，用一張正方形紙摺出立體漂亮的可愛蝴蝶結，訓練空間感與專注細緻的動手能力。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "dWDpPSy84DY",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "2:38",
+      "minutes": 3,
+      "title": {
+        "en": "1 Timothy 1:17 - King of the Ages (Seeds Kids Worship)",
+        "zh": "《萬世的君王》(提摩太前書 1:17) 兒童敬拜詩歌"
+      },
+      "summary": {
+        "en": "Praise God with Scripture memory verse 1 Timothy 1:17 in this uplifting, joyous modern kids worship song praising the eternal, immortal, invisible King.",
+        "zh": "以提摩太前書 1:17 的聖經經文為歌詞，充滿活力與讚美的兒童敬拜歌曲，歌頌永世的君王、獨一無二的上帝。"
+      },
+      "addedDate": "2026-12-21"
+    },
+    {
+      "id": "oATt2zf54m8",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "5:26",
+      "minutes": 5,
+      "title": {
+        "en": "Lead Me: Prayer Boy Praise Series (Cantonese Hymn)",
+        "zh": "《牽引》- 祈禱仔兒童敬拜系列（基恩敬拜廣東話詩歌）"
+      },
+      "summary": {
+        "en": "A heartwarming Cantonese Christian hymn from Amazing Grace Worship's Prayer Boy series, singing of trusting the Lord to guide our steps with love and peace.",
+        "zh": "基恩敬拜祈禱仔兒童敬拜系列廣東話詩歌，旋律優美動聽，教導小朋友在生活中緊緊牽著天父的手，充滿平安與依靠。"
+      },
+      "addedDate": "2026-12-21"
     }
   ]
 }
