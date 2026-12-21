@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   "pillars": [
     {
@@ -2140,6 +2140,244 @@
         "zh": "基恩敬拜祈禱仔兒童敬拜系列廣東話詩歌，旋律優美動聽，教導小朋友在生活中緊緊牽著天父的手，充滿平安與依靠。"
       },
       "addedDate": "2026-12-21"
+    },
+    {
+      "id": "6WNHyAXIN8c",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "8:22",
+      "minutes": 8,
+      "title": {
+        "en": "How Ears Let Us Hear the World!",
+        "zh": "耳朵如何帶我們聆聽世界！"
+      },
+      "summary": {
+        "en": "Jessi and Squeaks explore how sound travels through the air as vibrations and how our outer, middle, and inner ears work together to help us hear music, laughter, and nature.",
+        "zh": "跟著 Jessi 和土撥鼠 Squeaks 一起探索聲音如何透過空氣振動傳播，以及外耳、中耳和內耳如何合作讓我們聽見大自然的聲音與音樂。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "A1zz0M5lmhw",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "25:51",
+      "minutes": 26,
+      "title": {
+        "en": "Virtual Science Tour: The Big Eight - Dinosaur Revelation",
+        "zh": "科學e導遊@八大．尋龍記"
+      },
+      "summary": {
+        "en": "A fascinating virtual tour by the Hong Kong Science Museum exploring the iconic \"Big Eight\" prehistoric dinosaur skeletons, uncovering ancient fossils and palaeontology secrets in Cantonese.",
+        "zh": "香港科學館導賞員以廣東話生動介紹「八大‧尋龍記」珍貴恐龍化石骨架，揭開史前巨獸的生活習性與古生物學的奧秘。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "ErWcZW0ixhk",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "7:55",
+      "minutes": 8,
+      "title": {
+        "en": "How To Draw A Cute Blue Jay Bird",
+        "zh": "如何畫一隻可愛的藍松鴉"
+      },
+      "summary": {
+        "en": "Grab your markers and paper! Follow along step-by-step with Rob to draw and color a vibrant, cheerful blue jay perched happily on a branch.",
+        "zh": "準備好畫筆和紙張！跟著 Rob 老師一步步畫出羽毛鮮豔、神態生動的可愛藍松鴉，學習細緻的著色技巧。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "kFFobfvQ5l4",
+      "pillar": "arts",
+      "channelId": "lele-tv",
+      "lang": "cmn",
+      "duration": "9:01",
+      "minutes": 9,
+      "title": {
+        "en": "Let's Draw Together: Drawing Birds and Learning Fun Bird Facts",
+        "zh": "【一起來畫畫】動手畫出各種鳥類，邊畫畫邊學鳥類小知識"
+      },
+      "summary": {
+        "en": "An engaging creative art session where kids draw colorful birds while discovering exciting nature facts about their feathers, beaks, and habitats.",
+        "zh": "動手畫畫學常識！跟著影片一起繪畫各種美麗的鳥類，在輕鬆愉快的繪畫過程中認識鳥類羽毛、鳥喙與生態習性。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "P2PvXbVvqCc",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "7:18",
+      "minutes": 7,
+      "title": {
+        "en": "'The Mess That We Made' read by Kathryn Hahn",
+        "zh": "繪本共讀：《我們造成的混亂》（Kathryn Hahn 朗讀）"
+      },
+      "summary": {
+        "en": "Actress Kathryn Hahn reads Michelle Lord's inspiring story about the impact of ocean trash and how collective action can heal and protect marine environments.",
+        "zh": "知名演員 Kathryn Hahn 精彩演繹環保繪本《The Mess That We Made》，講述海洋塑膠污染的影響，並啟發孩子們從小事做起、合力守護蔚藍海洋。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "kMgg5ZAB4oQ",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "10:08",
+      "minutes": 10,
+      "title": {
+        "en": "Animated Story: Cheer Up, Little Bear! It's Okay to Take Your Time",
+        "zh": "【偽動畫故事】笨雄，加油！笨一點也沒有關係喔"
+      },
+      "summary": {
+        "en": "A tender Cantonese story read by Lillian about a gentle little bear named Benxiong, encouraging children that taking things slowly and having a kind heart is wonderful.",
+        "zh": "莉莉安姐姐用溫暖的廣東話演繹動人繪本《笨雄，加油！》，告訴小朋友每個人都有自己的節奏，善良真誠比事事爭第一更珍貴。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "9o0wagkrzKw",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "3:25",
+      "minutes": 3,
+      "title": {
+        "en": "Positive Thinking: Fact or Fiction? | ClassDojo",
+        "zh": "正向思維：事實還是想像？ | ClassDojo"
+      },
+      "summary": {
+        "en": "Mojo and Katie discover that our minds can sometimes play tricks on us, learning how to question negative self-talk and choose encouraging perspectives.",
+        "zh": "怪獸 Mojo 和好友 Katie 發現大腦有時會被消極念頭影響，一起學習如何辨別負面想法與事實，培養樂觀堅韌的正向思維。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "0o26v1w2AcM",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Mindfulness and Stress Relief: JC PandA Series",
+        "zh": "學習減壓學靜觀 - 賽馬會「樂天心澄」靜觀校園文化計劃"
+      },
+      "summary": {
+        "en": "A friendly Cantonese animation guiding children through simple breathing exercises and mindfulness awareness to release everyday study stress and find inner calm.",
+        "zh": "賽馬會「樂天心澄」計劃生動活潑的廣東話動畫，帶領小朋友學習簡易呼吸調節與靜觀覺察，舒緩學業壓力，學會照顧自己的身心感受。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "rm0nnWjXv84",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "17:26",
+      "minutes": 17,
+      "title": {
+        "en": "Goldilocks and the Three Bears Yoga Adventure",
+        "zh": "金髮女孩與三隻熊：兒童瑜伽大冒險"
+      },
+      "summary": {
+        "en": "Join Jaime on an active, storytelling yoga journey through the forest to the bears' cottage, building balance, flexibility, and whole-body coordination.",
+        "zh": "跟著 Jaime 老師踏入經典童話森林，用生動的身體伸展與瑜伽動作演繹《金髮女孩與三隻熊》，鍛鍊身體平衡與柔韌度。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "__Yh-UpJKmE",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "7:30",
+      "minutes": 8,
+      "title": {
+        "en": "PeiPei Yoga Story: Leo the Angry Lion (Emotional Management for Kids)",
+        "zh": "沛沛老師瑜伽故事｜EP4 生氣的獅子 LEO｜兒童情緒管理｜學會化解衝突"
+      },
+      "summary": {
+        "en": "A fun yoga story by Teacher PeiPei helping children understand big emotions like anger, using lion stretches and deep breaths to cool down and resolve conflicts peacefully.",
+        "zh": "沛沛老師透過生動的獅子瑜伽故事，引導孩子辨識生氣的情緒，透過深呼吸與肢體伸展讓心平靜下來，學習同理心與和平化解衝突。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "8EtdC9Bjubk",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:18",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Billy Bonka Riddle? - Edwin F. Meyer",
+        "zh": "你能解開 Billy Bonka 的謎題嗎？- TED-Ed 邏輯思維"
+      },
+      "summary": {
+        "en": "Test your deductive logic with this colorful chocolate factory puzzle! Deduce the right combination of boxes using systematic reasoning and elimination.",
+        "zh": "走進有趣的巧克力工廠！運用嚴謹的演繹推理與邏輯排除法，幫助糖果大師解開神秘盒子的機關謎題，啟發批判性思維。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "L1tOKqP6OTM",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "6:20",
+      "minutes": 6,
+      "title": {
+        "en": "Chiikawa Hachiware Origami Tutorial: Cute Paper Folding",
+        "zh": "「Chiikawa」Hachiware 小八貓 可愛漫畫角色摺紙教學"
+      },
+      "summary": {
+        "en": "A clear step-by-step origami guide to folding beloved manga character Hachiware from Chiikawa, training spatial visualization, patience, and fine motor skills.",
+        "zh": "跟著 Jessie 老師一步步摺出超人氣漫畫角色「小八貓」！訓練立體空間感、幾何對稱認知與手指精細動作協調。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "ZuVMm3EKSss",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "3:12",
+      "minutes": 3,
+      "title": {
+        "en": "Matthew 28:19 - GO (Seeds Family Worship)",
+        "zh": "馬太福音 28:19 - 傳揚福音（Seeds Family Worship）"
+      },
+      "summary": {
+        "en": "An energetic scripture song set to Matthew 28:19 with an uplifting melody and lyric animation, celebrating sharing God's love and good news with everyone.",
+        "zh": "充滿朝氣與力量的聖經經文詩歌（馬太福音 28:19 大使命），節奏輕快歡樂，以歌聲將上帝的愛與盼望傳揚出去。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "zfmjBaoTIyk",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:01",
+      "minutes": 3,
+      "title": {
+        "en": "Prayer Boy: Amazing Grace Worship Children's Hymn",
+        "zh": "《祈禱仔》- 基恩敬拜兒童詩歌 Official MV"
+      },
+      "summary": {
+        "en": "A sweet, comforting Cantonese children's worship song by Amazing Grace Worship (AGWMM), reminding children that we can talk to God in prayer anytime and anywhere.",
+        "zh": "基恩敬拜音樂事工經典兒童詩歌《祈禱仔》，以溫柔清純的童聲與優美旋律，提醒小朋友無論喜怒哀樂，都可以隨時向天父禱告傾訴。"
+      },
+      "addedDate": "2026-12-22"
     }
   ]
 }
