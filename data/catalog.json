@@ -2378,6 +2378,244 @@
         "zh": "基恩敬拜音樂事工經典兒童詩歌《祈禱仔》，以溫柔清純的童聲與優美旋律，提醒小朋友無論喜怒哀樂，都可以隨時向天父禱告傾訴。"
       },
       "addedDate": "2026-12-22"
+    },
+    {
+      "id": "ljRlB6TuMOU",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "3:12",
+      "minutes": 3,
+      "title": {
+        "en": "Defining Gravity: Crash Course Kids #4.1",
+        "zh": "認識重力：Crash Course Kids #4.1"
+      },
+      "summary": {
+        "en": "Why don't people on the bottom of the Earth fall into space? Sabrina explains that gravity doesn't just pull down—it pulls everything toward the center of the Earth!",
+        "zh": "為什麼住在地球另一端的人不會掉進太空？Sabrina 用生動有趣的例子解釋重力的秘密，原來重力不是單純往下拉，而是把所有物體拉向地球中心！"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "Njv-te_H8Kk",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "39:41",
+      "minutes": 40,
+      "title": {
+        "en": "Virtual Science Tour: Robots – The 500-Year Quest to Make Machines Human",
+        "zh": "科學e導遊@機械人的五百年"
+      },
+      "summary": {
+        "en": "Hong Kong Science Museum curators guide a Cantonese virtual tour through 500 years of robotics, from 16th-century clockwork automatons to modern AI-driven humanoid robots.",
+        "zh": "香港科學館館長以廣東話帶領網上導賞，穿梭五百年機械人發展史，探索從十六世紀精巧發條裝置到現代人工智能類人型機械人的奇妙演變。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "KB_RQACWFbg",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "8:57",
+      "minutes": 9,
+      "title": {
+        "en": "How To Draw A Lotus Flower",
+        "zh": "如何畫一朵美麗的蓮花"
+      },
+      "summary": {
+        "en": "Follow step-by-step with Rob and Hadley to sketch layered lotus petals and blend soft pink and green colors for a graceful botanical artwork.",
+        "zh": "跟著 Rob 老師和 Hadley 一步步繪畫層次分明的蓮花花瓣，並學習柔和的漸層著色技巧，完成一幅清雅動人的植物畫作。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "JwasRxejd8w",
+      "pillar": "arts",
+      "channelId": "shans-classroom",
+      "lang": "yue",
+      "duration": "9:06",
+      "minutes": 9,
+      "title": {
+        "en": "Learn Chinese Through Drawing: Ox, Sheep, Elephant & Tiger (Cantonese)",
+        "zh": "畫畫學中文《動物篇》三：如何畫牛、羊、象、虎（廣東話）"
+      },
+      "summary": {
+        "en": "A cheerful Cantonese drawing lesson combining simple animal illustrations, ancient pictographic Chinese characters, and a fun matching game for ox, sheep, elephant, and tiger.",
+        "zh": "山山教室輕鬆活潑的廣東話簡筆畫教學，結合可愛動物繪畫、象形文字演變與連線認字小遊戲，一邊畫畫一邊認識牛、羊、象、虎四個中文字。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "nkIPptWiD8s",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "10:10",
+      "minutes": 10,
+      "title": {
+        "en": "'The Queen of Chess: How Judit Polgár Changed the Game' read by Sarah Pidgeon",
+        "zh": "繪本共讀：《西洋棋女王：Judit Polgár 的傳奇故事》（Sarah Pidgeon 朗讀）"
+      },
+      "summary": {
+        "en": "Sarah Pidgeon reads the inspiring true story of Judit Polgár, who started playing chess as a young girl and broke barriers to become the youngest grandmaster in history.",
+        "zh": "演員 Sarah Pidgeon 深情朗讀真實傳記繪本，講述國際象棋天才少女 Judit Polgár 如何憑著熱愛、毅力與智慧打破界限，成為史上最年輕的西洋棋特級大師。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "0wynws-dnWI",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "11:00",
+      "minutes": 11,
+      "title": {
+        "en": "Animated Story: The Bravest One — What Is True Courage? (Cantonese)",
+        "zh": "【偽動畫故事】最勇敢的人｜什麼是勇敢？（粵語）"
+      },
+      "summary": {
+        "en": "When a mischievous boy loses his beloved stray puppy Xiaoyong, he sets off on an unforgettable journey to find his friend—discovering in Cantonese what true bravery means.",
+        "zh": "采姐姐以生動粵語聲演動人繪本：調皮男孩火哥為了尋找走失的好朋友小狗「小勇」，鼓起勇氣踏上奇幻冒險旅程，從中領悟真正勇敢的意義。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "ptziiCeGkRI",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "5:04",
+      "minutes": 5,
+      "title": {
+        "en": "Empathy (3 of 3): Escaping the Maze | ClassDojo",
+        "zh": "同理心（三）：走出情緒迷宮 | ClassDojo"
+      },
+      "summary": {
+        "en": "In the finale of the ClassDojo empathy series, Mojo learns how to pause, step into his friends' shoes, and apologize sincerely so the whole team can shine together in their school musical.",
+        "zh": "ClassDojo 同理心系列精彩大結局！Mojo 學會停下來換位思考、體諒隊友的感受並真誠道歉，與朋友們攜手合作完成精彩的校園音樂劇。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "ZEiA_ydvevs",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "3:19",
+      "minutes": 3,
+      "title": {
+        "en": "Parent-Child Mindful Breathing | JC PandA",
+        "zh": "親子靜觀呼吸 - 賽馬會「樂天心澄」靜觀校園文化計劃"
+      },
+      "summary": {
+        "en": "A gentle Cantonese mindfulness guide from JC PandA showing children how to hold a favorite plush toy and practice calm belly breathing for a few peaceful minutes each day.",
+        "zh": "賽馬會「樂天心澄」計劃溫柔的廣東話靜觀引導，教導小朋友抱著心愛的小玩偶，每天花幾分鐘練習平靜呼吸，覺察當下並安定情緒。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "DP9jd1Ug2y4",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "15:44",
+      "minutes": 16,
+      "title": {
+        "en": "Joybob The Polar Bear | A Cosmic Kids Yoga Adventure!",
+        "zh": "北極熊 Joybob：兒童瑜伽大冒險"
+      },
+      "summary": {
+        "en": "Travel to the snowy Arctic with Jaime and Joybob the Polar Bear in a joyful, heart-warming yoga adventure celebrating kindness, welcoming others, and finding joy in little moments.",
+        "zh": "跟著 Jaime 老師走進白雪皚皚的北極，與溫柔的北極熊 Joybob 展開充滿喜樂的瑜伽冒險，伸展全身筋骨，同時學習關愛與分享快樂。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "3tBkY1c2lW0",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "15:00",
+      "minutes": 15,
+      "title": {
+        "en": "15-Minute Kids Yoga Adventure: Hippo Teacher's Forest Journey & 100-Second Relaxation",
+        "zh": "15分鐘兒童瑜伽跟練｜河馬老師森林冒險！真人口令＋100秒靜心"
+      },
+      "summary": {
+        "en": "Join Hippo Teacher on a lively 15-minute forest yoga journey with Mandarin guidance, bilingual pose names, standing balance exercises, and a soothing 100-second relaxation finale.",
+        "zh": "跟著河馬老師與沛沛老師展開15分鐘森林瑜伽探險！內含中英雙語體式名稱、趣味站姿平衡與核心伸展，最後更有100秒溫柔靜心放鬆練習。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "O7O-3NeXm9g",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "4:51",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Magical Maze Riddle? - Alex Rosenthal",
+        "zh": "你能解開魔法迷宮謎題嗎？- TED-Ed 邏輯思維"
+      },
+      "summary": {
+        "en": "A forgetting curse has scrambled the scoreboard of the annual wizard tournament! Use clever arithmetic and logical deduction to piece together the clues and crown the true winner.",
+        "zh": "一年一度的巫師大賽遭到遺忘魔咒干擾，記分板一片混亂！運用巧妙的數學推算與邏輯推理，一步步還原線索、找出真正的冠軍隊伍。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "HftsKIGStB0",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "9:43",
+      "minutes": 10,
+      "title": {
+        "en": "Chiikawa Origami Tutorial: Cute Character Paper Folding",
+        "zh": "Chiikawa 吉伊卡娃（小可愛）可愛角色摺紙教學"
+      },
+      "summary": {
+        "en": "A clear, step-by-step origami tutorial for folding adorable Chiikawa, building geometric folding accuracy, spatial reasoning, and patient hands-on creativity.",
+        "zh": "步驟清晰的可愛角色摺紙教學，帶你親手摺出超人氣的 Chiikawa 吉伊卡娃！在動手摺紙的過程中訓練幾何對稱感、空間思考與專注力。"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "FUBVV0hVTjg",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "4:17",
+      "minutes": 4,
+      "title": {
+        "en": "Luke 2:8-14 - Joy (Hand Motions) | Seeds Family Worship",
+        "zh": "路加福音 2:8-14 - 大喜的信息（手語敬拜詩歌）"
+      },
+      "summary": {
+        "en": "Sing and dance along with cheerful hand motions to the joyous Christmas scripture of Luke 2:8-14, celebrating the angels' message of peace and good news of great joy.",
+        "zh": "歡樂動人的聖誕經文敬拜詩歌（路加福音 2:8-14），配上活力滿滿的手語動作，一起歡唱天使報佳音、平安與大喜的信息！"
+      },
+      "addedDate": "2026-12-22"
+    },
+    {
+      "id": "mMWttLRJgaE",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "2:44",
+      "minutes": 3,
+      "title": {
+        "en": "Be God's Good Little Soldiers: Prayer Boy Praise Series (Cantonese Hymn)",
+        "zh": "《做個天父的小精兵》- 祈禱仔兒童敬拜系列（基恩敬拜廣東話詩歌）"
+      },
+      "summary": {
+        "en": "An upbeat Cantonese children's worship song by Amazing Grace Worship (AGWMM), encouraging kids to love their neighbors, honor their parents, and joyfully follow Jesus every day.",
+        "zh": "基恩敬拜祈禱仔兒童敬拜系列輕快廣東話詩歌，旋律活潑開朗，鼓勵小朋友勤讀聖經愛禱告、孝順父母並樂於助人，每天喜樂跟隨耶穌。"
+      },
+      "addedDate": "2026-12-22"
     }
   ]
 }
