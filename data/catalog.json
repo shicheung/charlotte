@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "pillars": [
     {
@@ -522,6 +522,17 @@
       "description": {
         "en": "Educational and creative video channel from CommonWealth Parenting's Little Star Magazine, featuring drawing, stories, and science.",
         "zh": "親子天下《小行星幼兒誌》旗下影音頻道，陪伴孩子動手畫畫、探索世界、啟發創意。"
+      }
+    },
+    {
+      "id": "cat-planet",
+      "name": "住在貓星球內的日常生活",
+      "lang": "cmn",
+      "pillar": "arts",
+      "url": "https://www.youtube.com/@住在貓星球內的日常生活",
+      "description": {
+        "en": "Gentle and easy step-by-step drawing tutorials for children and journal lovers.",
+        "zh": "溫馨簡單的兒童簡筆畫與手帳手繪教學，帶孩子輕鬆畫出可愛插畫。"
       }
     }
   ],
@@ -2616,6 +2627,244 @@
         "zh": "基恩敬拜祈禱仔兒童敬拜系列輕快廣東話詩歌，旋律活潑開朗，鼓勵小朋友勤讀聖經愛禱告、孝順父母並樂於助人，每天喜樂跟隨耶穌。"
       },
       "addedDate": "2026-12-22"
+    },
+    {
+      "id": "oaQCiwzjnCM",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "4:16",
+      "minutes": 4,
+      "title": {
+        "en": "The Basics of Freshwater: Crash Course Kids 14.1",
+        "zh": "淡水的基礎知識：地球水資源與生態循環"
+      },
+      "summary": {
+        "en": "Sabrina introduces the wonders of freshwater on Earth, exploring where it comes from, why it is so rare and precious, and how living things rely on it.",
+        "zh": "跟著 Sabrina 一起探索地球上珍貴的淡水資源！了解湖泊與河流中的水從哪裡來、為什麼淡水如此稀少，以及所有生命如何依賴它生存。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "GNusVXdKVH0",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "7:50",
+      "minutes": 8,
+      "title": {
+        "en": "Exploring Science 101 Ep 1: Energy Machine & Science Museum (Cantonese)",
+        "zh": "【探索科學101】第一集：能量穿梭機與科學館大冒險（廣東話）"
+      },
+      "summary": {
+        "en": "Join the Hong Kong Science Museum team on an energetic quest exploring potential and kinetic energy, mechanics, and museum exhibits in authentic Cantonese.",
+        "zh": "跟隨香港科學館團隊展開充滿活力的科學探險！以道地親切的廣東話認識動能與勢能的奇妙轉換，探索科學館標誌性的能量穿梭機。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "iiwuPXKrZ5k",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "13:16",
+      "minutes": 13,
+      "title": {
+        "en": "How to Draw a Baby Polar Bear Hugging a Christmas Present",
+        "zh": "如何畫抱著聖誕禮物的超萌北極熊寶寶"
+      },
+      "summary": {
+        "en": "Follow along with Rob and his daughter as they draw an adorable baby polar bear hugging a festive present box, using easy shapes, markers, and colored pencils.",
+        "zh": "拿起畫筆跟著親切的父女檔，用簡單易學的幾何輪廓一步步畫出抱著聖誕禮物盒的可愛小北極熊，充滿節日溫馨與繪畫樂趣！"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "1914_8XEmLs",
+      "pillar": "arts",
+      "channelId": "cat-planet",
+      "lang": "cmn",
+      "duration": "4:12",
+      "minutes": 4,
+      "title": {
+        "en": "Kids Drawing: 13 Easy Ocean Creatures Doodle Tutorial",
+        "zh": "［小朋友學畫畫篇］簡單學畫13款海洋生物簡筆畫手帳圖案"
+      },
+      "summary": {
+        "en": "Learn how to draw 13 adorable sea creatures including dolphins, whales, jellyfish, sea turtles, and starfish with simple lines and cheerful colors.",
+        "zh": "步驟超清晰的兒童簡筆畫教學！用簡單的線條一口氣學會海豚、鯨魚、水母、海龜與海星等13款萌萌的海洋生物，隨時畫進自己的畫冊裡。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "UZViXNxFYXE",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "7:00",
+      "minutes": 7,
+      "title": {
+        "en": "'Professor Nincompoop' Read by Bryan Cranston",
+        "zh": "《糊塗教授》經典繪本朗讀（Bryan Cranston 朗讀）"
+      },
+      "summary": {
+        "en": "Award-winning actor Bryan Cranston brings this whimsical, hilarious story to life with vivid character voices and expressive storytelling.",
+        "zh": "知名演員 Bryan Cranston 以生動豐富的語調朗讀幽默逗趣的繪本故事《Professor Nincompoop》，帶孩子沉浸在充滿想像力與歡笑的文字世界中。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "lz3zB2z_Vxk",
+      "pillar": "stories",
+      "channelId": "story-house",
+      "lang": "yue",
+      "duration": "4:17",
+      "minutes": 4,
+      "title": {
+        "en": "Chinese Idiom Story: Yu Gong Moves the Mountain (Cantonese)",
+        "zh": "26.「愚公移山」廣東話成語故事"
+      },
+      "summary": {
+        "en": "A classic Cantonese animated idiom tale about perseverance, showing how determination and patience can overcome seemingly impossible obstacles.",
+        "zh": "故事屋親切生動的廣東話成語動畫！透過「愚公移山」的經典傳奇，啟發孩子懂得只要持之以恆、不畏艱難，再大的困難也能一步步克服。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "-Ncw5BhojAY",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "3:58",
+      "minutes": 4,
+      "title": {
+        "en": "Perseverance (3 of 3): The Big Show | ClassDojo",
+        "zh": "堅持與恆毅力（第三集）：大匯演的挑戰 | ClassDojo"
+      },
+      "summary": {
+        "en": "Katie faces the big showcase with Mojo and learns how overcoming the dip through practice and grit makes accomplishing goals even sweeter.",
+        "zh": "Katie 與 Mojo 迎來關鍵的大匯演！透過反覆練習與堅持不放棄的恆毅力，他們明白面對挫折與低谷正是成長最寶貴的過程。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "eF5AhBq5C0A",
+      "pillar": "character",
+      "channelId": "story-house",
+      "lang": "yue",
+      "duration": "2:56",
+      "minutes": 3,
+      "title": {
+        "en": "Chinese Idiom Story: Grinding an Iron Pestle into a Needle (Cantonese)",
+        "zh": "10.「鐵杵磨針」廣東話成語故事"
+      },
+      "summary": {
+        "en": "A beloved Cantonese idiom story teaching children that with patience and relentless effort, even the hardest tasks can be accomplished.",
+        "zh": "「只要功夫深，鐵杵磨成針！」故事屋用生動溫馨的廣東話配音，講述李白遇見老奶奶磨鐵杵的寓言，培養孩子專注、耐心與堅持不懈的好品格。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "iP2kocIHOSI",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "15:07",
+      "minutes": 15,
+      "title": {
+        "en": "Pebbles the Panda: A Back to School Special! | Cosmic Kids Yoga",
+        "zh": "熊貓貝貝上學去：開學特別篇瑜伽冒險 | Cosmic Kids"
+      },
+      "summary": {
+        "en": "Jaime guides an interactive yoga adventure with Pebbles the Panda, helping kids ease school jitters, breathe deeply, and build calm confidence.",
+        "zh": "跟著 Jaime 老師與小熊貓 Pebbles 一起展開有趣的瑜伽冒險！透過溫和舒展與專注呼吸，消除上學的緊張焦慮，建立自信與安穩心靈。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "5wGnVRQMQaw",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "8:02",
+      "minutes": 8,
+      "title": {
+        "en": "Tortoise and Hare Round 2: Focus and Teamwork Kids Yoga Story EP3",
+        "zh": "龜兔賽跑Round 2 練專注力與團隊合作｜兒童瑜伽故事EP3"
+      },
+      "summary": {
+        "en": "PeiPei teacher leads a fun yoga story based on the Tortoise and the Hare, practicing rabbit poses for focus, rolling mats for body control, and partner cooperation.",
+        "zh": "沛沛老師將經典的龜兔賽跑變成趣味瑜伽故事！透過溫和刺激大腦的兔子式、訓練身體控制的滾墊子動作，引導孩子練習專注力、耐心與團隊合作。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "a6pqpINjdRQ",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:23",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Private Eye Riddle? - Henri Picciotto",
+        "zh": "你能解開私家偵探的邏輯謎題嗎？- TED-Ed 思考謎題"
+      },
+      "summary": {
+        "en": "Put on your detective hat and test your deduction skills in this clever mathematical logic puzzle to figure out which suspect is telling the truth.",
+        "zh": "戴上偵探帽、化身大偵探！跟著 TED-Ed 動腦謎題運用嚴謹的邏輯推理與假設驗證，在互相矛盾的證詞中抽絲剝繭找出真相。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "xZx7vJz3EtY",
+      "pillar": "thinking",
+      "channelId": "beginneros",
+      "lang": "yue",
+      "duration": "3:30",
+      "minutes": 4,
+      "title": {
+        "en": "Origami Rose Tutorial: Beautiful Folded Paper Flower (Cantonese)",
+        "zh": "【摺紙教學】情人節送禮必看：漂亮的玫瑰花🌹（廣東話親切講解）"
+      },
+      "summary": {
+        "en": "Fold an elegant 3D paper rose with clear Cantonese step-by-step guidance from Beginneros, exercising spatial reasoning, patience, and fine motor skills.",
+        "zh": "跟著 Beginneros 道地親切的廣東話指引，用一張彩色色紙一步步摺出立體優雅的美麗玫瑰花，鍛鍊空間幾何想像力與細膩雙手操作。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "RvUQSFLUFRY",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "3:23",
+      "minutes": 3,
+      "title": {
+        "en": "Psalm 62:1-2 - Never Be Shaken (Hand Motions & Scripture Song)",
+        "zh": "詩篇 62:1-2 - 永不動搖（帶動作敬拜詩歌）| Seeds Family Worship"
+      },
+      "summary": {
+        "en": "A joyful, energetic Scripture worship song setting Psalm 62:1-2 to music with easy hand motions, reminding kids that God is our rock and salvation.",
+        "zh": "充滿活力與盼望的聖經經文詩歌！配合簡單清晰的手勢動作，帶孩子唱誦詩篇62篇1-2節，認識上帝是我們隨時的磐石、拯救與避難所。"
+      },
+      "addedDate": "2026-12-23"
+    },
+    {
+      "id": "uzIJDteunAA",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:30",
+      "minutes": 4,
+      "title": {
+        "en": "'Your Heart' - Prayer Kid Children's Worship Series (Cantonese)",
+        "zh": "《祢的心意》- 祈禱仔兒童敬拜系列（基恩敬拜 AGWMM）"
+      },
+      "summary": {
+        "en": "A gentle and comforting Cantonese children's worship song from AGWMM, teaching kids to listen quietly to God's love and follow His good plan.",
+        "zh": "基恩敬拜祈禱仔系列的溫柔廣東話兒童詩歌，旋律動聽純真，引導小朋友在安靜禱告中體會天父慈愛的看顧，學習順服與體貼上帝的心意。"
+      },
+      "addedDate": "2026-12-23"
     }
   ]
 }
