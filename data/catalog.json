@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "pillars": [
     {
@@ -2865,6 +2865,244 @@
         "zh": "基恩敬拜祈禱仔系列的溫柔廣東話兒童詩歌，旋律動聽純真，引導小朋友在安靜禱告中體會天父慈愛的看顧，學習順服與體貼上帝的心意。"
       },
       "addedDate": "2026-12-23"
+    },
+    {
+      "id": "Z984DP2NDgU",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "2:55",
+      "minutes": 3,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Philippians 4:6-7 - Do Not Be Anxious (Hand Motions)",
+        "zh": "腓立比書 4:6-7 應當毫無掛慮（手語律動詩歌）"
+      },
+      "summary": {
+        "en": "Learn an uplifting Scripture worship song based on Philippians 4:6-7 with joyful hand motions that remind us to pray and find God's peace.",
+        "zh": "透過輕快活潑的旋律與手語動作，將腓立比書4章6-7節的聖經金句唱進心裡，提醒我們常常禱告交託，得享平安。"
+      }
+    },
+    {
+      "id": "okpJVWlMf38",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:10",
+      "minutes": 3,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "God's Work Everywhere - Prayer Boy Kids Worship",
+        "zh": "《神蹟處處》- 祈禱仔兒童敬拜系列（基恩敬拜廣東話詩歌）"
+      },
+      "summary": {
+        "en": "A joyful Cantonese children's worship song praising God's wonderful miracles from the feeding of the 5,000 to the parting of the Red Sea.",
+        "zh": "五塊餅和兩條魚、紅海分開、挪亞方舟⋯⋯在輕快歡樂的粵語歌聲中，祈禱仔帶領小朋友數算上帝奇妙的大能與恩典。"
+      }
+    },
+    {
+      "id": "DJDBTNbAWOE",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "4:16",
+      "minutes": 5,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "How Do We See Color? | SciShow Kids",
+        "zh": "我們的眼睛是怎樣看見顏色的？（SciShow Kids 科學啟蒙）"
+      },
+      "summary": {
+        "en": "Jessi and Squeaks explore how light, eyes, and photoreceptor cone cells work together so we can perceive the colorful world around us.",
+        "zh": "跟隨 Jessi 與小老鼠 Squeaks 一同探索光線與眼睛感光細胞的奧秘，了解大腦如何辨識美麗的繽紛世界。"
+      }
+    },
+    {
+      "id": "Ks6d-eFqkPc",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "3:03",
+      "minutes": 4,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Science 101 Ep 3: Tropical Cyclones and the Coriolis Force",
+        "zh": "【探索科學101】第三集– 打風都打唔甩：熱帶氣旋與科氏力（廣東話）"
+      },
+      "summary": {
+        "en": "An engaging Cantonese science short from the Hong Kong Science Museum explaining why typhoons rotate and how the Coriolis force works.",
+        "zh": "香港科學館生動解說熱帶氣旋的形成原因與科氏力的奇妙效應，用日常實驗趣味解答颱風為什麼會旋轉。"
+      }
+    },
+    {
+      "id": "Nb1Id0Piu0w",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "13:13",
+      "minutes": 14,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "How To Draw A Christmas Tree Running Away From A Kitten",
+        "zh": "親子畫畫教學：逃跑的趣味聖誕樹與小貓咪（聖誕節特輯）"
+      },
+      "summary": {
+        "en": "Rob and his daughter Hadley share a hilarious, creative holiday art lesson drawing a mischievous kitten chasing a Christmas tree.",
+        "zh": "超有趣的節日創意繪畫課！父女攜手示範如何畫出調皮小貓追趕聖誕樹的搞笑場景，簡單幾筆激發豐富想像力。"
+      }
+    },
+    {
+      "id": "hGPdqZWDmVs",
+      "pillar": "arts",
+      "channelId": "cat-planet",
+      "lang": "cmn",
+      "duration": "5:00",
+      "minutes": 5,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Simple Christmas Doodles for Kids | Holiday Art Lesson",
+        "zh": "［小朋友學畫畫篇］聖誕節簡筆畫：簡單好學的超萌聖誕圖畫"
+      },
+      "summary": {
+        "en": "A delightful step-by-step drawing tutorial guiding kids to doodle festive Christmas characters, trees, and treats with easy strokes.",
+        "zh": "為小朋友量身打造的超萌聖誕簡筆畫教學，一步步輕鬆畫出雪人、聖誕樹與可愛裝飾，新手也能成就感滿滿！"
+      }
+    },
+    {
+      "id": "lgZRMptA0Lk",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "7:00",
+      "minutes": 7,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "'Clark the Shark' read by Chris Pine",
+        "zh": "《熱情的小鯊魚克拉克》知名演員 Chris Pine 溫暖朗讀（Storyline Online）"
+      },
+      "summary": {
+        "en": "Actor Chris Pine reads Bruce Hale's lively book about enthusiastic Clark the Shark, who learns how to control his energy and stay cool at school.",
+        "zh": "好萊塢演員 Chris Pine 生動講述小鯊魚克拉克的校園故事，引導孩子在保持熱情的同時學習自律與尊重朋友。"
+      }
+    },
+    {
+      "id": "OXB2Gmn2wmI",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "8:31",
+      "minutes": 9,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Morning Battle - I Only Woke Up A Little Bit | Cantonese Picture Book Story",
+        "zh": "【偽動畫故事】我只醒來一點點：早晨大作戰（采姐姐的故事王國・粵語繪本）"
+      },
+      "summary": {
+        "en": "A relatable, humorous animated picture book story in Cantonese about the morning routine struggle between energetic kids and sleepy parents.",
+        "zh": "超有共鳴的溫馨幽默早晨故事！采姐姐用親切生動的粵語演繹孩子與家長的晨間起床大作戰，充滿家庭歡樂溫情。"
+      }
+    },
+    {
+      "id": "y2ePf66zne8",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "3:13",
+      "minutes": 3,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Moods & Attitudes (1 of 3) | Mojo's in a Mood",
+        "zh": "情緒與心態篇（第一集）：莫喬的心情壞透了（ClassDojo 正向思維）"
+      },
+      "summary": {
+        "en": "Mojo finds himself having a really bad day, and together with Katie, starts discovering how moods work and how to change perspective.",
+        "zh": "莫喬今天遇到了一連串倒霉事，心情沮喪極了！在朋友凱蒂的引導下，他開始學習覺察自己的情緒與調整正向心態。"
+      }
+    },
+    {
+      "id": "T82ZuCv8xzY",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "3:20",
+      "minutes": 3,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Mindfulness Breathing Practice for Kids and Families",
+        "zh": "靜觀呼吸練習：平靜專注的身心小妙招（賽馬會「樂天心澄」香港電台特輯）"
+      },
+      "summary": {
+        "en": "A calming mindfulness breathing exercise in Cantonese designed to help children pause, center themselves, and calm racing feelings.",
+        "zh": "由香港大學與賽馬會「樂天心澄」專業團隊設計的親子靜觀呼吸練習，用粵語溫柔指引孩子覺察呼吸、放鬆安住心靈。"
+      }
+    },
+    {
+      "id": "iFuobePKER8",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "17:21",
+      "minutes": 17,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Norris the Baby Seahorse | Cosmic Kids Yoga Adventure!",
+        "zh": "小海馬諾里斯的海底大冒險（Cosmic Kids 兒童瑜伽故事）"
+      },
+      "summary": {
+        "en": "Join Jaime in an underwater yoga adventure following Norris the seahorse, exploring sea creatures while stretching and building core strength.",
+        "zh": "跟隨 Jaime 潛入奇妙的海底世界！跟隨害羞的小海馬諾里斯結交朋友，在生動故事情境中舒展筋骨、鍛鍊身體核心力量。"
+      }
+    },
+    {
+      "id": "xKTuI7nMRkY",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "10:00",
+      "minutes": 10,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Kids Yoga: 20 Animal Poses around Taiwan with Shasha the Fox",
+        "zh": "兒童瑜伽跟練：跟著小狐狸莎莎台灣環島做20式（柔軟度＋力量＋專注力UP）"
+      },
+      "summary": {
+        "en": "PeiPei teacher leads children on a joyful yoga journey around Taiwan, practicing 20 gentle animal poses to enhance flexibility, balance, and focus.",
+        "zh": "沛沛老師帶領小朋友跟隨可愛的小狐狸莎莎一起環島冒險，一次挑戰20個生動瑜伽動作，鍛鍊身體柔軟度、肌力與專注力。"
+      }
+    },
+    {
+      "id": "tbkiYideS-4",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:27",
+      "minutes": 5,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Can you solve the riddle and escape Hades? - Dan Finkel",
+        "zh": "你能解開謎題逃出冥界嗎？（TED-Ed 數學邏輯思維挑戰）"
+      },
+      "summary": {
+        "en": "Test your deductive reasoning and probability instincts in this thrilling animated Greek mythology riddle created by mathematician Dan Finkel.",
+        "zh": "數學家 Dan Finkel 帶來的希臘神話邏輯大挑戰！跟隨赫密斯運用機率思維與嚴密推理破譯謎題，開啟大腦思考力。"
+      }
+    },
+    {
+      "id": "0lMcYICqgtM",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "6:30",
+      "minutes": 7,
+      "addedDate": "2026-12-24",
+      "title": {
+        "en": "Origami Christmas Wreath | Easy Holiday Paper Craft for Kids",
+        "zh": "聖誕花環摺紙教學（簡易版）：動手做專屬節日手作裝飾（Jessie 摺紙 DIY）"
+      },
+      "summary": {
+        "en": "A clear, kid-friendly origami tutorial teaching children how to fold and assemble a festive Christmas wreath to decorate their room.",
+        "zh": "清晰易懂的節日摺紙教學！帶領孩子一步一步摺出漂亮的立體綠色聖誕花環與蝴蝶結裝飾，鍛鍊手指靈活度與幾何空間感。"
+      }
     }
   ]
 }
