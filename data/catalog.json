@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "pillars": [
     {
@@ -533,6 +533,17 @@
       "description": {
         "en": "Gentle and easy step-by-step drawing tutorials for children and journal lovers.",
         "zh": "溫馨簡單的兒童簡筆畫與手帳手繪教學，帶孩子輕鬆畫出可愛插畫。"
+      }
+    },
+    {
+      "id": "hk-public-libraries",
+      "name": "香港公共圖書館 HK Public Libraries",
+      "lang": "yue",
+      "pillar": "stories",
+      "url": "https://www.youtube.com/@HongKongPublicLibraries",
+      "description": {
+        "en": "Official animated picture books and storytelling programmes from Hong Kong Public Libraries.",
+        "zh": "香港公共圖書館官方頻道，精選得獎兒童繪本動畫與粵語故事演繹。"
       }
     }
   ],
@@ -3102,6 +3113,244 @@
       "summary": {
         "en": "A clear, kid-friendly origami tutorial teaching children how to fold and assemble a festive Christmas wreath to decorate their room.",
         "zh": "清晰易懂的節日摺紙教學！帶領孩子一步一步摺出漂亮的立體綠色聖誕花環與蝴蝶結裝飾，鍛鍊手指靈活度與幾何空間感。"
+      }
+    },
+    {
+      "id": "Rz8xJ9t2xkQ",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "2:21",
+      "minutes": 2,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Psalm 23:1-3 - The Lord is My Shepherd (Hand Motions)",
+        "zh": "詩篇 23:1-3：耶和華是我的牧者（兒童動作手語敬拜）"
+      },
+      "summary": {
+        "en": "Uplifting scripture worship with fun hand motions based on Psalm 23, helping kids memorize and sing God's promises of peace and care.",
+        "zh": "充滿活力的詩篇23篇兒童敬拜詩歌，配合生動可愛的手勢動作，讓孩子在歌聲中體會上帝的看顧與平安。"
+      }
+    },
+    {
+      "id": "lSFaXJH5B6o",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:24",
+      "minutes": 3,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Finding Baby Jesus' Footsteps | AGWMM Kids Worship Series",
+        "zh": "《尋找耶穌BABY的腳蹤》｜基恩敬拜 祈禱仔兒童敬拜系列"
+      },
+      "summary": {
+        "en": "A sweet Christmas worship song by AGWMM featuring animated Little Prayer (Kei To Chai), celebrating the birth of Jesus and following His loving footsteps.",
+        "zh": "基恩敬拜祈禱仔系列的溫馨聖誕敬拜詩歌，透過動聽旋律與童趣動畫，帶領小朋友一起尋找耶穌降生帶來的愛與平安。"
+      }
+    },
+    {
+      "id": "BlPtF_NqIQI",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "4:01",
+      "minutes": 4,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Down to Earth: Earth's Spheres & Systems | Crash Course Kids #4.2",
+        "zh": "深入地球：認識地球圈層與系統｜Crash Course Kids #4.2"
+      },
+      "summary": {
+        "en": "Sabrina explores the four interconnected spheres of our planet — geosphere, hydrosphere, biosphere, and atmosphere — and how they work together.",
+        "zh": "跟隨主持人 Sabrina 探索地球的四大圈層（地圈、水圈、生物圈、大氣圈），了解地球各個系統如何緊密相扣、維持生命運作。"
+      }
+    },
+    {
+      "id": "Hkm-bAUvgQ8",
+      "pillar": "science",
+      "channelId": "hk-wetland-park",
+      "lang": "yue",
+      "duration": "7:09",
+      "minutes": 7,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "World Wetlands Day: A Day in the Life of a Wetland Park Intern",
+        "zh": "世界濕地日【香港濕地公園一日實習生】"
+      },
+      "summary": {
+        "en": "Join a student intern at Hong Kong Wetland Park in Tin Shui Wai to discover native biodiversity, birdwatching hotspots, and wetland conservation in Cantonese.",
+        "zh": "跟隨香港濕地公園實習生的腳步走進天水圍濕地，認識香港獨特的濕地生態、多樣的水鳥與動植物保育知識。"
+      }
+    },
+    {
+      "id": "zUNB_38Dtyc",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "9:58",
+      "minutes": 10,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "How to Draw a Christmas Gnome | Art for Kids Hub",
+        "zh": "如何畫一隻可愛的聖誕小矮人｜Art for Kids Hub 繪畫教學"
+      },
+      "summary": {
+        "en": "Follow Rob step by step to draw a charming Christmas gnome with a tall hat and holiday details, perfect for holiday cards and drawing practice.",
+        "zh": "跟著 Rob 一筆一筆畫出戴著長長毛線帽的超萌聖誕小精靈，步驟簡單清晰，非常適合繪製節日賀卡與增進繪畫技巧。"
+      }
+    },
+    {
+      "id": "uQfBV7KFowY",
+      "pillar": "arts",
+      "channelId": "cat-planet",
+      "lang": "cmn",
+      "duration": "7:21",
+      "minutes": 7,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Fun at Home: Crayon & Oil Pastel Magic Tree Painting Tutorial",
+        "zh": "在家可以做什麼：蠟筆油粉彩夢幻星空樹畫畫教學"
+      },
+      "summary": {
+        "en": "A creative home art lesson using simple paper, tape, and oil pastels to blend gorgeous gradient night skies and starry winter trees.",
+        "zh": "利用家中常見的白紙、紙膠帶與油粉彩，運用衛生紙暈染技巧塗出夢幻漸層夜空與立體小樹，簡單又富藝術感。"
+      }
+    },
+    {
+      "id": "HuEUTaacy_o",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "5:00",
+      "minutes": 5,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "'Just SNOW Already!' read by Julianna Margulies",
+        "zh": "《快下雪吧！》Julianna Margulies 朗讀繪本"
+      },
+      "summary": {
+        "en": "Julianna Margulies reads this delightfully funny story about patience and waiting for winter's first snowfall, brought alive with playful animations.",
+        "zh": "著名演員 Julianna Margulies 生動朗讀幽默繪本，描繪小動物們滿懷期待等待第一場冬雪的溫馨過程，學習耐心與享受等待。"
+      }
+    },
+    {
+      "id": "gquBpItSbPc",
+      "pillar": "stories",
+      "channelId": "hk-public-libraries",
+      "lang": "yue",
+      "duration": "6:34",
+      "minutes": 7,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Stories-On-Board: 'Do I Really Have to Go to School Alone?' (Cantonese)",
+        "zh": "故事・起動：《我真的要一個人上學嗎？》（粵語繪本動畫）"
+      },
+      "summary": {
+        "en": "Hong Kong Public Libraries presents this award-winning picture book animated in Cantonese, gently addressing children's anxieties about growing up and going to school independently.",
+        "zh": "香港公共圖書館「中文文學創作獎」得獎兒童圖畫故事改編動畫，由圖書館故事大使粵語聲演，溫柔撫平孩子獨立上學的焦慮與擔憂。"
+      }
+    },
+    {
+      "id": "EOrK6-CxlAg",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "4:20",
+      "minutes": 4,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Moods & Attitudes (2 of 3) | Social Emotional Learning for Kids",
+        "zh": "情緒與心態（第2集）：如何調整自我情緒｜ClassDojo 成長心態"
+      },
+      "summary": {
+        "en": "Mojo explores how our attitudes shape our reactions to tricky situations, learning practical ways to shift perspective and choose positivity.",
+        "zh": "ClassDojo 經典怪物 Mojo 探索心態如何影響我們的生活與情緒，學習在遇到不如意時轉換角度、用積極正向的心態面對挑戰。"
+      }
+    },
+    {
+      "id": "2f09aBFsGxU",
+      "pillar": "character",
+      "channelId": "story-house",
+      "lang": "yue",
+      "duration": "2:45",
+      "minutes": 3,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Chinese Idiom Story: Plugging One's Ears to Steal a Bell (Cantonese)",
+        "zh": "廣東話成語故事：掩耳盜鈴｜做個誠實自覺的孩子"
+      },
+      "summary": {
+        "en": "A lively Cantonese retelling of the classic idiom fable, reminding children that ignoring reality or deceiving oneself never solves a problem.",
+        "zh": "故事屋生動講述「掩耳盜鈴」的經典成語典故，啟發小朋友明白自欺欺人不能解決問題，從小培養誠實、正視現實的良好品格。"
+      }
+    },
+    {
+      "id": "nAxB65X4mnI",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "12:21",
+      "minutes": 12,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "The Grinch Yoga Adventure | Christmas Yoga for Kids! | Cosmic Kids",
+        "zh": "聖誕怪傑的瑜伽大冒險｜Cosmic Kids 兒童聖誕瑜伽"
+      },
+      "summary": {
+        "en": "Join Jaime on a festive Whoville yoga adventure inspired by the Grinch, discovering how kindness and mindfulness can grow our hearts three sizes bigger.",
+        "zh": "跟隨 Jaime 老師走進胡家鎮體驗聖誕怪傑的瑜伽冒險，透過趣味伸展姿勢體會分享與關懷的力量，讓愛心像聖誕節一樣溫暖綻放。"
+      }
+    },
+    {
+      "id": "1HpZYdDk_9o",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "8:00",
+      "minutes": 8,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Bedtime Moon Salutation: 12 Calming Kids Yoga Poses for Sleep",
+        "zh": "睡前拜月式：12個兒童瑜伽動作跟練｜放鬆好入睡"
+      },
+      "summary": {
+        "en": "A calming evening yoga routine with PeiPei featuring 12 gentle moon salutation poses designed to relax the body, quiet the mind, and prepare kids for restful sleep.",
+        "zh": "沛沛老師專為3-10歲兒童設計的睡前拜月式瑜伽，透過12個溫和伸展動作放鬆緊繃肌肉與安撫情緒，幫助孩子平靜入眠。"
+      }
+    },
+    {
+      "id": "s5CLtBaRIwY",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:04",
+      "minutes": 5,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Can You Solve the Fortress Riddle? - Henri Picciotto | TED-Ed",
+        "zh": "你能解開堅固堡壘的謎題嗎？｜TED-Ed 數學邏輯謎題"
+      },
+      "summary": {
+        "en": "Use ancient prime sieve logic to calculate the exact wall lengths that enemy siege engines cannot smash, saving a herd of sacred dinosaurs in this clever math riddle.",
+        "zh": "敵人帶著三種不同長度的破城槌即將進攻！你能否運用埃拉托斯特尼篩法找出敵人絕對無法摧毀的最長城牆尺寸？挑戰你的邏輯極限！"
+      }
+    },
+    {
+      "id": "Imi2OLWOQ9w",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "2:51",
+      "minutes": 3,
+      "addedDate": "2026-12-25",
+      "title": {
+        "en": "Origami Christmas Mittens Tutorial: Easy Holiday Paper Craft",
+        "zh": "聖誕節摺紙：超簡單立體聖誕小手套 DIY 教學"
+      },
+      "summary": {
+        "en": "Learn step-by-step spatial folding techniques to create adorable paper Christmas mittens, developing fine motor skills and festive creativity.",
+        "zh": "跟隨 Jessie 老師的簡單清晰步驟，用一張色紙摺出立體可愛的聖誕保暖小手套，訓練小朋友的空間幾何思維與手部精細動作。"
       }
     }
   ]
