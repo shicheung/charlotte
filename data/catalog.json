@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-26"
   },
   "pillars": [
     {
@@ -3351,6 +3351,244 @@
       "summary": {
         "en": "Learn step-by-step spatial folding techniques to create adorable paper Christmas mittens, developing fine motor skills and festive creativity.",
         "zh": "跟隨 Jessie 老師的簡單清晰步驟，用一張色紙摺出立體可愛的聖誕保暖小手套，訓練小朋友的空間幾何思維與手部精細動作。"
+      }
+    },
+    {
+      "id": "Rq-o2OaVjnY",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "3:23",
+      "minutes": 3,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Psalm 95:1-4 - Sing For Joy (Hand Motions) | Seeds Kids Worship",
+        "zh": "詩篇 95:1-4《歡喜歌唱》兒童動作敬拜讚美"
+      },
+      "summary": {
+        "en": "Sing for joy and make a joyful noise to God! A bright scripture memory worship song based on Psalm 95:1-4 with fun, energetic hand motions for kids.",
+        "zh": "來向耶和華歌唱！這首改編自詩篇 95:1-4 的歡快敬拜詩歌，配合活潑有趣的律動動作，讓孩子在歌唱與歡樂中記住神的話語。"
+      }
+    },
+    {
+      "id": "1TJgmurvuJw",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "2:17",
+      "minutes": 2,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Sing and Dance to Praise God | Cantonese Kids Worship",
+        "zh": "《唱唱跳跳讚美神》基恩敬拜 廣東話兒童敬拜讚美"
+      },
+      "summary": {
+        "en": "A cheerful, uplifting Cantonese praise and worship song from Amazing Grace Worship Music Ministry (AGWMM), inviting children to sing, dance, and praise God joyfully.",
+        "zh": "基恩敬拜音樂事工出品的活潑兒童敬拜詩歌，旋律歡快，帶領孩子唱唱跳跳，用喜樂的心歌頌讚美天父！"
+      }
+    },
+    {
+      "id": "b25g4nZTHvM",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "3:57",
+      "minutes": 4,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Seasons and the Sun: Crash Course Kids #11.1",
+        "zh": "四季與太陽：地球公轉與季節變化的科學奧秘"
+      },
+      "summary": {
+        "en": "Why is it hot in summer and cold in winter? Sabrina explains how Earth's tilted axis and orbit around the Sun create the changing seasons in an engaging, animated lesson.",
+        "zh": "為什麼夏天炎熱而冬天寒冷？Sabrina 用生動有趣的動畫，深入淺出地為孩子解開地軸傾斜與地球公轉形成四季更迭的科學真相。"
+      }
+    },
+    {
+      "id": "M2K2yuakIFE",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "3:32",
+      "minutes": 4,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Amazing Air: Fun Experiments with Atmospheric Pressure",
+        "zh": "奇妙的空氣：氣壓與流體力學的趣味科學實驗"
+      },
+      "summary": {
+        "en": "Hong Kong Science Museum demonstrators reveal the invisible power of air pressure and atmospheric forces through fascinating, hands-on demonstrations in Cantonese.",
+        "zh": "香港科學館示範員帶領大家探索看不見的空氣！透過氣壓與大氣力量的趣味科學實驗，生動展示空氣壓力的神奇威力。"
+      }
+    },
+    {
+      "id": "t9J-d85g0ik",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "7:09",
+      "minutes": 7,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "How To Draw A Winter Penguin (Snowball The Penguin)",
+        "zh": "如何畫冬日小企鵝：溫暖可愛的企鵝畫畫教學"
+      },
+      "summary": {
+        "en": "Rob and his daughter Hadley guide young artists step-by-step through drawing Snowball the winter penguin with a cozy warm beanie and scarf, using simple markers and paper.",
+        "zh": "Art for Kids Hub 的 Rob 和女兒一步步指導小朋友，用簡單的線條畫出一隻戴著溫暖毛帽與圍巾的超可愛冬日小企鵝 Snowball！"
+      }
+    },
+    {
+      "id": "isu-2vvZMFc",
+      "pillar": "arts",
+      "channelId": "shans-classroom",
+      "lang": "yue",
+      "duration": "11:54",
+      "minutes": 12,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Drawing & Chinese Learning: Animals Part 2 (Insects, Birds, Fish & Turtles)",
+        "zh": "畫畫學中文《動物篇》二：可愛簡易畫教學（蟲、鳥、魚、龜）"
+      },
+      "summary": {
+        "en": "Teacher Shan combines cute, simple drawing tutorials with Cantonese vocabulary learning, teaching kids how to sketch insects, birds, fish, and turtles step-by-step.",
+        "zh": "姍姍老師結合畫畫與中文學習，用生動的廣東話逐步示範如何畫出可愛的昆蟲、鳥兒、魚和烏龜，寓教於樂！"
+      }
+    },
+    {
+      "id": "cmC_MoDmMNw",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "8:59",
+      "minutes": 9,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "'Stone Soup' Read Aloud by Kathy Bates | Storyline Online",
+        "zh": "《石頭湯》凱西·貝茲溫暖朗讀經典民間故事"
+      },
+      "summary": {
+        "en": "Academy Award-winning actress Kathy Bates reads the timeless folklore tale 'Stone Soup', celebrating how sharing, community cooperation, and generosity create an extraordinary feast.",
+        "zh": "奧斯卡影后 Kathy Bates 精彩朗讀經典民間故事《石頭湯》，透過富有張力的聲音演繹，展現分享、慷慨與團結合作所創造出的奇蹟與美味。"
+      }
+    },
+    {
+      "id": "CwtNJjDyFLc",
+      "pillar": "stories",
+      "channelId": "hk-public-libraries",
+      "lang": "yue",
+      "duration": "5:15",
+      "minutes": 5,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Stories-On-Board: 'I Like You' | Hong Kong Public Libraries",
+        "zh": "故事・起動：《我喜歡你》香港公共圖書館繪本共讀"
+      },
+      "summary": {
+        "en": "Hong Kong Public Libraries presents an endearing Cantonese storytelling session of the heartwarming picture book 'I Like You', nurturing warmth, friendship, and affection.",
+        "zh": "香港公共圖書館「故事・起動」系列，由專業故事姨姨生動講述溫馨繪本《我喜歡你》，在真摯溫柔的粵語朗讀中體會友誼與欣賞的美好。"
+      }
+    },
+    {
+      "id": "GaRFEVrwKWE",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "3:49",
+      "minutes": 4,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Moods & Attitudes: Episode 3 | Social Emotional Learning for Kids",
+        "zh": "情緒與心態（第3集）：培養積極樂觀與專注力"
+      },
+      "summary": {
+        "en": "Mojo and Katie discover how everyday attitudes shape our feelings and choices, helping kids learn mindful emotional regulation, empathy, and positive habits.",
+        "zh": "ClassDojo 廣受歡迎的 Mojo 情緒故事第3集！探討日常心態如何影響心情與行為，引導孩子學習察覺情緒、調節心境並以積極態度面對挑戰。"
+      }
+    },
+    {
+      "id": "cAINPGkWYuc",
+      "pillar": "character",
+      "channelId": "story-house",
+      "lang": "yue",
+      "duration": "2:59",
+      "minutes": 3,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Fox Borrowing Tiger's Might: Cantonese Idiom Story",
+        "zh": "廣東話成語故事：狐假虎威（故事屋成語啟蒙）"
+      },
+      "summary": {
+        "en": "A lively, animated Cantonese retelling of the classic idiom 'Fox Borrowing Tiger's Might', teaching children about honesty, genuine capability, and seeing through deception.",
+        "zh": "故事屋以生動親切的廣東話演繹經典成語故事「狐假虎威」，生動描繪狡猾的狐狸借老虎威風的經過，啟發孩子要腳踏實地、不虛張聲勢。"
+      }
+    },
+    {
+      "id": "xlg052EKMtk",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "30:33",
+      "minutes": 31,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Frozen Yoga Adventure | Cosmic Kids Yoga & Mindfulness",
+        "zh": "《冰雪奇緣》兒童瑜伽冒險：拉伸身心與專注力訓練"
+      },
+      "summary": {
+        "en": "Join Jaime on an epic Frozen-themed yoga journey across Arendelle! Kids practice balance, strength, and mindful breathing while reliving the magical adventures of Elsa and Anna.",
+        "zh": "跟隨 Jaime 老師走進艾倫戴爾王國！這堂《冰雪奇緣》主題兒童瑜伽將艾莎與安娜的故事融入趣味體態練習與深呼吸放鬆中，提升專注力與身體靈活性。"
+      }
+    },
+    {
+      "id": "MPwdG45d8QU",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "22:43",
+      "minutes": 23,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Santa Can't Fit His Pants! EP22 Christmas Secret Training | Kids Yoga",
+        "zh": "聖誕老公公的褲子穿不上了！EP22 聖誕祕密特訓｜兒童瑜伽故事"
+      },
+      "summary": {
+        "en": "Oh no, Santa's pants are too tight! Teacher Pei Pei leads an imaginative Christmas yoga adventure with playful stretching, core balance, and laughter for kids and families.",
+        "zh": "聖誕老公公的褲子竟然穿不上了！培培老師帶來幽默有趣的聖誕秘密特訓瑜伽故事，帶領孩子在歡樂情境中動動身體、伸展拉筋，促進身心平衡。"
+      }
+    },
+    {
+      "id": "cpwSGsb-rTs",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "4:31",
+      "minutes": 5,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Can You Solve the Frog Riddle? - Derek Abbott | TED-Ed",
+        "zh": "你能解開青蛙的謎題嗎？— 條件機率邏輯謎題"
+      },
+      "summary": {
+        "en": "You are in a rainforest and need a female frog's antidote to cure mushroom poison. Derek Abbott presents a clever conditional probability puzzle that challenges intuition.",
+        "zh": "身處熱帶雨林急需母青蛙的解毒劑，你該往哪邊走？Derek Abbott 帶來這道精彩絕倫的條件機率邏輯難題，啟發批判思考與機率直覺。"
+      }
+    },
+    {
+      "id": "SvSYzQxfm1c",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "3:04",
+      "minutes": 3,
+      "addedDate": "2026-12-26",
+      "title": {
+        "en": "Origami Christmas Candy Cane Tutorial (Easy Version)",
+        "zh": "聖誕摺紙：可愛拐杖糖 Origami Candy Cane（簡易版教學）"
+      },
+      "summary": {
+        "en": "Learn to fold a cheerful, festive Christmas candy cane in just 3 minutes! A simple, satisfying paper-craft tutorial that sharpens spatial thinking and fine motor skills.",
+        "zh": "只需一張紙與短短3分鐘，一步步跟著摺出色彩繽紛、充滿節日氣氛的可愛聖誕拐杖糖！鍛鍊雙手協調與空間思維能力。"
       }
     }
   ]
