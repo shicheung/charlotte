@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "pillars": [
     {
@@ -3998,6 +3998,244 @@
         "zh": "學習繪畫綻放的草原玫瑰花，從花蕊開始層層畫出柔軟花瓣與翠綠葉片，完成一幅優雅的自然花卉作品。"
       },
       "addedDate": "2026-12-27"
+    },
+    {
+      "id": "DkJLbCCI6Zs",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "4:27",
+      "minutes": 4,
+      "title": {
+        "en": "Architecture Adventure: Crash Course Kids #47.2",
+        "zh": "建築大冒險：人類如何設計安全又美麗的房屋？"
+      },
+      "summary": {
+        "en": "Join Sabrina as she explores the exciting world of architecture, examining how architects design structures for strength, safety, and function.",
+        "zh": "跟隨 Sabrina 一起探索建築設計的奧秘，看看建築師如何運用科學原理，打造出兼具結構強度、安全與美感的房屋。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "WoLjMZ-d9a8",
+      "pillar": "science",
+      "channelId": "lis-science",
+      "lang": "cmn",
+      "duration": "13:14",
+      "minutes": 13,
+      "title": {
+        "en": "The Story of Avogadro's Hypothesis: Why Dalton's Atomic Theory Needed Molecules",
+        "zh": "道耳頓先生，您的原子說怪怪的喔？【LIS科學史】（亞佛加厥－分子說）"
+      },
+      "summary": {
+        "en": "An entertaining science history animation explaining how Avogadro's molecular hypothesis resolved mysteries in Dalton's atomic theory.",
+        "zh": "生動活潑的科學史動畫，帶你回到化學發展的關鍵時刻，看亞佛加厥如何提出「分子說」，解開氣體反應體積與原子說的矛盾。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "oQmDk8Z2IMs",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "11:37",
+      "minutes": 12,
+      "title": {
+        "en": "How To Draw A Puppy Present Folding Surprise",
+        "zh": "摺紙驚喜畫：如何畫出藏在禮物盒裡的小狗！"
+      },
+      "summary": {
+        "en": "Follow along with Rob and his family to create an interactive folding paper craft revealing a cute puppy popping out of a gift box.",
+        "zh": "跟著 Rob 老師一起動手畫出互動摺紙畫！打開摺疊的圖畫紙，原本精美的禮物盒裡竟然會跳出一隻超萌的小狗！"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "TlC6a-csjWU",
+      "pillar": "arts",
+      "channelId": "lele-tv",
+      "lang": "cmn",
+      "duration": "11:56",
+      "minutes": 12,
+      "title": {
+        "en": "Let's Draw Big Cats: Leopards, Lions, and Tigers Drawing Tutorial",
+        "zh": "【一起來畫畫】超人氣的「貓科動物」畫畫教學來了，一起認識大貓:豹、獅子、老虎!｜小行星樂樂TV"
+      },
+      "summary": {
+        "en": "Learn to sketch and color magnificent wild cats including leopards, lions, and tigers with step-by-step guidance from Lele TV.",
+        "zh": "小行星樂樂TV帶領小朋友認識野生大貓家族，用簡單的線條與明亮的色彩，一步步畫出威風又可愛的豹、獅子與老虎。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "qg6KK0iv9QI",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "7:12",
+      "minutes": 7,
+      "title": {
+        "en": "'Room on the Broom' read by Kate Winslet",
+        "zh": "凱特·溫斯蕾朗讀《女巫的掃帚》（Room on the Broom）"
+      },
+      "summary": {
+        "en": "Academy Award-winning actress Kate Winslet delightfully reads Julia Donaldson's beloved classic about a kind witch, her cat, and friendly animals.",
+        "zh": "奧斯卡影后凱特·溫斯蕾生動朗讀茱莉亞·唐納森的經典繪本，講述善良的女巫與小動物們在飛天掃帚上展開的溫馨友情冒險。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "FOerjG4DB5w",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "11:00",
+      "minutes": 11,
+      "title": {
+        "en": "The Bear, the Piano, the Dog and the Fiddle: Turning Jealousy into Blessing (Cantonese Read-Aloud)",
+        "zh": "【偽動畫故事】城市裡的提琴手| The Bear, the Piano, the Dog and the Fiddle | 把妒嫉轉化成祝福- 粵語"
+      },
+      "summary": {
+        "en": "A heartwarming Cantonese read-aloud about friendship, music, and overcoming jealousy as Hector the dog discovers what true companionship means.",
+        "zh": "溫暖細膩的廣東話有聲繪本，講述拉小提琴的狗狗赫克托與彈鋼琴的大熊之間的故事，學習化解嫉妒心，為朋友的成就由衷喝采。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "aXlyyCUuOCI",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "3:33",
+      "minutes": 4,
+      "title": {
+        "en": "Growth Mindset (Episode 5): Mojo Puts It All Together | ClassDojo",
+        "zh": "成長型思維（第5集）：Mojo融會貫通思維魔法｜ClassDojo"
+      },
+      "summary": {
+        "en": "In the season finale of ClassDojo's Big Ideas series, Mojo combines all the growth mindset lessons he learned to tackle exciting new challenges.",
+        "zh": "在 ClassDojo 成長型思維系列的大結局中，Mojo 整合學到的每一課，明白大腦像肌肉一樣越練越強，勇敢迎接全新挑戰。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "z9oPt65WBp8",
+      "pillar": "character",
+      "channelId": "story-house",
+      "lang": "yue",
+      "duration": "4:54",
+      "minutes": 5,
+      "title": {
+        "en": "Chinese Idiom Story: Paper Is Dear in Luoyang (Cantonese)",
+        "zh": "64.「洛陽紙貴」廣東話成語故事（廣東話故事屋）"
+      },
+      "summary": {
+        "en": "A lively Cantonese retelling of the idiom 'Paper is dear in Luoyang', inspiring children to appreciate dedication, perseverance, and literary craft.",
+        "zh": "廣東話故事屋生動講述西晉文學家左思十年磨一劍創作《三都賦》的故事，啟發孩子明白唯有持之以恆、專注鑽研，才能取得真正優異的成果。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "tbCjkPlsaes",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "24:14",
+      "minutes": 24,
+      "title": {
+        "en": "Pokemon! A Cosmic Kids Yoga Adventure",
+        "zh": "精靈寶可夢！Cosmic Kids 兒童瑜伽冒險"
+      },
+      "summary": {
+        "en": "Join Jaime on an action-packed Pokemon adventure through yoga poses, practicing balance, coordination, mindfulness, and healthy movement.",
+        "zh": "跟著 Jaime 老師化身寶可夢訓練家，在趣味的故事冒險中練習各種瑜伽動作，提升身體平衡感、專注力與活動量。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "tHZ5M5yxqro",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "12:46",
+      "minutes": 13,
+      "title": {
+        "en": "Bedtime Relaxation Yoga with Sasa the Fox (PeiPei Kids Yoga EP9)",
+        "zh": "孩子睡前停不下來？跟小狐狸莎莎一起放鬆、認識身體｜兒童瑜伽睡前故事（EP9）"
+      },
+      "summary": {
+        "en": "Sasa the Fox guides children through a gentle body treasure hunt with mountain pose, belly breathing, and butterfly pose for peaceful sleep.",
+        "zh": "沛沛老師透過小狐狸莎莎的溫柔故事，帶領孩子進行身體尋寶，練習腹式呼吸、下犬式與蝴蝶式，在睡前舒緩緊繃、放鬆身心好入眠。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "lLOALyWls2k",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:19",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Fish Riddle? - Steve Wyborney (TED-Ed)",
+        "zh": "你能解開拯救珍稀魚類的謎題嗎？（TED-Ed 邏輯思維）"
+      },
+      "summary": {
+        "en": "In this aquatic brain teaser from TED-Ed, use logic, factorization, and deduction to rescue tanks of endangered fish from a sunken ship before time runs out.",
+        "zh": "在這個來自 TED-Ed 的海洋邏輯謎題中，運用因數分解與邏輯推理，在時間倒數前從沉船中找出並拯救瀕危魚類的魚缸。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "yWAzuIOF1UY",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "9:12",
+      "minutes": 9,
+      "title": {
+        "en": "Origami Christmas Santa Claus Tutorial (Jessie DIY)",
+        "zh": "聖誕老人摺紙教學：可愛又簡單的立體聖誕老公公（Jessie 摺紙 DIY）"
+      },
+      "summary": {
+        "en": "A clear step-by-step origami guide by Jessie DIY teaching children how to fold an adorable Christmas Santa Claus from a single sheet of paper.",
+        "zh": "Jessie 老師以清晰詳盡的步驟，帶領小朋友用一張色紙摺出立體可愛的聖誕老人，鍛鍊手指靈活性與空間幾何想像力。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "2NxJAEM_sR0",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "3:45",
+      "minutes": 4,
+      "title": {
+        "en": "Romans 1:16-17 - Not Ashamed (Hand Motions) | Seeds Kids Worship",
+        "zh": "羅馬書 1:16-17 我不以福音為恥（手語動作敬拜）"
+      },
+      "summary": {
+        "en": "An energetic, uplifting Scripture praise song by Seeds Kids Worship setting Romans 1:16-17 to music with engaging hand motions for children and families.",
+        "zh": "Seeds Kids Worship 帶來的活潑經文讚美詩，以振奮人心的旋律與帶動手語動作，讓孩子唱出神話語的堅定信心與喜樂。"
+      },
+      "addedDate": "2026-12-28"
+    },
+    {
+      "id": "axKhioCZovc",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:05",
+      "minutes": 3,
+      "title": {
+        "en": "The Lord's Command: Praying Kids Children Worship Series (AGWMM)",
+        "zh": "《主的吩咐》- 祈禱仔兒童敬拜系列（基恩敬拜廣東話詩歌）"
+      },
+      "summary": {
+        "en": "A tender Cantonese Christian hymn by AGWMM's Praying Kids choir, singing about walking in God's light, holding fast to His guidance, and trusting His loving care.",
+        "zh": "祈禱仔敬拜隊以清脆純淨的廣東話歌聲唱出主的話語與指引，求主用真光照亮前路，在日常生活中常記主恩、專心仰望。"
+      },
+      "addedDate": "2026-12-28"
     }
   ]
 }
