@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   "pillars": [
     {
@@ -3590,6 +3590,244 @@
         "en": "Learn to fold a cheerful, festive Christmas candy cane in just 3 minutes! A simple, satisfying paper-craft tutorial that sharpens spatial thinking and fine motor skills.",
         "zh": "只需一張紙與短短3分鐘，一步步跟著摺出色彩繽紛、充滿節日氣氛的可愛聖誕拐杖糖！鍛鍊雙手協調與空間思維能力。"
       }
+    },
+    {
+      "id": "R-Iak3Wvh9c",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "4:06",
+      "minutes": 4,
+      "title": {
+        "en": "Weathering and Erosion: Crash Course Kids #10.2",
+        "zh": "風化與侵蝕：Crash Course 兒童科學 #10.2"
+      },
+      "summary": {
+        "en": "Sabrina explores how wind, water, and ice wear away rocks and reshape Earth's surface over time through weathering and erosion.",
+        "zh": "跟著 Sabrina 探索風、水和冰如何慢慢磨碎岩石並改變地貌，用生動活潑的動畫帶孩子認識風化與侵蝕的地質奧秘。"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "rwtxfPORzec",
+      "pillar": "science",
+      "channelId": "lis-science",
+      "lang": "cmn",
+      "duration": "12:08",
+      "minutes": 12,
+      "title": {
+        "en": "How Plants Eat: The Secret of Photosynthesis (LIS Science)",
+        "zh": "你吃牛、牛吃草、草吃...草到底吃什麼？！光合作用的奧秘（LIS 情境科學教材）"
+      },
+      "summary": {
+        "en": "A witty and hilarious scientific journey tracing how sunlight, water, and air fuel plants through the marvelous process of photosynthesis.",
+        "zh": "幽默有趣的科學冒險故事，透過生動活潑的歷史實驗重現植物如何利用陽光、水和空氣製造養分，輕鬆搞懂光合作用！"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "5DtQKn3wWx0",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "12:43",
+      "minutes": 13,
+      "title": {
+        "en": "How To Draw A Reindeer (Art for Kids Hub)",
+        "zh": "如何畫可愛馴鹿（Art for Kids Hub）"
+      },
+      "summary": {
+        "en": "A festive and fun step-by-step drawing lesson guiding kids to create a cheerful holiday reindeer with simple lines and bright colors.",
+        "zh": "超受歡迎的親子畫畫教學，跟著一步步勾勒出萌趣靈動的聖誕小馴鹿，讓孩子在節慶氛圍中自信揮灑創意。"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "nT82dPXSDKc",
+      "pillar": "arts",
+      "channelId": "cat-planet",
+      "lang": "cmn",
+      "duration": "5:59",
+      "minutes": 6,
+      "title": {
+        "en": "Christmas Doodles & Cards: Easy Step-by-Step Drawing for Kids",
+        "zh": "［小朋友學畫畫篇］聖誕節簡筆畫：簡單學畫聖誕節圖案與卡片"
+      },
+      "summary": {
+        "en": "Learn to draw sweet holiday doodles and greeting cards step by step using gentle, accessible strokes ideal for young illustrators.",
+        "zh": "以簡單溫柔的線條一步步畫出可愛的聖誕樹、禮物與節慶圖案，零基礎也能輕鬆完成一張暖洋洋的節日手繪卡片！"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "r9mryuEKkKc",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "6:20",
+      "minutes": 6,
+      "title": {
+        "en": "The Rainbow Fish read by Ernest Borgnine (Storyline Online)",
+        "zh": "彩虹魚：Ernest Borgnine 溫暖朗讀（Storyline Online）"
+      },
+      "summary": {
+        "en": "Academy Award winner Ernest Borgnine reads Marcus Pfister's classic picture book about sharing shimmering scales and finding true friendship.",
+        "zh": "奧斯卡金像獎影帝 Ernest Borgnine 傾情演繹經典繪本《彩虹魚》，在波光粼粼的大海中傳遞學會分享才能收穫真心友誼的動人故事。"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "6c_mqY26G4Q",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "6:43",
+      "minutes": 7,
+      "title": {
+        "en": "Run, Little Zebra! Positive & Optimistic Spirit (Lillian's Story Kingdom)",
+        "zh": "【偽動畫故事】奔跑吧！小斑馬｜積極樂觀的精神（采姐姐的故事王國）"
+      },
+      "summary": {
+        "en": "A touching Cantonese story about a tiny zebra who keeps running with joy despite always coming last, finding happiness in pure passion.",
+        "zh": "腿細身小的斑馬仔雖然跑最後一名，卻在奔跑中找到無比的快樂與勇氣。采姐姐用生動粵語帶孩子體會積極樂觀與堅持初心的美好。"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "v5t-RKm0VFg",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "2:51",
+      "minutes": 3,
+      "title": {
+        "en": "Growth Mindset (3 of 5): The Power of Yet - ClassDojo Big Ideas",
+        "zh": "成長心態（第3集）：未來的力量 The Power of Yet（ClassDojo）"
+      },
+      "summary": {
+        "en": "Mojo learns that when something feels impossible, adding the magic word \"yet\" transforms frustration into an opportunity to learn and grow.",
+        "zh": "小怪獸 Mojo 遇到困難想要放棄時，發現只要加上神奇字眼「還未」，挫折就能變成大腦成長的契機，培養堅韌勇敢的成長心態！"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "3Mmxe_8H47g",
+      "pillar": "character",
+      "channelId": "little-mindful",
+      "lang": "yue",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "5-Minute Gratitude Christmas Tree Mindfulness for Kids (Little Mindful)",
+        "zh": "【兒童靜觀】小朋友唔識講多謝點算？5分鐘感恩聖誕樹練習（小小靜觀）"
+      },
+      "summary": {
+        "en": "Little Mindful guides children through a gentle 5-minute gratitude exercise in Cantonese, imagining hanging stars of thanks on a Christmas tree to nurture thankfulness and appreciation.",
+        "zh": "小小媽媽用溫柔親切的廣東話帶領孩子進行感恩練習，想像在美麗的聖誕樹上掛上對身邊人事的感恩之星，培養懂得知足常樂、主動道謝的好品格。"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "02E1468SdHg",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "17:29",
+      "minutes": 17,
+      "title": {
+        "en": "A Cosmic Kids Yoga Adventure! Minecraft Videos for Kids",
+        "zh": "宇宙兒童瑜伽大冒險：麥塊 Minecraft 主題瑜伽"
+      },
+      "summary": {
+        "en": "Jaime takes children on a dynamic Minecraft-inspired yoga quest, moving, mining, and stretching while practicing mindfulness and focus.",
+        "zh": "跟著 Jaime 走進小朋友最愛的麥塊方塊世界！在採礦、建屋的趣味冒險中伸展筋骨、練習專注與平衡，動感十足又舒暢身心。"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "3vRVk8LHBPM",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "25 Festive Christmas Yoga Poses for Kids: Fun Movement & Breathing",
+        "zh": "25個聖誕瑜伽動作：5分鐘練習專注與深呼吸（沛沛老師兒童瑜伽）"
+      },
+      "summary": {
+        "en": "A cheerful 5-minute Christmas yoga routine guiding kids through animal and holiday poses to awaken energy, focus attention, and breathe deeply.",
+        "zh": "沛沛老師精選25個聖誕與動物瑜伽體式，5分鐘帶領孩子在趣味倒數中動動筋骨、調勻呼吸，放鬆身心又元氣滿滿！"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "Mc6VA7Q1vXQ",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:24",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Pirate Riddle? - Alex Gendler (TED-Ed)",
+        "zh": "你能解開海盜分金謎題嗎？- Alex Gendler（TED-Ed）"
+      },
+      "summary": {
+        "en": "Test your game theory and backward induction skills with this clever pirate treasure logic puzzle from TED-Ed.",
+        "zh": "五位聰明海盜要如何公平分金幣？跟著 TED-Ed 經典邏輯謎題，鍛鍊逆向思維、博弈推論與策略分析能力！"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "J4EUe-sVkac",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "9:22",
+      "minutes": 9,
+      "title": {
+        "en": "How to Fold Chiikawa Hachiware: Cute Origami Character Tutorial (Jessie DIY)",
+        "zh": "「Chiikawa」Hachiware 小八貓可愛角色摺紙教學（Jessie 摺紙 DIY）"
+      },
+      "summary": {
+        "en": "Follow step-by-step folds to create Hachiware from the beloved anime Chiikawa, building fine motor coordination and spatial thinking skills.",
+        "zh": "一步一步跟著摺出日本超人氣動漫《吉伊卡哇》中的貼心主角小八貓（ハチワレ），鍛鍊雙手精細動作與空間立體思維，手作專屬小萌物！"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "UqVYdA5mvTY",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "3:45",
+      "minutes": 4,
+      "title": {
+        "en": "Romans 8:37 - More Than Conquerors (Hand Motions) - Seeds Kids Worship",
+        "zh": "羅馬書 8:37 得勝有餘（敬拜律動）- Seeds Kids Worship"
+      },
+      "summary": {
+        "en": "An uplifting scripture song and energetic hand motion video based on Romans 8:37, celebrating God's boundless love and victory through Christ.",
+        "zh": "以羅馬書8:37為靈感創作的輕快聖經詩歌與活力手勢律動，帶領孩子在歡唱中感受上帝永不止息的愛與得勝力量。"
+      },
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "s_UQn2uVojg",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:42",
+      "minutes": 4,
+      "title": {
+        "en": "My Eyes Have Seen You (基恩敬拜 AGWMM)",
+        "zh": "親眼看見祢（基恩敬拜 AGWMM）"
+      },
+      "summary": {
+        "en": "A gentle and uplifting Cantonese worship song from Amazing Grace Worship Music Ministry, inspiring faith, thankfulness, and wonder.",
+        "zh": "基恩敬拜原創粵語兒童敬拜詩歌，旋律溫柔動人，引導孩子以純真信心數算上帝恩典，體驗親眼看見祢的平安與喜樂。"
+      },
+      "addedDate": "2026-12-27"
     }
   ]
 }
