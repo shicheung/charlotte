@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "pillars": [
     {
@@ -544,6 +544,39 @@
       "description": {
         "en": "Official animated picture books and storytelling programmes from Hong Kong Public Libraries.",
         "zh": "香港公共圖書館官方頻道，精選得獎兒童繪本動畫與粵語故事演繹。"
+      }
+    },
+    {
+      "id": "storybear",
+      "name": "Storybear 故事熊",
+      "lang": "yue",
+      "pillar": "stories",
+      "url": "https://www.youtube.com/@storybearbear",
+      "description": {
+        "en": "Warm and expressive Cantonese picture-book read-alouds nurturing children's imagination, character, and empathy.",
+        "zh": "溫柔細膩的廣東話繪本故事，用療癒溫暖的聲音陪伴孩子成長，啟發想像力與同理心。"
+      }
+    },
+    {
+      "id": "numeracy-lab",
+      "name": "數感實驗室 Numeracy Lab",
+      "lang": "cmn",
+      "pillar": "thinking",
+      "url": "https://www.youtube.com/@NumeracyLab",
+      "description": {
+        "en": "Playful and practical mathematics experiments connecting everyday life puzzles to deep logical thinking.",
+        "zh": "台大副教授領銜的趣味數學教育團隊，帶孩子從生活謎題中動手玩數學，啟發邏輯思維。"
+      }
+    },
+    {
+      "id": "hillsong-kids",
+      "name": "Hillsong Kids",
+      "lang": "en",
+      "pillar": "hymns",
+      "url": "https://www.youtube.com/@hillsongkids",
+      "description": {
+        "en": "Uplifting, high-energy Christian worship songs and lyric videos created specially for children and families.",
+        "zh": "專為兒童與家庭設計的活力基督教敬拜詩歌，透過歡快旋律傳遞信心、愛與盼望。"
       }
     }
   ],
@@ -4236,6 +4269,244 @@
         "zh": "祈禱仔敬拜隊以清脆純淨的廣東話歌聲唱出主的話語與指引，求主用真光照亮前路，在日常生活中常記主恩、專心仰望。"
       },
       "addedDate": "2026-12-28"
+    },
+    {
+      "id": "YbAWny7FV3w",
+      "pillar": "science",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "5:08",
+      "minutes": 5,
+      "title": {
+        "en": "Weather vs. Climate: Crash Course Kids #28.1",
+        "zh": "天氣與氣候有何不同？兒童速成科學課（Crash Course Kids）"
+      },
+      "summary": {
+        "en": "Explore the crucial differences between day-to-day weather and long-term climate patterns in this engaging science lesson designed for kids.",
+        "zh": "透過活潑生動的動畫講解，輕鬆弄懂「天氣」與「氣候」的分別，認識大氣現象與氣候帶如何影響地球環境。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "Ymtd3N0C11M",
+      "pillar": "science",
+      "channelId": "lis-science",
+      "lang": "cmn",
+      "duration": "6:36",
+      "minutes": 7,
+      "title": {
+        "en": "Archimedes and the Crown Secret: Buoyancy & Density (Part 2)",
+        "zh": "【浮力與密度】阿基米德與王冠的秘密（LIS 情境科學教材 Part 2）"
+      },
+      "summary": {
+        "en": "Join Archimedes as he solves the golden crown puzzle, discovering the fundamental principles of buoyancy and density through fun historical storytelling.",
+        "zh": "跟著阿基米德重回歷史現場，看他如何在浴缸中靈光一閃，破解純金王冠的謎題，深入淺出理解浮力與密度的科學原理！"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "8JbtJbAW5To",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "7:45",
+      "minutes": 8,
+      "title": {
+        "en": "How to Draw Flurry the Winter Bunny Making a Snow Angel",
+        "zh": "如何畫一隻在雪地做雪天使的小雪兔（Art for Kids Hub 繪畫教學）"
+      },
+      "summary": {
+        "en": "Follow along step-by-step with Rob and his daughter as they draw an adorable winter bunny making a snow angel, perfect for budding artists.",
+        "zh": "跟著親切的藝術老師一步步畫出在雪地上展開雙手做雪天使的可愛毛茸小雪兔，充滿冬日童趣與創意色彩！"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "o8tcc0Ms-sI",
+      "pillar": "arts",
+      "channelId": "listen-stories-music",
+      "lang": "cmn",
+      "duration": "2:30",
+      "minutes": 3,
+      "title": {
+        "en": "Brahms: The Story of a Great Romantic Composer",
+        "zh": "【動畫故事】大音樂家的小故事：浪漫主義音樂大師布拉姆斯"
+      },
+      "summary": {
+        "en": "Discover the life and musical journey of Johannes Brahms, one of the three famous German \"B\" composers, through charming animated storytelling.",
+        "zh": "精緻溫馨的童趣動畫，帶孩子認識德奧古典浪漫主義音樂三傑之一的布拉姆斯，聆聽他對音樂的執著與悠揚動人的旋律傳奇！"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "9m1Ui-3Nt_4",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "8:45",
+      "minutes": 9,
+      "title": {
+        "en": "\"The Rooster Who Would Not Be Quiet!\" Read by Anna Sawai",
+        "zh": "《不肯安靜的公雞！》艾美獎視后澤井杏奈深情朗讀（Storyline Online）"
+      },
+      "summary": {
+        "en": "Emmy-winning actor Anna Sawai reads Carmen Agra Deedy's uplifting tale of a cheerful rooster whose songs inspire a town to find their voices.",
+        "zh": "由知名演員澤井杏奈朗讀 Carmen Agra Deedy 的溫暖繪本，講述一隻堅持歌唱的公雞如何用歡樂歌聲鼓舞整座小鎮找回希望與自由的聲音。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "B9TUoo1TdZ4",
+      "pillar": "stories",
+      "channelId": "storybear",
+      "lang": "yue",
+      "duration": "18:20",
+      "minutes": 18,
+      "title": {
+        "en": "Kubbe's Christmas: Warm Cantonese Picture Book Read-Aloud",
+        "zh": "【兒童故事粵語】酷比的耶誕節（北歐溫馨聖誕繪本）"
+      },
+      "summary": {
+        "en": "Follow Kubbe the little log boy as he prepares thoughtful gifts and celebrates a heartwarming Christmas with his grandmother and friends in this gentle Cantonese read-aloud.",
+        "zh": "北歐人氣繪本主角小木頭人酷比最喜歡收集東西了！聖誕節即將來臨，酷比準備了許多特別的禮物要送給奶奶和朋友。溫馨生動的廣東話演繹，陪伴孩子體會分享、感恩與愛的心意。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "RGutiNBuW_M",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "3:40",
+      "minutes": 4,
+      "title": {
+        "en": "Growth Mindset: The Magic of Mistakes (Episode 4)",
+        "zh": "成長型思維：犯錯是學習的魔法（ClassDojo 社交情緒學習第 4 集）"
+      },
+      "summary": {
+        "en": "Mojo and Katie discover that making mistakes helps our brains grow stronger, inspiring kids to stay resilient when tackling challenges.",
+        "zh": "跟著小怪獸 Mojo 與 Katie 一起探索：原來犯錯不是失敗，而是大腦在鍛鍊肌肉、變得更聰明的魔法時刻！啟發孩子勇敢面對挑戰與挫折。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "74jyNZK7NDM",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "4:15",
+      "minutes": 4,
+      "title": {
+        "en": "Mindfulness Body Scan Exercise: Gentle Awareness & Relaxation",
+        "zh": "身體掃描 Body Scan：廣東話靜觀練習（賽馬會「樂天心澄」JC PandA）"
+      },
+      "summary": {
+        "en": "A calming Cantonese guided body scan exercise helping children tune into their physical sensations and develop peaceful self-awareness.",
+        "zh": "賽馬會「樂天心澄」專為學童與青少年設計的廣東話靜觀練習，溫柔引導孩子將注意力帶回呼吸與身體各部位，放鬆身心，培養覺察力與平靜心境。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "KAT5NiWHFIU",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "18:12",
+      "minutes": 18,
+      "title": {
+        "en": "We're Going on a Bear Hunt: A Cosmic Kids Yoga Adventure!",
+        "zh": "《我們要去捉狗熊》兒童瑜伽冒險（Cosmic Kids Yoga）"
+      },
+      "summary": {
+        "en": "Join Jaime on an active, story-based yoga adventure inspired by the classic picture book, building flexibility, courage, and mindfulness.",
+        "zh": "跟著 Jaime 老師把經典繪本《我們要去捉狗熊》化作活力充沛的瑜伽冒險！穿越草地與河流，在歡笑中伸展身體、訓練平衡與勇氣。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "VW_uJ0fdB_g",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "17:34",
+      "minutes": 18,
+      "title": {
+        "en": "Brave Little Bear Goes to School: Kids Yoga for Confidence & Calming",
+        "zh": "小熊莫莫勇敢上學：緩解焦慮與建立自信的兒童瑜伽故事（沛沛老師）"
+      },
+      "summary": {
+        "en": "Teacher Peipei weaves gentle yoga poses into a sweet story about Momo the bear finding courage at school, helping kids ease anxiety and release tension.",
+        "zh": "沛沛老師將溫和的伸展動作融入小熊莫莫勇敢上學的故事中，引導孩子覺察呼吸、放鬆肌肉，溫柔化解開學焦慮，建立滿滿的安全感與自信心。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "urOkfsIRFlw",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "4:58",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Cursed Dice Riddle? - Dan Finkel",
+        "zh": "你能解開受詛咒的骰子謎題嗎？（TED-Ed 邏輯思維挑戰）"
+      },
+      "summary": {
+        "en": "Test your deductive reasoning and probability logic in this thrilling animated riddle about breaking a wizard's cursed dice game.",
+        "zh": "在魔法師的骰子考驗中，唯有運用概率邏輯與嚴謹的推理才能破解詛咒！跟隨趣味動畫一起動腦思考，訓練數學直覺與邏輯推導能力。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "TjuRPfexAaI",
+      "pillar": "thinking",
+      "channelId": "numeracy-lab",
+      "lang": "cmn",
+      "duration": "8:31",
+      "minutes": 9,
+      "title": {
+        "en": "How Mathematicians Fairly Cut a Square Cake: Equal Perimeter Geometry Puzzle",
+        "zh": "正方形蛋糕切法大對決！數學家都這樣切？等周長切法【數學實驗課】"
+      },
+      "summary": {
+        "en": "How can you fairly divide a square cake among friends? Numeracy Lab demonstrates the elegant equal-perimeter geometry method, uncovering the mathematical thinking and problem-solving behind sharing food.",
+        "zh": "如何把一個正方形蛋糕完美、公平地平分給好幾個人？數感實驗室帶領小朋友透過有趣的幾何與等周長切法，發現日常生活中切蛋糕背後的數學思考與幾何智慧！"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "NbmIT5u1h8U",
+      "pillar": "hymns",
+      "channelId": "hillsong-kids",
+      "lang": "en",
+      "duration": "3:12",
+      "minutes": 3,
+      "title": {
+        "en": "Excited: Kids Praise & Worship Song (Official Lyric Video)",
+        "zh": "《興奮讚美！》兒童敬拜讚美詩歌（Hillsong Kids 官方歌詞版）"
+      },
+      "summary": {
+        "en": "A high-energy, joyful praise song from Hillsong Kids celebrating faith, hope, and love with catchy rhythms and inspiring lyrics.",
+        "zh": "來自 Hillsong Kids 的歡欣節奏讚美詩歌，帶著滿滿活力與對生命的感謝，讓孩子在輕快明朗的歌聲中唱出喜樂與信靠。"
+      },
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "Uouyp0Wk7cc",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:06",
+      "minutes": 3,
+      "title": {
+        "en": "All Creation Sings Praise to You: Cantonese Christian Worship Song",
+        "zh": "《萬物高歌讚美祢》粵語兒童詩歌 MV（基恩敬拜 AGWMM）"
+      },
+      "summary": {
+        "en": "An uplifting Cantonese children's worship song celebrating God's beautiful creation and unfailing love through joyful melodies.",
+        "zh": "基恩敬拜溫馨甜美的粵語兒童詩歌，以大自然的奇妙萬物歌頌天父的創造與慈愛，旋律朗朗上口，充滿感恩與平安。"
+      },
+      "addedDate": "2026-12-29"
     }
   ]
 }
