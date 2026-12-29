@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "pillars": [
     {
@@ -4507,6 +4507,244 @@
         "zh": "基恩敬拜溫馨甜美的粵語兒童詩歌，以大自然的奇妙萬物歌頌天父的創造與慈愛，旋律朗朗上口，充滿感恩與平安。"
       },
       "addedDate": "2026-12-29"
+    },
+    {
+      "id": "TuY1NhrKIeM",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "8:04",
+      "minutes": 8,
+      "title": {
+        "en": "The Building Blocks of Earth: Rocks",
+        "zh": "地球的基石：岩石的奇妙世界"
+      },
+      "summary": {
+        "en": "Join Jessi and Squeaks on an adventure to discover igneous, sedimentary, and metamorphic rocks and how our planet shapes them.",
+        "zh": "跟隨 Jessi 與小機器鼠 Squeaks 一起探索火成岩、沉積岩與變質岩，揭開地球塑造岩石的奇妙秘密。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "EjW9epMz-q8",
+      "pillar": "science",
+      "channelId": "lis-science",
+      "lang": "cmn",
+      "duration": "11:32",
+      "minutes": 12,
+      "title": {
+        "en": "The Mystery of Light and Shadow: Observing Sun Shadows",
+        "zh": "《新科學探險隊》光與影的時間之謎：竿影觀測"
+      },
+      "summary": {
+        "en": "Explore how sunlight creates shifting shadows across the day and discover how ancient astronomers used sundials to track time.",
+        "zh": "透過有趣的立竿見影實驗，探索太陽在天空中的運行軌跡與影子長短方位的變化，解開古代日晷計時的秘密。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "Azx3EZntI_4",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "9:30",
+      "minutes": 10,
+      "title": {
+        "en": "How To Draw Cute Snow-people Hugging",
+        "zh": "如何畫相擁的可愛小雪人"
+      },
+      "summary": {
+        "en": "Follow Rob and his family in this festive step-by-step drawing lesson to create two adorable snow-people sharing a warm hug.",
+        "zh": "跟隨 Rob 老師一步步畫出兩隻緊緊相擁的可愛小雪人，練習生動的線條與溫暖可愛的冬日色彩。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "ZvGSloq6Hco",
+      "pillar": "arts",
+      "channelId": "cat-planet",
+      "lang": "cmn",
+      "duration": "5:20",
+      "minutes": 5,
+      "title": {
+        "en": "Draw Triangle Foods: Easy Food Art for Kids",
+        "zh": "動手畫三角形食物：簡單學畫美味點心"
+      },
+      "summary": {
+        "en": "Learn how simple triangular shapes turn into tasty treats like watermelon, pizza, and cake with bright, cheerful illustrations.",
+        "zh": "用簡單的三角形輪廓畫出美味的西瓜、披薩與草莓蛋糕，啟發孩子用幾何圖形觀察並繪畫生活中的可愛美食。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "iN63vWT2ZRI",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "8:45",
+      "minutes": 9,
+      "title": {
+        "en": "'Henry and the Buccaneer Bunnies' read by Jessica Chastain",
+        "zh": "金獎影后潔西卡雀絲坦朗讀《亨利與海盜兔》"
+      },
+      "summary": {
+        "en": "Jessica Chastain reads the humorous tale of Henry, a book-loving bunny on a pirate ship who proves that reading can save the day.",
+        "zh": "奧斯卡影后潔西卡雀絲坦生動朗讀趣味繪本，講述在一群粗魯海盜兔中，愛讀書的小兔子亨利如何用書本知識化解海難危機。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "DtfHlE30Rds",
+      "pillar": "stories",
+      "channelId": "storybear",
+      "lang": "yue",
+      "duration": "4:39",
+      "minutes": 5,
+      "title": {
+        "en": "The Little Creature in the Cave: Cantonese Bedtime Story",
+        "zh": "【山洞裏的小不點】粵語睡前繪本故事"
+      },
+      "summary": {
+        "en": "A heartwarming bedtime tale told in soothing Cantonese about friendship, overcoming fear of the dark, and discovering inner warmth.",
+        "zh": "溫柔親切的廣東話繪本故事，講述住在山洞裡的小不點如何打開心窗結交好友，學會勇敢面對未知與克服恐懼。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "1WmMk0yrPNQ",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "3:57",
+      "minutes": 4,
+      "title": {
+        "en": "Mojo Learns Perseverance: Social Emotional Learning for Kids",
+        "zh": "Mojo 學會堅持不懈：克服挑戰的恆毅力"
+      },
+      "summary": {
+        "en": "Join Mojo and Katie as they discover that making mistakes is part of learning, and practicing grit helps build a stronger brain.",
+        "zh": "跟隨可愛的 Mojo 與 Katie 明白犯錯是學習必經的歷程，只要不輕言放棄、持續努力，大腦就會變得越來越聰明。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "DNdIBC135HM",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "yue",
+      "duration": "3:25",
+      "minutes": 3,
+      "title": {
+        "en": "Mindful Walking Practice: Everyday 8:30 (RTHK)",
+        "zh": "靜心步行練習（香港電台日常8點半 × 賽馬會「樂天心澄」）"
+      },
+      "summary": {
+        "en": "Learn how to slow down each step, feel the contact between feet and ground, and practice calm mindfulness in daily Hong Kong life.",
+        "zh": "透過簡單放鬆的慢步練習，引導小朋友覺察每一步腳底與地面的接觸，感受當下的平靜，培養專注與覺察力。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "mICP4UPQ4ZU",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "10:14",
+      "minutes": 10,
+      "title": {
+        "en": "Seated Yoga for Kids: Jaime's Beach Adventure",
+        "zh": "兒童座椅瑜伽：Jaime 的陽光海灘冒險"
+      },
+      "summary": {
+        "en": "Hop on a chair or cross-legged mat for an accessible beach yoga flow with Jaime, stretching shoulders and practicing deep breathing.",
+        "zh": "坐在椅子或地墊上跟隨 Jaime 展開海灘瑜伽之旅，放鬆緊繃的肩頸與背部，透過深呼吸感受身心的舒展與寧靜。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "AWhHbnNdvFY",
+      "pillar": "wellness",
+      "channelId": "kala-ee",
+      "lang": "yue",
+      "duration": "15:20",
+      "minutes": 15,
+      "title": {
+        "en": "Indoor Playground & Trampoline Adventure with Kala EE",
+        "zh": "室內遊樂場彈床大冒險：大肌肉活動與身心放鬆（Kala EE）"
+      },
+      "summary": {
+        "en": "Join Kala EE at Hong Kong's largest indoor playhouse to bounce on trampolines, navigate obstacle courses, and practice gross motor coordination through joyful active play.",
+        "zh": "跟隨 Kala EE 來到大型室內遊樂場，在彈床上活力跳躍、攀爬歷險，鍛鍊大肌肉協調與身體平衡感，在歡樂遊戲中釋放充沛精力。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "asbbhyHBSKU",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:38",
+      "minutes": 6,
+      "title": {
+        "en": "Can You Solve the Riddle of Pandora's Box?",
+        "zh": "你能解開潘朵拉盒子的邏輯謎題嗎？"
+      },
+      "summary": {
+        "en": "Test your deductive reasoning and logical problem-solving skills to unlock the ancient mythical box before time runs out.",
+        "zh": "運用演繹推理與邏輯假設，分析層層線索與限制條件，挑戰這座古老神秘的潘朵拉機關盒子謎題。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "d9XCfMNnd1U",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "9:20",
+      "minutes": 9,
+      "title": {
+        "en": "Demon Slayer Zenitsu Anime Origami Tutorial",
+        "zh": "《鬼滅之刃》我妻善逸動漫角色摺紙教學（Jessie 摺紙 DIY）"
+      },
+      "summary": {
+        "en": "Follow along with step-by-step paper folding instructions to craft the beloved Demon Slayer character Zenitsu Agatsuma, developing precision and spatial reasoning.",
+        "zh": "跟隨詳細的逐步摺紙示範，親手摺出超人氣動漫《鬼滅之刃》角色我妻善逸，鍛鍊手指靈活度與三維空間思維能力。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "gd2IVPxtiAs",
+      "pillar": "hymns",
+      "channelId": "hillsong-kids",
+      "lang": "en",
+      "duration": "3:38",
+      "minutes": 4,
+      "title": {
+        "en": "God Is Great - Hillsong Kids Lyric Video",
+        "zh": "神真偉大 (God Is Great) - Hillsong Kids 兒童敬拜詩歌"
+      },
+      "summary": {
+        "en": "An uplifting, energetic praise and worship song celebrating God's boundless love and majesty with clear sing-along lyrics.",
+        "zh": "節奏歡快躍動的兒童敬拜讚美詩歌，透過清晰的歌詞字幕帶領孩子歡唱，頌讚上帝奇妙而偉大的慈愛。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "fH7tukNmHf8",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "4:10",
+      "minutes": 4,
+      "title": {
+        "en": "God's Magnificent Love (Praying Kids Version)",
+        "zh": "神大愛（祈禱仔敬拜系列）"
+      },
+      "summary": {
+        "en": "A sweet and comforting Cantonese Christian hymn sung by children, praising Heavenly Father's tender guidance and constant care.",
+        "zh": "基恩敬拜祈禱仔親切悅耳的廣東話兒童詩歌，以真摯純潔的歌聲讚美天父長闊高深的奇妙慈愛，帶來溫暖安慰。"
+      },
+      "addedDate": "2026-12-30"
     }
   ]
 }
