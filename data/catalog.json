@@ -578,6 +578,39 @@
         "en": "Uplifting, high-energy Christian worship songs and lyric videos created specially for children and families.",
         "zh": "專為兒童與家庭設計的活力基督教敬拜詩歌，透過歡快旋律傳遞信心、愛與盼望。"
       }
+    },
+    {
+      "id": "mark-rober",
+      "name": "Mark Rober",
+      "lang": "en",
+      "pillar": "science",
+      "url": "https://www.youtube.com/@MarkRober",
+      "description": {
+        "en": "Former NASA engineer turning curiosity into awe-inspiring science and engineering builds.",
+        "zh": "前 NASA 工程師用滿滿創意與實驗精神，打造令人驚嘆的科學與工程發明。"
+      }
+    },
+    {
+      "id": "numberblocks",
+      "name": "Numberblocks",
+      "lang": "en",
+      "pillar": "thinking",
+      "url": "https://www.youtube.com/@Numberblocks",
+      "description": {
+        "en": "BAFTA-winning BBC math adventures exploring times tables, square numbers, and clever patterns.",
+        "zh": "獲獎 BBC 趣味數學動畫，透過乘法表、平方數與規律探索培養數感。"
+      }
+    },
+    {
+      "id": "alphablocks",
+      "name": "Alphablocks",
+      "lang": "en",
+      "pillar": "stories",
+      "url": "https://www.youtube.com/@officialalphablocks",
+      "description": {
+        "en": "BBC phonics adventures tackling higher-level spelling patterns, magic E, and long vowel teams.",
+        "zh": "BBC 英語拼讀動畫，進階學習魔法 E、長元音與字母組合的發音及拼寫規律。"
+      }
     }
   ],
   "videos": [
@@ -4743,6 +4776,261 @@
       "summary": {
         "en": "A sweet and comforting Cantonese Christian hymn sung by children, praising Heavenly Father's tender guidance and constant care.",
         "zh": "基恩敬拜祈禱仔親切悅耳的廣東話兒童詩歌，以真摯純潔的歌聲讚美天父長闊高深的奇妙慈愛，帶來溫暖安慰。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "hFZFjoX2cGg",
+      "pillar": "science",
+      "channelId": "mark-rober",
+      "lang": "en",
+      "duration": "21:40",
+      "minutes": 22,
+      "title": {
+        "en": "Backyard Squirrel Maze 1.0 – Ninja Warrior Course (Mark Rober)",
+        "zh": "後院松鼠忍者障礙賽 1.0（Mark Rober）"
+      },
+      "summary": {
+        "en": "Former NASA engineer Mark Rober builds a hilarious, clever ninja-warrior obstacle course to test how smart backyard squirrels really are.",
+        "zh": "前 NASA 工程師 Mark Rober 在後院搭建創意十足的「松鼠忍者障礙賽」，透過工程設計與觀察，一起見證小松鼠如何憑智慧破解關卡。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "DTvS9lvRxZ8",
+      "pillar": "science",
+      "channelId": "mark-rober",
+      "lang": "en",
+      "duration": "22:50",
+      "minutes": 23,
+      "title": {
+        "en": "Backyard Squirrel Maze 2.0 – The Walnut Heist (Mark Rober)",
+        "zh": "後院松鼠大冒險 2.0：核桃大作戰（Mark Rober）"
+      },
+      "summary": {
+        "en": "An even bigger engineering sequel with a tiny escape-room maze, mini bridge, and clever mechanisms designed to challenge backyard squirrels.",
+        "zh": "超受歡迎的松鼠工程挑戰續集！加入迷你密室、機關橋樑與各種巧妙裝置，從輕鬆有趣的實驗中體驗機械設計的樂趣。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "8HEfIJlcFbs",
+      "pillar": "science",
+      "channelId": "mark-rober",
+      "lang": "en",
+      "duration": "15:30",
+      "minutes": 16,
+      "title": {
+        "en": "World Record Domino Robot: 100,000 Dominoes in 24 Hours (Mark Rober)",
+        "zh": "破世界紀錄骨牌機械人（Mark Rober）"
+      },
+      "summary": {
+        "en": "Watch a team of engineers design, code, and test a precision robot that places 100,000 dominoes in one day to create a giant mural.",
+        "zh": "看看工程師團隊如何設計、編程並反覆測試精密機械人，在 24 小時內排好十萬塊骨牌拼出巨型畫作，感受工程與團隊合作的力量。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "BYVZh5kqaFg",
+      "pillar": "science",
+      "channelId": "mark-rober",
+      "lang": "en",
+      "duration": "26:10",
+      "minutes": 26,
+      "title": {
+        "en": "Egg Drop From Space (Mark Rober)",
+        "zh": "太空高空護蛋大挑戰（Mark Rober）"
+      },
+      "summary": {
+        "en": "Can you drop a raw egg from the edge of space without breaking it? Follow three years of real aerospace engineering, rockets, and problem-solving.",
+        "zh": "從太空邊緣把一顆生雞蛋丟回地球而不打破，有可能嗎？跟著 Mark Rober 歷時三年的航太工程測試，體會從失敗中不斷改良的科學精神。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "Kou7ur5xt_4",
+      "pillar": "science",
+      "channelId": "mark-rober",
+      "lang": "en",
+      "duration": "15:10",
+      "minutes": 15,
+      "title": {
+        "en": "World's Largest Elephant Toothpaste Experiment (Mark Rober)",
+        "zh": "世界最大「大象牙膏」化學實驗（Mark Rober）"
+      },
+      "summary": {
+        "en": "Discover the chemistry of catalysts and rapid oxygen release as Mark Rober and Science Bob create a towering foam eruption in the backyard.",
+        "zh": "Mark Rober 與 Science Bob 聯手挑戰世界紀錄級「大象牙膏」實驗，在壯觀的泡沫噴發中認識催化劑與化學反應原理。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "Sqr-PdVYhY4",
+      "pillar": "science",
+      "channelId": "mark-rober",
+      "lang": "en",
+      "duration": "17:20",
+      "minutes": 17,
+      "title": {
+        "en": "My Puzzle Robot is 200x Faster Than a Human (Mark Rober)",
+        "zh": "比人類快 200 倍的拼圖機械人（Mark Rober）"
+      },
+      "summary": {
+        "en": "See how computer vision, algorithms, and precision robotics team up to solve a 1,000-piece jigsaw puzzle at superhuman speed.",
+        "zh": "探索電腦視覺、演算法與精密機械手臂如何合力運作，以超乎想像的速度完成千片拼圖，啟發孩子對編程與工程的好奇心。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "MT_byjHRC78",
+      "pillar": "thinking",
+      "channelId": "numberblocks",
+      "lang": "en",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Remix the Sixes – Six Times Table (Numberblocks)",
+        "zh": "六的乘法表派對：Remix the Sixes（Numberblocks）"
+      },
+      "summary": {
+        "en": "Master the 6 times table with upbeat music and visual arrays, seeing how groups of six build up from 6 to 60.",
+        "zh": "透過輕快音樂與積木方陣熟記 6 的乘法表，從視覺規律輕鬆掌握 6 到 60 的倍數關係。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "mkyI5Aww1GQ",
+      "pillar": "thinking",
+      "channelId": "numberblocks",
+      "lang": "en",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Sail the Seven Seas – Seven Times Table (Numberblocks)",
+        "zh": "航行七大洋：七的乘法表（Numberblocks）"
+      },
+      "summary": {
+        "en": "Set sail on a musical voyage through the 7 times table, connecting weeks, rainbows, and multiples of seven from 7 to 70.",
+        "zh": "乘風破浪探索 7 的乘法表！把一星期七天與彩虹七色融入動聽旋律，幫助熟練最容易混淆的 7 的倍數。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "kC5C1mx7pto",
+      "pillar": "thinking",
+      "channelId": "numberblocks",
+      "lang": "en",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Super Eights Assemble – Eight Times Table (Numberblocks)",
+        "zh": "超級八號集結：八的乘法表（Numberblocks）"
+      },
+      "summary": {
+        "en": "Join Octoblock and the Super Eights to conquer the 8 times table from 8 to 80 through superhero teamwork and doubling patterns.",
+        "zh": "跟著八爪超人集結「超級八」團隊，利用翻倍規律與有趣劇情，輕鬆征服 8 到 80 的乘法表。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "qbjaIN2xrx4",
+      "pillar": "thinking",
+      "channelId": "numberblocks",
+      "lang": "en",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Nine's Time to Shine – Nine Times Table (Numberblocks)",
+        "zh": "九的閃耀時刻：九的乘法表（Numberblocks）"
+      },
+      "summary": {
+        "en": "Uncover the clever tricks hiding inside the 9 times table from 9 to 90, including the classic ten-minus-one pattern.",
+        "zh": "揭開 9 的乘法表裡藏著的神奇數學規律，透過「加十減一」等巧思，快速掌握 9 到 90 的乘法運算。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "MctMpuLexEE",
+      "pillar": "thinking",
+      "channelId": "numberblocks",
+      "lang": "en",
+      "duration": "10:00",
+      "minutes": 10,
+      "title": {
+        "en": "Square Club and Square Numbers (Numberblocks)",
+        "zh": "平方數俱樂部：認識平方數（Numberblocks）"
+      },
+      "summary": {
+        "en": "Meet the Square Club (4, 9, 16, 25, and beyond) and discover why numbers like 3×3 and 5×5 form perfect geometric squares.",
+        "zh": "歡迎來到平方數俱樂部！認識 4、9、16、25 等平方數，看看相同的數字相乘如何拼出工整的幾何正方形。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "xOE4C0dztxE",
+      "pillar": "stories",
+      "channelId": "alphablocks",
+      "lang": "en",
+      "duration": "3:30",
+      "minutes": 4,
+      "title": {
+        "en": "Magic E – Silent E Spelling Rules (Alphablocks)",
+        "zh": "魔法 E 的秘密：靜音 E 拼讀規則（Alphablocks）"
+      },
+      "summary": {
+        "en": "Discover how silent Magic E transforms short vowel words into long vowel words (like cap → cape and kit → kite) in a playful spelling adventure.",
+        "zh": "認識英語拼寫中超實用的「魔法 E」（Silent E）規則，看看字尾加上不發音的 E 如何把短元音變成如 cape、kite 等長元音單字。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "tbg0LiRCAG0",
+      "pillar": "stories",
+      "channelId": "alphablocks",
+      "lang": "en",
+      "duration": "10:00",
+      "minutes": 10,
+      "title": {
+        "en": "Word Magic: Letter Teams EE, IGH, OA, OO, AR (Alphablocks)",
+        "zh": "字母組合大魔法：EE、IGH、OA、OO、AR（Alphablocks）"
+      },
+      "summary": {
+        "en": "Explore multi-letter vowel teams and trigraphs like EE, IGH, OA, OO, and AR to decode trickier English words with confidence.",
+        "zh": "進階學習常見英語元音組合與三字母音（如 EE、IGH、OA、OO、AR），提升閱讀與拼寫多音節單字的自信心。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "AihT81UvKxk",
+      "pillar": "stories",
+      "channelId": "alphablocks",
+      "lang": "en",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Home – Long O Spelling Patterns (Alphablocks Level 5)",
+        "zh": "長元音 O 的多種拼寫：Home（Alphablocks 第五級）"
+      },
+      "summary": {
+        "en": "A Level 5 (Blue) spelling episode comparing all the different ways English spells the long O sound—OA, OW, OE, and O_E.",
+        "zh": "第五級（藍級）進階拼讀故事！比較 OA、OW、OE 與 O_E 等多種拼出長元音 O 的英文拼寫方式，讓背單字更有條理。"
+      },
+      "addedDate": "2026-12-30"
+    },
+    {
+      "id": "OzVTFDWEzfQ",
+      "pillar": "stories",
+      "channelId": "alphablocks",
+      "lang": "en",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Blue – Long U & OO Spelling Patterns (Alphablocks Level 5)",
+        "zh": "長元音 U 與 OO 的拼寫變化：Blue（Alphablocks 第五級）"
+      },
+      "summary": {
+        "en": "A Level 5 (Blue) episode showing how UE, EW, OO, and U_E work together to spell the long U/OO sound across everyday English vocabulary.",
+        "zh": "第五級（藍級）進階拼讀單元，透過有趣故事掌握 UE、EW、OO 與 U_E 等常見長元音 U 拼寫組合。"
       },
       "addedDate": "2026-12-30"
     }
