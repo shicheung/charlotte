@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   },
   "pillars": [
     {
@@ -5033,6 +5033,244 @@
         "zh": "第五級（藍級）進階拼讀單元，透過有趣故事掌握 UE、EW、OO 與 U_E 等常見長元音 U 拼寫組合。"
       },
       "addedDate": "2026-12-30"
+    },
+    {
+      "id": "My4RA5I0FKs",
+      "pillar": "science",
+      "channelId": "mark-rober",
+      "lang": "en",
+      "duration": "10:28",
+      "minutes": 10,
+      "title": {
+        "en": "Liquid Sand Hot Tub – Fluidized Air Bed (Mark Rober)",
+        "zh": "液態沙子浴缸：流體化床科學實驗（Mark Rober）"
+      },
+      "summary": {
+        "en": "Watch former NASA engineer Mark Rober turn a tub of solid sand into a bubbling liquid using pressurized air, explaining the cool physics behind fluidized beds.",
+        "zh": "前 NASA 工程師 Mark Rober 利用加壓空氣讓一整缸普通沙子瞬間像水一樣流動，帶孩子認識神奇的「流體化床」物理原理。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "g6RrtuN8u2o",
+      "pillar": "science",
+      "channelId": "lis-science",
+      "lang": "cmn",
+      "duration": "11:48",
+      "minutes": 12,
+      "title": {
+        "en": "Simple Machines: Lever Tools Adventure (LIS Science)",
+        "zh": "新科學探險隊：簡單機械與槓桿工具（LIS 情境科學教材）"
+      },
+      "summary": {
+        "en": "Join the science adventure team to discover how everyday levers work, testing fulcrums and effort arms through engaging stories and experiments.",
+        "zh": "跟著新科學探險隊展開解謎冒險，透過生動劇情與實作實驗，探索支點、施力臂與生活中各種省力槓桿工具的奧秘。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "P3yDJPoldAQ",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "8:30",
+      "minutes": 9,
+      "title": {
+        "en": "How To Draw A Cute And Cozy Winter Seal (Art for Kids Hub)",
+        "zh": "如何畫可愛冬日小海豹（Art for Kids Hub）"
+      },
+      "summary": {
+        "en": "Follow along step by step to draw an adorable bundled-up winter seal with warm accessories, perfect for cozy creative drawing time.",
+        "zh": "一步步跟著畫出戴著冬日保暖配飾的萌趣小海豹，線條清晰容易上手，讓孩子盡情享受溫馨的繪畫時光。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "3NBcmzs_50U",
+      "pillar": "arts",
+      "channelId": "cat-planet",
+      "lang": "cmn",
+      "duration": "5:15",
+      "minutes": 5,
+      "title": {
+        "en": "5-Minute Simple Watercolor Floral Wreath (Cat Planet Daily)",
+        "zh": "5 分鐘畫完超簡單水彩花圈（住在貓星球內的日常生活）"
+      },
+      "summary": {
+        "en": "A gentle, beginner-friendly watercolor lesson showing how a few simple brushstrokes create a lovely leafy wreath for greeting cards or journals.",
+        "zh": "輕鬆易學的水彩入門示範，只需簡單筆觸就能在五分鐘內畫出優雅清新的葉片花圈，用來裝飾賀卡或筆記本超適合。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "8yGt87KX5_0",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "7:30",
+      "minutes": 8,
+      "title": {
+        "en": "That Cat Can't Stay – Read by Haley Lu Richardson (Storyline Online)",
+        "zh": "繪本故事：那隻貓不能留下（Storyline Online）"
+      },
+      "summary": {
+        "en": "A heartwarming read-aloud about a dad who insists no stray cats can stay—until kindness and furry companions melt his heart and bring the family closer.",
+        "zh": "溫馨幽默的英文繪本朗讀！原本堅決不准養貓的爸爸，如何被一隻隻可愛的流浪貓融化心房，讓一家人充滿歡笑與愛。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "kOooVy5A8YY",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "11:20",
+      "minutes": 11,
+      "title": {
+        "en": "You Are Special – Cantonese Read-Aloud (Lillian's Story Kingdom)",
+        "zh": "粵語聲演繪本：《你很特別》（采姐姐的故事王國）"
+      },
+      "summary": {
+        "en": "A beloved classic story read expressively in Cantonese about Punchinello learning that true worth comes from being uniquely loved, not from gold stars or grey dots.",
+        "zh": "采姐姐以溫柔生動的廣東話聲演經典繪本《你很特別》，陪伴孩子明白自己的價值不在於別人的貼紙評價，而是獨一無二、深深被愛。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "r6CPzyqCff0",
+      "pillar": "character",
+      "channelId": "classdojo",
+      "lang": "en",
+      "duration": "2:45",
+      "minutes": 3,
+      "title": {
+        "en": "Mindfulness: Mojo Meets the Beast (ClassDojo)",
+        "zh": "靜觀小課堂：Mojo 與情緒小怪獸（ClassDojo）"
+      },
+      "summary": {
+        "en": "Mojo learns that big emotions like anger, fear, and worry are like a wild beast—you can't chase them away, but you can learn to notice and tame them calmly.",
+        "zh": "Mojo 發現憤怒、恐懼和焦慮就像內心的小怪獸，雖然趕不走，但我們可以學會靜靜覺察、與情緒和平共處並溫柔馴服它。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "7wiRWj_ESs8",
+      "pillar": "character",
+      "channelId": "jc-panda",
+      "lang": "cmn",
+      "duration": "4:30",
+      "minutes": 5,
+      "title": {
+        "en": "Mindful Breathing Practice (JC PandA)",
+        "zh": "靜觀呼吸練習（賽馬會「樂天心澄」JC PandA）"
+      },
+      "summary": {
+        "en": "A calming guided mindfulness animation teaching children to rest their attention on each natural breath in and out to settle busy thoughts.",
+        "zh": "溫和清晰的靜觀呼吸動畫指導，引導孩子把專注力帶回此時此刻的一吸一呼，讓思緒沉澱下來，感受內心平靜。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "KNRSNb7doCw",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "14:30",
+      "minutes": 15,
+      "title": {
+        "en": "Sleeping Beauty Yoga Adventure (Cosmic Kids Yoga)",
+        "zh": "睡美人童話兒童瑜伽冒險（Cosmic Kids Yoga）"
+      },
+      "summary": {
+        "en": "Stretch, balance, and move through a fairy-tale Sleeping Beauty adventure with Jaime, blending joyful storytelling with full-body kids' yoga poses.",
+        "zh": "跟著 Jaime 走進《睡美人》童話世界！在生動有趣的故事情節中練習平衡與全身伸展動作，把運動變成好玩的大冒險。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "JFAoSF044Ls",
+      "pillar": "wellness",
+      "channelId": "peipei-yoga",
+      "lang": "cmn",
+      "duration": "12:30",
+      "minutes": 13,
+      "title": {
+        "en": "Little Chameleon Kaka: Confidence Kids Yoga Story (PeiPei Kids Yoga)",
+        "zh": "小變色龍卡卡不見了：自信與勇氣兒童瑜伽故事（沛沛老師兒童瑜伽）"
+      },
+      "summary": {
+        "en": "A playful Chinese story-yoga session about a little chameleon learning to be brave and proud of who they are while practicing gentle stretches.",
+        "zh": "結合故事與伸展的親子兒童瑜伽！透過尋找小變色龍卡卡的旅程，一面舒展身體，一面鼓勵孩子建立自信、勇敢做自己。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "aa2Fmr7sKIA",
+      "pillar": "thinking",
+      "channelId": "ted-ed",
+      "lang": "en",
+      "duration": "5:10",
+      "minutes": 5,
+      "title": {
+        "en": "Can You Solve the Basketball Riddle? (TED-Ed)",
+        "zh": "你能解開籃球機率謎題嗎？（TED-Ed）"
+      },
+      "summary": {
+        "en": "An engaging logic and probability brainteaser challenging young thinkers to figure out how to organize basketball shots for the best chance of winning.",
+        "zh": "趣味十足的邏輯與機率腦力挑戰！動動腦筋想想該如何安排投籃順序與策略，才能找出勝算最高的聰明解法。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "8xL6Hb260Yk",
+      "pillar": "thinking",
+      "channelId": "jessie-diy",
+      "lang": "cmn",
+      "duration": "5:30",
+      "minutes": 6,
+      "title": {
+        "en": "Alphabet Origami: Letter S Tutorial (Jessie Origami DIY)",
+        "zh": "字母摺紙教學：英文字母 S（Jessie 摺紙 DIY）"
+      },
+      "summary": {
+        "en": "Practice spatial thinking and neat paper-folding skills by turning a single sheet of paper into a crisp origami letter S.",
+        "zh": "透過清楚的摺紙步驟把一張色紙摺成工整的英文字母 S，鍛鍊雙手靈活度與空間幾何概念，還能用來拼寫名字做裝飾。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "eLU1XV9GWOc",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "3:23",
+      "minutes": 3,
+      "title": {
+        "en": "Hebrews 10:23 – He Is Faithful (Seeds Family Worship)",
+        "zh": "希伯來書 10:23：信實的主（Seeds Family Worship）"
+      },
+      "summary": {
+        "en": "A joyful, upbeat scripture worship song with hand motions celebrating God's faithfulness and encouraging kids to hold fast to hope.",
+        "zh": "輕快充滿活力的英文經文敬拜詩歌，配合手勢動作一起唱誦希伯來書 10:23，讓孩子在歌聲中記住上帝永遠信實的應許。"
+      },
+      "addedDate": "2026-12-31"
+    },
+    {
+      "id": "VVZjlkuSVEc",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "4:20",
+      "minutes": 4,
+      "title": {
+        "en": "Like A Child With A Pure Heart (Amazing Grace Worship AGWMM)",
+        "zh": "《清心像小孩》（基恩敬拜 AGWMM）"
+      },
+      "summary": {
+        "en": "A tender Cantonese worship song from Amazing Grace Worship Music Ministry celebrating childlike trust, pure joy, and God's gentle presence beside us.",
+        "zh": "基恩敬拜溫柔動人的粵語敬拜詩歌，唱出如小孩般純真信靠的心境，即使遇到風雨也知道天父一直在身旁守護。"
+      },
+      "addedDate": "2026-12-31"
     }
   ]
 }
