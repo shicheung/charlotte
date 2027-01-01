@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   "pillars": [
     {
@@ -610,6 +610,17 @@
       "description": {
         "en": "BBC phonics adventures tackling higher-level spelling patterns, magic E, and long vowel teams.",
         "zh": "BBC 英語拼讀動畫，進階學習魔法 E、長元音與字母組合的發音及拼寫規律。"
+      }
+    },
+    {
+      "id": "icare-studio",
+      "name": "iCare 共融創作室",
+      "lang": "yue",
+      "pillar": "thinking",
+      "url": "https://www.youtube.com/results?search_query=iCare+共融創作室+童樂編程",
+      "description": {
+        "en": "Cantonese children's coding and logic-thinking lessons by iCare Inclusive Creative Studio.",
+        "zh": "iCare 共融創作室的粵語兒童編程及邏輯思維課程。"
       }
     }
   ],
@@ -5271,6 +5282,244 @@
         "zh": "基恩敬拜溫柔動人的粵語敬拜詩歌，唱出如小孩般純真信靠的心境，即使遇到風雨也知道天父一直在身旁守護。"
       },
       "addedDate": "2026-12-31"
+    },
+    {
+      "id": "DPZzrlFCD_I",
+      "pillar": "science",
+      "channelId": "mark-rober",
+      "lang": "en",
+      "duration": "18:00",
+      "minutes": 18,
+      "title": {
+        "en": "World's Largest Jello Pool – Can You Swim in Jello?",
+        "zh": "全球最大果凍池——可以在果凍裡游泳嗎？"
+      },
+      "summary": {
+        "en": "Mark Rober and his team fill a pool with jello and test the science of wobbly, gooey materials.",
+        "zh": "Mark Rober 團隊造了一個超大果凍池，一起探索果凍的彈性與物理原理。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "l32Ujttn-v4",
+      "pillar": "science",
+      "channelId": "hk-science-museum",
+      "lang": "yue",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "Refraction of Light (HK Science Museum)",
+        "zh": "光的折射（香港科學館）"
+      },
+      "summary": {
+        "en": "A clear museum demo showing how light bends when it passes between air, water and glass.",
+        "zh": "香港科學館用簡單實驗示範光線穿過空氣、水和玻璃時如何彎折。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "iuL_cP_Lico",
+      "pillar": "arts",
+      "channelId": "art-for-kids-hub",
+      "lang": "en",
+      "duration": "11:00",
+      "minutes": 11,
+      "title": {
+        "en": "How to Draw a Cute Winter Deer",
+        "zh": "畫一隻可愛的冬日小鹿"
+      },
+      "summary": {
+        "en": "Follow along step by step to draw and colour an adorable winter deer.",
+        "zh": "跟著一步一步畫出並塗上顏色，完成一隻可愛的冬日小鹿。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "BpYyCaB5gX8",
+      "pillar": "arts",
+      "channelId": "lele-tv",
+      "lang": "cmn",
+      "duration": "10:00",
+      "minutes": 10,
+      "title": {
+        "en": "Let's Draw a Cow! Fun Facts About Cows",
+        "zh": "一起來畫牛牛！認識水牛、美洲野牛、乳牛"
+      },
+      "summary": {
+        "en": "Draw cows while learning about water buffalo, bison and dairy cows.",
+        "zh": "邊畫畫邊認識水牛、美洲野牛和乳牛的小知識。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "zKdk84PM-zY",
+      "pillar": "stories",
+      "channelId": "alphablocks",
+      "lang": "en",
+      "duration": "28:00",
+      "minutes": 28,
+      "title": {
+        "en": "Alphablocks: Silent E (Magic E Phonics)",
+        "zh": "Alphablocks：魔法 E（Silent E 拼音）"
+      },
+      "summary": {
+        "en": "Learn how a silent magic E changes short vowels into long vowels in fun Alphablocks adventures.",
+        "zh": "跟著字母積木學習魔法 E 如何把短元音變成長元音，輕鬆掌握英文拼讀。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "lbmu8Hjko5s",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "9:00",
+      "minutes": 9,
+      "title": {
+        "en": "The Happy Bunny: What Is Happiness?",
+        "zh": "幸福小兔：幸福是什麼？"
+      },
+      "summary": {
+        "en": "A gentle Cantonese story about family and what true happiness means.",
+        "zh": "采姐姐用粵語說的溫馨故事，思考家庭和幸福的真正意義。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "0H2HDdLiuWA",
+      "pillar": "character",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "9:00",
+      "minutes": 9,
+      "title": {
+        "en": "Have You Heard? Checking the Facts",
+        "zh": "你聽說了嗎？求證事實，減少誤會"
+      },
+      "summary": {
+        "en": "A story about checking facts before believing or repeating rumours.",
+        "zh": "透過故事學習在相信和轉述消息之前先求證，減少誤會。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "CEk9KvPXKEQ",
+      "pillar": "character",
+      "channelId": "gonoodle",
+      "lang": "en",
+      "duration": "3:00",
+      "minutes": 3,
+      "title": {
+        "en": "How to Be Kind to Yourself – Guided Meditation for Kids",
+        "zh": "學會善待自己：兒童引導冥想"
+      },
+      "summary": {
+        "en": "A short loving-kindness practice for being a good friend to yourself, even after mistakes.",
+        "zh": "簡短的慈愛練習，學習即使犯錯也要像好朋友一樣善待自己。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "jp7B7CEqRYk",
+      "pillar": "wellness",
+      "channelId": "gonoodle",
+      "lang": "en",
+      "duration": "4:00",
+      "minutes": 4,
+      "title": {
+        "en": "Let's Unwind – Calming Meditation for Kids",
+        "zh": "放鬆一下：兒童冥想"
+      },
+      "summary": {
+        "en": "A short guided breathing exercise to unwind body and mind.",
+        "zh": "簡短的呼吸引導練習，讓身心慢慢放鬆下來。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "gqxwBRJ-CLQ",
+      "pillar": "wellness",
+      "channelId": "jc-panda",
+      "lang": "cmn",
+      "duration": "10:00",
+      "minutes": 10,
+      "title": {
+        "en": "Psychology of Mindfulness",
+        "zh": "靜觀心理學"
+      },
+      "summary": {
+        "en": "An easy introduction to mindfulness and how it helps us feel calm and focused.",
+        "zh": "輕鬆認識靜觀是什麼，以及它如何幫助我們平靜和專注。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "mU_EDUgkCZ4",
+      "pillar": "thinking",
+      "channelId": "numberblocks",
+      "lang": "en",
+      "duration": "27:00",
+      "minutes": 27,
+      "title": {
+        "en": "Numberblocks: We Need Another Hero (Times Tables)",
+        "zh": "Numberblocks：我們需要另一位英雄（乘數表）"
+      },
+      "summary": {
+        "en": "A full Numberblocks episode exploring times tables and patterns.",
+        "zh": "完整一集 Numberblocks，在故事中探索乘數表和數字規律。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "QJ5BUxWYlNY",
+      "pillar": "thinking",
+      "channelId": "icare-studio",
+      "lang": "yue",
+      "duration": "10:00",
+      "minutes": 10,
+      "title": {
+        "en": "Star Wars Logic Game (Coding for Kids)",
+        "zh": "星際大戰：邏輯思維篇（童樂編程）"
+      },
+      "summary": {
+        "en": "A Cantonese coding lesson that builds logical thinking and maths concepts.",
+        "zh": "粵語兒童編程課，訓練邏輯思維和數學概念。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "JuoRStmZg4o",
+      "pillar": "hymns",
+      "channelId": "hillsong-kids",
+      "lang": "en",
+      "duration": "3:00",
+      "minutes": 3,
+      "title": {
+        "en": "Super Strong God – Hillsong Kids",
+        "zh": "超級強大的神（Hillsong Kids）"
+      },
+      "summary": {
+        "en": "An upbeat worship song celebrating how strong and loving God is.",
+        "zh": "節奏輕快的敬拜詩歌，讚美神的大能和慈愛。"
+      },
+      "addedDate": "2027-01-01"
+    },
+    {
+      "id": "-5gbYdT4dPE",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "cmn",
+      "duration": "60:00",
+      "minutes": 60,
+      "title": {
+        "en": "Mandarin Worship Collection – Amazing Grace Worship (1 Hour)",
+        "zh": "華語詩歌精選 1 小時（基恩敬拜）"
+      },
+      "summary": {
+        "en": "A peaceful hour of Mandarin worship songs, great for quiet time and prayer.",
+        "zh": "一小時平靜的華語敬拜詩歌，適合靜心和禱告時聆聽。"
+      },
+      "addedDate": "2027-01-01"
     }
   ]
 }
