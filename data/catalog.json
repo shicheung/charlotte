@@ -4,7 +4,7 @@
       "en": "Charlotte's Treehouse",
       "zh": "Charlotte 的小樹屋"
     },
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
   },
   "pillars": [
     {
@@ -621,6 +621,17 @@
       "description": {
         "en": "Cantonese children's coding and logic-thinking lessons by iCare Inclusive Creative Studio.",
         "zh": "iCare 共融創作室的粵語兒童編程及邏輯思維課程。"
+      }
+    },
+    {
+      "id": "hands-up",
+      "name": "Hands Up (TVB)",
+      "lang": "yue",
+      "pillar": "wellness",
+      "url": "https://www.youtube.com/results?search_query=Hands+Up+5-Minute+Workout",
+      "description": {
+        "en": "Hong Kong Cantonese kids' 5-minute fitness and coordination workouts from TVB's Hands Up programme.",
+        "zh": "香港 TVB 兒童節目《Hands Up》的 5 分鐘粵語兒童體適能及協調訓練短片。"
       }
     }
   ],
@@ -5520,6 +5531,244 @@
         "zh": "一小時平靜的華語敬拜詩歌，適合靜心和禱告時聆聽。"
       },
       "addedDate": "2027-01-01"
+    },
+    {
+      "id": "r2xP7heE0wk",
+      "pillar": "science",
+      "channelId": "scishow-kids",
+      "lang": "en",
+      "duration": "6:00",
+      "minutes": 6,
+      "title": {
+        "en": "How Eyes Let Us See the World (SciShow Kids)",
+        "zh": "眼睛如何讓我們看見世界（SciShow Kids）"
+      },
+      "summary": {
+        "en": "Squeaks and Jessi explore how our eyes take in light so we can see colours, shapes, and faraway places.",
+        "zh": "Squeaks 和 Jessi 一起探索眼睛如何接收光線，讓我們看見色彩、形狀和遠方的世界。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "NQJR97W6PKw",
+      "pillar": "science",
+      "channelId": "lis-science",
+      "lang": "cmn",
+      "duration": "12:00",
+      "minutes": 12,
+      "title": {
+        "en": "New Science Expedition: Sun & Shadow Observations (LIS)",
+        "zh": "《新科學探險隊》太陽系列 EP1：竿影觀測（LIS）"
+      },
+      "summary": {
+        "en": "An exciting science adventure that shows how shadows change through the day to track the Sun's position.",
+        "zh": "透過刺激的科學探險故事，學習竿影在一天之中的變化，認識如何觀察太陽的位置。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "9PV6htns_xA",
+      "pillar": "arts",
+      "channelId": "tate-kids",
+      "lang": "en",
+      "duration": "4:00",
+      "minutes": 4,
+      "title": {
+        "en": "How to Make Art That Moves (Tate Kids)",
+        "zh": "製作會動的藝術雕塑（Tate Kids）"
+      },
+      "summary": {
+        "en": "Make a colourful hoop sculpture and bring it to life, inspired by artist Linda Bell's moving artwork.",
+        "zh": "受藝術家 Linda Bell 啟發，一起動手製作會旋轉移動的圓環雕塑作品。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "ymporv1Vp3s",
+      "pillar": "arts",
+      "channelId": "lele-tv",
+      "lang": "cmn",
+      "duration": "10:00",
+      "minutes": 10,
+      "title": {
+        "en": "Let's Draw Vehicles! Cars, Trains & Coaches (LeLe TV)",
+        "zh": "一起來畫「交通工具」：汽車、火車、遊覽車（樂樂TV）"
+      },
+      "summary": {
+        "en": "Draw cars, trains, and tour buses step by step while noticing the shapes and details of each vehicle.",
+        "zh": "跟著樂樂一步一步畫出汽車、火車和遊覽車，學習觀察不同交通工具的形狀與細節。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "yU8OJWAZmZo",
+      "pillar": "stories",
+      "channelId": "storyline-online",
+      "lang": "en",
+      "duration": "11:00",
+      "minutes": 11,
+      "title": {
+        "en": "'Snappsy The Alligator' read by David Harbour",
+        "zh": "《鱷魚 Snappsy》David Harbour 朗讀（Storyline Online）"
+      },
+      "summary": {
+        "en": "A hilarious Storyline Online read-aloud about an alligator who insists he is definitely not part of a storybook.",
+        "zh": "Storyline Online 幽默生動的繪本朗讀，講述一隻堅稱自己不想出現在故事書裡的可愛鱷魚。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "VQa-a_KB3oM",
+      "pillar": "stories",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "9:00",
+      "minutes": 9,
+      "title": {
+        "en": "Million Great Ideas: Where There's a Will (Cantonese)",
+        "zh": "百萬好點子：辦法總比困難多（采姐姐的故事王國）"
+      },
+      "summary": {
+        "en": "When winter comes, a clever group of ducks must work together to invent creative ways to find food.",
+        "zh": "嚴冬將近，一群被遺棄的鴨子必須動腦筋合作，想出解決困難、填飽肚子的好點子。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "ji5eFEoe8kA",
+      "pillar": "character",
+      "channelId": "gonoodle",
+      "lang": "en",
+      "duration": "2:35",
+      "minutes": 3,
+      "title": {
+        "en": "Learn to Be Grateful With The Mooderators (GoNoodle)",
+        "zh": "跟著 Mooderators 學會感恩（GoNoodle）"
+      },
+      "summary": {
+        "en": "Build your own gratitude garden by noticing the little things that make life bright and cheering yourself up.",
+        "zh": "一起學習建立心中的感恩花園，留意生活中美好的小事物，讓好心情天天成長。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "53U63B8tu0w",
+      "pillar": "character",
+      "channelId": "lillians-story-kingdom",
+      "lang": "yue",
+      "duration": "9:00",
+      "minutes": 9,
+      "title": {
+        "en": "I Lost! Is Winning Everything? (Cantonese)",
+        "zh": "輸了！只要「贏」就是好的嗎？（采姐姐的故事王國）"
+      },
+      "summary": {
+        "en": "A thoughtful Cantonese story exploring good sportsmanship, handling disappointment, and what really matters.",
+        "zh": "溫馨的粵語故事，帶領孩子反思輸贏之外更重要的事情，學會大方地接受失敗。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "xhWDiQRrC1Y",
+      "pillar": "wellness",
+      "channelId": "cosmic-kids-yoga",
+      "lang": "en",
+      "duration": "15:15",
+      "minutes": 15,
+      "title": {
+        "en": "The Very Hungry Caterpillar – Cosmic Kids Yoga",
+        "zh": "好餓的毛毛蟲：Cosmic Kids 瑜伽冒險"
+      },
+      "summary": {
+        "en": "Stretch, balance, and move through the classic story as the hungry caterpillar transforms into a butterfly.",
+        "zh": "跟著經典故事一起伸展和保持平衡，陪好餓的毛毛蟲變成美麗的蝴蝶。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "_w-VhiMcinc",
+      "pillar": "wellness",
+      "channelId": "hands-up",
+      "lang": "yue",
+      "duration": "5:00",
+      "minutes": 5,
+      "title": {
+        "en": "5-Minute Coordination Workout (Hands Up)",
+        "zh": "協調能力訓練：5 分鐘兒童體適能（Hands Up）"
+      },
+      "summary": {
+        "en": "A lively Hong Kong Cantonese fitness break led by a kids' coach to boost coordination after a warm-up.",
+        "zh": "由香港兒童體適能教練用粵語帶領的 5 分鐘活力運動，一起熱身並訓練身體協調能力。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "WGESd7O4_Uk",
+      "pillar": "thinking",
+      "channelId": "crash-course-kids",
+      "lang": "en",
+      "duration": "4:00",
+      "minutes": 4,
+      "title": {
+        "en": "Got Some Solutions? (Crash Course Kids #26.1)",
+        "zh": "有辦法解決嗎？多重解難思維（Crash Course Kids）"
+      },
+      "summary": {
+        "en": "Discover why real problems often have more than one solution and how engineers brainstorm and compare ideas.",
+        "zh": "探索為什麼同一個問題可以有多種解法，以及工程師如何腦力激盪並比較不同方案。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "tgW9EnwhPt8",
+      "pillar": "thinking",
+      "channelId": "shans-classroom",
+      "lang": "yue",
+      "duration": "9:00",
+      "minutes": 9,
+      "title": {
+        "en": "Kids Logic Math Game 3: Challenge Edition",
+        "zh": "兒童邏輯思維遊戲 3：挑戰篇（山山教室）"
+      },
+      "summary": {
+        "en": "Interactive Cantonese logic and arithmetic challenges designed to sharpen thinking and judgement.",
+        "zh": "互動粵語邏輯與運算挑戰題，讓小朋友在遊戲中訓練思考力和判斷力。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "9nHcZ8-Mnqo",
+      "pillar": "hymns",
+      "channelId": "seeds-family-worship",
+      "lang": "en",
+      "duration": "3:30",
+      "minutes": 4,
+      "title": {
+        "en": "Exodus 34:10 – An Awesome Thing (Hand Motions)",
+        "zh": "出埃及記 34:10：奇妙的作為（Seeds Family Worship）"
+      },
+      "summary": {
+        "en": "An uplifting word-for-word Scripture worship song with hand motions celebrating God's awesome wonders.",
+        "zh": "輕快明亮的英文經文敬拜詩歌，配合手勢動作一起唱出上帝奇妙的作為。"
+      },
+      "addedDate": "2027-01-02"
+    },
+    {
+      "id": "tKOHuPXTV5g",
+      "pillar": "hymns",
+      "channelId": "agwmm",
+      "lang": "yue",
+      "duration": "3:30",
+      "minutes": 4,
+      "title": {
+        "en": "Welcome – Praying Kids Worship Series (AGWMM)",
+        "zh": "《歡迎你》Welcome（祈禱仔兒童敬拜系列・基恩敬拜）"
+      },
+      "summary": {
+        "en": "A joyful Cantonese children's worship song about welcoming friends with music and sharing Jesus' love.",
+        "zh": "歡樂溫馨的粵語兒童敬拜詩歌，邀請朋友一起歌唱，互相問候並分享耶穌的愛。"
+      },
+      "addedDate": "2027-01-02"
     }
   ]
 }
